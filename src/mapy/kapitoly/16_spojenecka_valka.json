@@ -1,0 +1,170 @@
+{
+  "nazev": "Spojenecká válka",
+  "vyrezy": [{ "zapad": 12.1, "jih": 40.5, "vychod": 15.7, "sever": 43.2 }],
+  "kroky": [
+    {
+      "kotva": "Quintus Servilius Caepio táhne s oddílem vstříc povstalcům",
+      "rok": "90 př. n. l.",
+      "popisek": "Caepio padá v léčce.",
+      "poznamky": ["Appiános místo léčky neuvádí."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Konzul Publius Rutilius Lupus táhne s armádou do území Marsů.",
+      "rok": "90 př. n. l.",
+      "popisek": "Konzul Lupus padá v přepadu u řeky Tolenus.",
+      "poznamky": [
+        "Bod leží na horním toku Tolenu (dnešní Turano) u Carseoli. Appiános místo Tolenu uvádí řeku Liris."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Marius, který velí na vedlejším úseku",
+      "rok": "90 př. n. l.",
+      "popisek": "Marius dobývá Scatonův tábor.",
+      "poznamky": [
+        "Bod leží na horním toku Tolenu (dnešní Turano) u Carseoli. Appiános místo Tolenu uvádí řeku Liris."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Marius dosáhne vítězství u Fucínského jezera",
+      "rok": "90 př. n. l.",
+      "popisek": "Marius poráží Marsy u Fucínského jezera.",
+      "poznamky": [
+        "Bod leží na východním břehu vysušeného jezera u Marruvia, hlavního města Marsů. Přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Mutilovy kohorty oblehnou římskou posádku v Nole.",
+      "rok": "89 př. n. l.",
+      "popisek": "Sulla vítězí v bojích u Noly.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Luceria, Compsa, samnitská opevnění v Apulii",
+      "rok": "89 př. n. l.",
+      "popisek": "Sulla postupuje jižní Itálií.",
+      "poznamky": [],
+      "mista": [3, 4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 89 oblehne Gnaeus Pompeius Strabo město Asculum.",
+      "rok": "89 př. n. l.",
+      "popisek": "Pompeius Strabo dobývá Asculum.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Bovianum padne.",
+      "rok": "89 př. n. l.",
+      "popisek": "Sulla dobývá Bovianum.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pompaedius Silo padne v bitvě roku 88.",
+      "rok": "88 př. n. l.",
+      "popisek": "Silo padá v bitvě.",
+      "poznamky": ["Podle Appiána padl Silo při bojích v Apulii. Bojiště neuvádí."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Sulla obrátí legie na Řím.",
+      "rok": "88 př. n. l.",
+      "popisek": "Sulla táhne s legiemi na Řím.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0,
+      "trasa": "Sulla"
+    }
+  ],
+  "mista": [
+    {
+      "gps": [42.1, 13.04],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Tolenus", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [42.01, 13.62],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Fucínské jezero", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoPod"]
+    },
+    {
+      "gps": [40.93, 14.53],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Nola", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.51, 15.34],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Luceria", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [40.87, 15.33],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Compsa", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [42.86, 13.58],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Asculum", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.49, 14.47],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Bovianum", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Řím", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [42.12, 13.84],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Corfinium" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 9,
+      "kdo": "Sulla",
+      "dolozena": true,
+      "body": [
+        [40.93, 14.53],
+        [41.09, 14.25],
+        [41.49, 13.83],
+        [41.89, 12.49]
+      ]
+    }
+  ]
+}

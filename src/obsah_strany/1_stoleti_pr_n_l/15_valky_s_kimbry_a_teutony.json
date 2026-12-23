@@ -12,6 +12,10 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "102", "misto": "Aquae Sextiae", "odstavecZacina": "Čas přijde u" },
+    { "rok": "101", "misto": "Vercellae", "odstavecZacina": "U řeky Pád" }
+  ],
   "sections": {
     "kontext": [
       

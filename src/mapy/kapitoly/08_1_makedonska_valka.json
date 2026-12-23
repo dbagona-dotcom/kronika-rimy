@@ -1,0 +1,128 @@
+{
+  "nazev": "První makedonská válka",
+  "vyrezy": [{ "zapad": 17.4, "jih": 37, "vychod": 23.8, "sever": 42.4 }],
+  "kroky": [
+    {
+      "kotva": "Pokusí se dobýt Apollonii, důležitý přístav",
+      "rok": "214 př. n. l.",
+      "popisek": "Římané přepadají Filipův tábor u Apollonie.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Laevinus"
+    },
+    {
+      "kotva": "Zapálí vlastní lodě aby nepadly do římských rukou",
+      "rok": "214 př. n. l.",
+      "popisek": "Filip pálí své lodě a ustupuje do vnitrozemí.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 213 dobude Lissos",
+      "rok": "213 př. n. l.",
+      "popisek": "Filip dobývá Lissos.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Filip V."
+    },
+    {
+      "kotva": "Roku 207 Filip porazí na Peloponésu Achajského vojevůdce",
+      "rok": "207 př. n. l.",
+      "popisek": "Machanidas prohrává a umírá u Mantineie.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 205 je uzavřen mír ve Foinike.",
+      "rok": "205 př. n. l.",
+      "popisek": "Řím a Filip uzavírají mír ve Foinike.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Řím si podrží ilyrská pobřežní města Apollonii",
+      "rok": "205 př. n. l.",
+      "popisek": "Epidamnos zůstává v římských rukou.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.72, 19.47],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Apollonia", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.78, 19.64],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Lissos", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.62, 22.39],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Mantineia", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.91, 20.06],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Foinike", "vysledek": "nerozhodne" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.32, 19.45],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Epidamnos", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [40.64, 17.94],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Brundisium" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [40.75, 22.52],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Pella" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Laevinus",
+      "dolozena": false,
+      "body": [
+        [40.64, 17.94],
+        [40.45, 18.6],
+        [40.45, 19.15],
+        [40.72, 19.47]
+      ]
+    },
+    {
+      "krok": 2,
+      "kdo": "Filip V.",
+      "dolozena": false,
+      "body": [
+        [40.72, 19.47],
+        [41.1, 20],
+        [41.78, 19.64]
+      ]
+    }
+  ]
+}

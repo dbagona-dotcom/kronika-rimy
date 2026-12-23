@@ -1,0 +1,306 @@
+{
+  "nazev": "Pyrrhova válka",
+  "vyrezy": [{ "zapad": 11.5, "jih": 36.2, "vychod": 21.8, "sever": 42.5 }],
+  "kroky": [
+    {
+      "kotva": "Pyrrhos přistane v Itálii roku 280",
+      "rok": "280 př. n. l.",
+      "popisek": "Pyrrhos přichází Tarentu na pomoc.",
+      "poznamky": [
+        "Bod ukazuje Tarentum. Flotu rozehnala bouře, Pyrrhos podle Plútarcha dorazil na pobřeží v zemi Messapů a do Tarenta došel po souši."
+      ],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Pyrrhos"
+    },
+    {
+      "kotva": "První střet přijde u Herakleje.",
+      "rok": "280 př. n. l.",
+      "popisek": "Pyrrhos vítězí u Herakleje.",
+      "poznamky": [
+        "Pyrrhos tábořil na rovině mezi Herakleiou a Pandosií u řeky Siris. Přesné bojiště se nezná, bod ukazuje město."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Pyrrhos"
+    },
+    {
+      "kotva": "Linie se srazí sedmkrát.",
+      "rok": "280 př. n. l.",
+      "popisek": "Obě linie se srážejí sedmkrát.",
+      "poznamky": [
+        "Pyrrhos tábořil na rovině mezi Herakleiou a Pandosií u řeky Siris. Přesné bojiště se nezná, bod ukazuje město."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Dvacet zvířat vyrazí do flanku římské jízdy.",
+      "rok": "280 př. n. l.",
+      "popisek": "Sloni rozhánějí římskou jízdu.",
+      "poznamky": [
+        "Pyrrhos tábořil na rovině mezi Herakleiou a Pandosií u řeky Siris. Přesné bojiště se nezná, bod ukazuje město."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Laevinus vydá rozkaz k ústupu.",
+      "rok": "280 př. n. l.",
+      "popisek": "Laevinus ustupuje.",
+      "poznamky": [
+        "Pyrrhos tábořil na rovině mezi Herakleiou a Pandosií u řeky Siris. Přesné bojiště se nezná, bod ukazuje město."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "K druhé bitvě dojde u Auscula roku 279.",
+      "rok": "279 př. n. l.",
+      "popisek": "Pyrrhos vítězí u Auscula s velkými ztrátami.",
+      "poznamky": [
+        "Bod ukazuje město Ausculum, dnešní Ascoli Satriano. Bojovalo se u řeky v okolí, přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Pyrrhos"
+    },
+    {
+      "kotva": "První den boje skončí bez rozhodnutí.",
+      "rok": "279 př. n. l.",
+      "popisek": "První den končí bez vítěze.",
+      "poznamky": [
+        "Bod ukazuje město Ausculum, dnešní Ascoli Satriano. Bojovalo se u řeky v okolí, přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Druhý den přesune armádu na otevřenější pláň.",
+      "rok": "279 př. n. l.",
+      "popisek": "Druhý den Pyrrhos bojuje na rovině.",
+      "poznamky": [
+        "Bod ukazuje město Ausculum, dnešní Ascoli Satriano. Bojovalo se u řeky v okolí, přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Syrakusy volají o pomoc",
+      "rok": "278 př. n. l.",
+      "popisek": "Pyrrhos přichází na pomoc Syrakusám.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 0,
+      "trasa": "Pyrrhos"
+    },
+    {
+      "kotva": "Pyrrhos přijme a zatlačí Kartágo zpět",
+      "rok": "277 př. n. l.",
+      "popisek": "Kartágo drží Lilybaeum proti Pyrrhovi.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Pyrrhos"
+    },
+    {
+      "kotva": "Řím mezitím nasadí nové posádky do Regia a Lokroi",
+      "rok": null,
+      "popisek": "Řím hlídá Regium a Lokroi.",
+      "poznamky": [],
+      "mista": [5, 6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Konzul Manius Curius Dentatus ho čeká u Beneventa",
+      "rok": "275 př. n. l.",
+      "popisek": "Curius poráží Pyrrha u Beneventa.",
+      "poznamky": [
+        "Bod ukazuje město Beneventum. Římský tábor stál poblíž, přesné místo se nezná."
+      ],
+      "mista": [7],
+      "vyrez": 0,
+      "trasa": "Pyrrhos"
+    },
+    {
+      "kotva": "Pyrrhos se rozhodne pro noční útok.",
+      "rok": "275 př. n. l.",
+      "popisek": "Pyrrhova kolona bloudí v nočním lese.",
+      "poznamky": [
+        "Bod ukazuje město Beneventum. Římský tábor stál poblíž, přesné místo se nezná."
+      ],
+      "mista": [7],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Římané vyrazí z tábora celou silou dolů ze svahu.",
+      "rok": "275 př. n. l.",
+      "popisek": "Římané útočí dolů ze svahu.",
+      "poznamky": [
+        "Bod ukazuje město Beneventum. Římský tábor stál poblíž, přesné místo se nezná."
+      ],
+      "mista": [7],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Dvě zvířata se obrátí zpět do vlastní falangy",
+      "rok": "275 př. n. l.",
+      "popisek": "Sloni se obracejí proti vlastní falanze.",
+      "poznamky": [
+        "Bod ukazuje město Beneventum. Římský tábor stál poblíž, přesné místo se nezná."
+      ],
+      "mista": [7],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Město se vzdá roku 272.",
+      "rok": "272 př. n. l.",
+      "popisek": "Tarentum se vzdává Římu.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.47, 17.24],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 0, "nazev": "Tarentum", "vysledek": null },
+        { "krok": 15, "nazev": "Tarentum", "vysledek": "vitezstvi" }
+      ],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [40.22, 16.67],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Herakleia", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.21, 15.56],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Ausculum", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.07, 15.28],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 8, "nazev": "Syrakusy", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.8, 12.43],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Lilybaeum", "vysledek": null }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [38.11, 15.64],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 10, "nazev": "Regium", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [38.23, 16.24],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 10, "nazev": "Lokroi", "vysledek": null }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [41.13, 14.78],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 11, "nazev": "Beneventum", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.15, 20.99],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Ambrakia" }],
+      "strany": ["nad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Pyrrhos",
+      "dolozena": false,
+      "body": [
+        [39.15, 20.99],
+        [38.95, 20.65],
+        [39.2, 19.6],
+        [39.6, 18.45],
+        [39.75, 18.1],
+        [40.2, 17.35],
+        [40.47, 17.24]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Pyrrhos",
+      "dolozena": false,
+      "body": [
+        [40.47, 17.24],
+        [40.55, 17.1],
+        [40.5, 16.9],
+        [40.22, 16.67]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Pyrrhos",
+      "dolozena": false,
+      "body": [
+        [40.22, 16.67],
+        [40.75, 16],
+        [41.21, 15.56]
+      ]
+    },
+    {
+      "krok": 8,
+      "kdo": "Pyrrhos",
+      "dolozena": false,
+      "body": [
+        [40.47, 17.24],
+        [40.1, 17.1],
+        [39, 17.6],
+        [37.8, 16.5],
+        [37.07, 15.28]
+      ]
+    },
+    {
+      "krok": 9,
+      "kdo": "Pyrrhos",
+      "dolozena": false,
+      "body": [
+        [37.07, 15.28],
+        [37.4, 14.2],
+        [37.8, 12.43]
+      ]
+    },
+    {
+      "krok": 11,
+      "kdo": "Pyrrhos",
+      "dolozena": false,
+      "body": [
+        [40.47, 17.24],
+        [40.85, 16],
+        [41.13, 14.78]
+      ]
+    }
+  ]
+}

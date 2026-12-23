@@ -1,0 +1,122 @@
+{
+  "nazev": "První samnitská válka",
+  "vyrezy": [{ "zapad": 12, "jih": 40.5, "vychod": 15, "sever": 42.2 }],
+  "kroky": [
+    {
+      "kotva": "Když Capua předá svůj osud do římských rukou",
+      "rok": "343 př. n. l.",
+      "popisek": "Capua se poddává Římu výměnou za ochranu.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "První střet přijde u hory Gaurus.",
+      "rok": "343 př. n. l.",
+      "popisek": "Corvus poráží Samnity u hory Gaurus.",
+      "poznamky": [
+        "Hora je určená bezpečně, je to dnešní Monte Barbaro (Monte Gauro) u Pozzuoli. Kde přesně u ní se bojovalo, se neví. Bod ukazuje horu."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Corvus"
+    },
+    {
+      "kotva": "U Saticula to půjde hůř.",
+      "rok": "343 př. n. l.",
+      "popisek": "Decius kryje ústup Cossovy armády z průsmyku.",
+      "poznamky": [
+        "Bod ukazuje město Saticula, dnešní Sant'Agata de' Goti. Průsmyk ležel v horách za ním a přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Cossus"
+    },
+    {
+      "kotva": "Cossova armáda se ocitne v průsmyku",
+      "rok": "343 př. n. l.",
+      "popisek": "Samnité svírají Cossovu armádu v průsmyku.",
+      "poznamky": [
+        "Bod ukazuje město Saticula, dnešní Sant'Agata de' Goti. Průsmyk ležel v horách za ním a přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Tribun Publius Decius Mus vezme malý oddíl",
+      "rok": "343 př. n. l.",
+      "popisek": "Decius obsazuje kopec nad průsmykem.",
+      "poznamky": [
+        "Bod ukazuje město Saticula, dnešní Sant'Agata de' Goti. Průsmyk ležel v horách za ním a přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Za noci se Decius se svými muži probije",
+      "rok": "343 př. n. l.",
+      "popisek": "Decius se v noci probíjí zpět k armádě.",
+      "poznamky": [
+        "Bod ukazuje město Saticula, dnešní Sant'Agata de' Goti. Průsmyk ležel v horách za ním a přesné místo se nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [41.09, 14.25],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Capua", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [40.84, 14.11],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Hora Gaurus", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.09, 14.5],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Saticula", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 1,
+      "kdo": "Corvus",
+      "dolozena": false,
+      "body": [
+        [41.89, 12.49],
+        [41.69, 13.25],
+        [41.49, 13.83],
+        [41.25, 14.07],
+        [41.09, 14.25],
+        [40.84, 14.11]
+      ]
+    },
+    {
+      "krok": 2,
+      "kdo": "Cossus",
+      "dolozena": false,
+      "body": [
+        [41.89, 12.49],
+        [41.69, 13.25],
+        [41.49, 13.83],
+        [41.25, 14.07],
+        [41.09, 14.5]
+      ]
+    }
+  ]
+}

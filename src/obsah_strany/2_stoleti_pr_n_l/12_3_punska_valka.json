@@ -12,6 +12,10 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "149", "misto": "Kartágo", "odstavecZacina": "Obléhání se táhne" },
+    { "rok": "146", "misto": "Kartágo", "odstavecZacina": "Na jaře roku" }
+  ],
   "sections": {
     "kontext": [
       

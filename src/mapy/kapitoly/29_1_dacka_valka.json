@@ -1,0 +1,178 @@
+{
+  "nazev": "První dácká válka",
+  "vyrezy": [{ "zapad": 20.5, "jih": 42.9, "vychod": 28.4, "sever": 46.2 }],
+  "kroky": [
+    {
+      "kotva": "Na jaře roku 101 překročí Traianus Dunaj u Viminacia",
+      "rok": "101 n. l.",
+      "popisek": "Traianus překračuje Dunaj po lodním mostě.",
+      "poznamky": [
+        "Bod ukazuje Viminacium. Přechod se obvykle klade o kus dál po proudu k Lederatě (44.82, 21.34)."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Místo obrany v horách přejde s vybranými silami přes Dunaj",
+      "rok": "101 n. l.",
+      "popisek": "Decebalus vpadá do Moesie.",
+      "poznamky": [
+        "Text jmenuje jen provincii. Bod ukazuje okolí Nicopolis ad Istrum, kterou Traianus založil po vítězství v Moesii. Přesná místa vpádu se neznají."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Obě armády se střetnou na náhorní plošině u Tapae",
+      "rok": "101 n. l.",
+      "popisek": "Traianus naráží na Dáky v průsmyku u Tapae.",
+      "poznamky": [
+        "Bod ukazuje průsmyk Železná vrata Transylvánie, kam se Tapae obvykle klade. Pleiades polohu neurčuje a uvádí s otazníkem údolí Bistry."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Traianus"
+    },
+    {
+      "kotva": "Traianus nechá rozřezat stany.",
+      "rok": "101 n. l.",
+      "popisek": "Traianus dává vlastní plášť na obvazy.",
+      "poznamky": [
+        "Bod ukazuje průsmyk Železná vrata Transylvánie, kam se Tapae obvykle klade. Pleiades polohu neurčuje a uvádí s otazníkem údolí Bistry."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Dácká formace pod soustředěným tlakem praskne",
+      "rok": "101 n. l.",
+      "popisek": "Dákové ustupují.",
+      "poznamky": [
+        "Bod ukazuje průsmyk Železná vrata Transylvánie, kam se Tapae obvykle klade. Pleiades polohu neurčuje a uvádí s otazníkem údolí Bistry."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Těžká sarmatská jízda v plátových zbrojích překročí",
+      "rok": "102 n. l.",
+      "popisek": "Roxolani přecházejí zamrzlý Dunaj do Moesie.",
+      "poznamky": [
+        "Text jmenuje jen provincii. Bod ukazuje Adamclisi, kde stojí Traianův pomník vítězství. Vztah pomníku k tomuto vpádu je pravděpodobný, ne jistý."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Klíčovým bodem je Blidaru",
+      "rok": "102 n. l.",
+      "popisek": "Římané dobývají pevnost Blidaru.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Sarmizegetusa je dácké hlavní město",
+      "rok": "102 n. l.",
+      "popisek": "Traianus odřezává dácké hlavní město.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V letní kampani roku 102, před hradbami",
+      "rok": "102 n. l.",
+      "popisek": "Decebalus se poddává Traianovi.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Apollodoros z Damašku, Traianův dvorní architekt",
+      "rok": "103 až 105 n. l.",
+      "popisek": "Apollodoros staví most přes Dunaj.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Most se dostaví roku 105.",
+      "rok": "103 až 105 n. l.",
+      "popisek": "Most přes Dunaj stojí.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [44.73, 21.19],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Viminacium", "vysledek": null }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [43.22, 25.61],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Moesie", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.51, 22.72],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Tapae", "vysledek": "vitezstvi" }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [44.1, 27.96],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Vpád Roxolanů", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [45.67, 23.16],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Blidaru", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [45.62, 23.31],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Sarmizegetusa Regia", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [44.62, 22.67],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Drobeta", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.43, 21.63],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Berzobis" }],
+      "strany": ["nad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 2,
+      "kdo": "Traianus",
+      "dolozena": false,
+      "body": [
+        [44.73, 21.19],
+        [44.82, 21.34],
+        [45.43, 21.63],
+        [45.47, 22.19],
+        [45.51, 22.72]
+      ]
+    }
+  ]
+}

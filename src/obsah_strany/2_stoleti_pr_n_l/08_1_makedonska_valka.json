@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "213", "misto": "Lissos", "odstavecZacina": "Filip se přesune" },
+    { "rok": "207", "misto": "Mantineia", "odstavecZacina": "Roku 207 Filip" },
+    { "rok": "205", "misto": "Foinike", "odstavecZacina": "Roku 205 je" }
+  ],
   "sections": {
     "kontext": [
       

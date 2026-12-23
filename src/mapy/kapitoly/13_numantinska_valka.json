@@ -1,0 +1,80 @@
+{
+  "nazev": "Numantinská válka",
+  "vyrezy": [
+    { "zapad": -4.5, "jih": 40, "vychod": 13.4, "sever": 43.4 },
+    { "zapad": -4.5, "jih": 40, "vychod": 2, "sever": 43.4 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Až když se armáda opět začala podobat legii, přitáhl k Numantii.",
+      "rok": "134 až 133 př. n. l.",
+      "popisek": "Scipio přichází k Numantii.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Místo toho nařídil postavit kolem celého města",
+      "rok": "134 až 133 př. n. l.",
+      "popisek": "Scipio staví kolem města sedm táborů a val.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Na řece Durius nechal natáhnout přes hladinu lana",
+      "rok": "134 až 133 př. n. l.",
+      "popisek": "Lana s čepelemi zavírají řeku Durius.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "V zoufalství se jeden z numantinských velitelů",
+      "rok": "134 až 133 př. n. l.",
+      "popisek": "Hrstka Numantinů se probíjí pro pomoc.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Po osmi měsících obléhání došly v Numantii",
+      "rok": "134 až 133 př. n. l.",
+      "popisek": "Hladová Numantia kapituluje.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Zatímco Numantie padla, Římem otřásala první politická krev.",
+      "rok": "133 př. n. l.",
+      "popisek": "Senátoři v Římě zabíjejí Tiberia Graccha.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [41.81, -2.44],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Numantia", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Řím", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.12, 1.25],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Tarraco" }],
+      "strany": ["vpravo", "vlevo"]
+    }
+  ],
+  "trasy": []
+}

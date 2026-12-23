@@ -13,6 +13,15 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "49", "misto": "Rubikon", "odstavecZacina": "Caesar překračuje Rubikon" },
+    { "rok": "49", "misto": "Ilerda", "odstavecZacina": "Pronásledovat Pompeia přes" },
+    { "rok": "48", "misto": "Dyrrhachium", "odstavecZacina": "Pompeius mezitím verbuje" },
+    { "rok": "48", "misto": "Farsalos", "odstavecZacina": "U Farsalu v" },
+    { "rok": "46", "misto": "Thapsus", "odstavecZacina": "Zbývající nepřátelé stále" },
+    { "rok": "45", "misto": "Munda", "odstavecZacina": "Poslední pompeiánské síly" },
+    { "rok": "44", "misto": "Řím", "odstavecZacina": "Patnáctého března roku" }
+  ],
   "sections": {
     "kontext": [
       

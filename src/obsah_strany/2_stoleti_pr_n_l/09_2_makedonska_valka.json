@@ -12,6 +12,10 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "197", "misto": "Kynoskefaly", "odstavecZacina": "Ta přijde roku" },
+    { "rok": "196", "misto": "Korint", "odstavecZacina": "Následujícího roku Flamininus" }
+  ],
   "sections": {
     "kontext": [
       

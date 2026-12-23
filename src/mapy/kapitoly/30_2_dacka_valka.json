@@ -1,0 +1,209 @@
+{
+  "nazev": "Druhá dácká válka",
+  "vyrezy": [
+    { "zapad": 11.8, "jih": 41.4, "vychod": 24.7, "sever": 46.3 },
+    { "zapad": 21.8, "jih": 44.2, "vychod": 24.7, "sever": 46.3 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Na jaře roku 105 Traianus překročí most",
+      "rok": "105 n. l.",
+      "popisek": "Traianus přechází Dunaj po novém mostě.",
+      "poznamky": [
+        "Text místo v této kapitole nejmenuje. Je to most u Drobety z předchozí kapitoly."
+      ],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Sílu rozdělí do tří proudů.",
+      "rok": "105 n. l.",
+      "popisek": "Vojsko postupuje ve třech proudech.",
+      "poznamky": [
+        "Text neuvádí, kudy proudy šly. Směry jsou odhad podle průsmyků: Železná vrata, údolí Jiu a řeka Olt."
+      ],
+      "mista": [],
+      "vyrez": 1,
+      "trasa": "Římané"
+    },
+    {
+      "kotva": "Pevnost Blidaru na skalním výběžku",
+      "rok": "106 n. l.",
+      "popisek": "Římané obléhají pevnost Blidaru.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Blidaru padne.",
+      "rok": "106 n. l.",
+      "popisek": "Blidaru padá.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Sarmizegetusa Regia stojí na výběžku",
+      "rok": "106 n. l.",
+      "popisek": "Traianus svírá dácké hlavní město.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Část dácké šlechty uvnitř pochopí",
+      "rok": "106 n. l.",
+      "popisek": "Dáčtí šlechtici pijí jed.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Decebalus prchne s hrstkou věrných",
+      "rok": "106 n. l.",
+      "popisek": "Decebalus utíká z města.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Na horské cestě jezdci Decebala obklíčí.",
+      "rok": "106 n. l.",
+      "popisek": "Decebalus se zabíjí před zajetím.",
+      "poznamky": [
+        "Místo se nezná. Nápis Tiberia Claudia Maxima uvádí, že hlavu donesl do Ranisstora, jehož poloha je také neznámá."
+      ],
+      "mista": [],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Do Říma je odeslána jako důkaz vítězství",
+      "rok": "106 n. l.",
+      "popisek": "Decebalova hlava míří do Říma.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roky před pádem nechal přesměrovat řeku Sargetii",
+      "rok": null,
+      "popisek": "Decebalus ukrývá poklad pod dnem řeky.",
+      "poznamky": [
+        "Bod ukazuje dolní tok řeky Strei. Protože řeka měla téct u paláce, uvádí se i říčka Grădiștea (Orăștie)."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Traianus nechá řeku přesměrovat.",
+      "rok": null,
+      "popisek": "Traianus nachází poklad.",
+      "poznamky": [
+        "Bod ukazuje dolní tok řeky Strei. Protože řeka měla téct u paláce, uvádí se i říčka Grădiștea (Orăștie)."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "V Hategské kotlině, čtyřicet kilometrů",
+      "rok": null,
+      "popisek": "Římané zakládají nové hlavní město Dácie.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [44.62, 22.67],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Traianův most", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "vlevo"]
+    },
+    {
+      "gps": [45.67, 23.16],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Blidaru", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoPod", "vpravoNad"]
+    },
+    {
+      "gps": [45.62, 23.31],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Sarmizegetusa Regia", "vysledek": "vitezstvi" }],
+      "strany": ["vlevoNad", "vpravo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 8, "nazev": "Řím", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.74, 23.02],
+      "jistota": "sporna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Sargetia", "vysledek": null }],
+      "strany": ["nad", "vlevo"]
+    },
+    {
+      "gps": [45.51, 22.79],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 11, "nazev": "Ulpia Traiana", "vysledek": null }],
+      "strany": ["pod", "vpravoPod"]
+    },
+    {
+      "gps": [45.47, 22.19],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Tibiscum" }],
+      "strany": ["vlevo", "vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 1,
+      "kdo": "Římané",
+      "dolozena": false,
+      "body": [
+        [44.62, 22.67],
+        [44.72, 22.4],
+        [45.15, 22.3],
+        [45.47, 22.19],
+        [45.51, 22.6],
+        [45.6, 22.93],
+        [45.67, 23.16]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Římané",
+      "dolozena": false,
+      "body": [
+        [44.62, 22.67],
+        [44.8, 23.2],
+        [45.18, 23.38],
+        [45.4, 23.38],
+        [45.62, 23.31]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Římané",
+      "dolozena": false,
+      "body": [
+        [44.62, 22.67],
+        [44.45, 23.6],
+        [44.6, 24.3],
+        [45.1, 24.35],
+        [45.57, 24.27],
+        [45.85, 23.9],
+        [45.86, 23.25],
+        [45.67, 23.16]
+      ]
+    }
+  ]
+}

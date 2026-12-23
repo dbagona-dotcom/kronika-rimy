@@ -12,6 +12,13 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "43", "misto": "Mutina", "odstavecZacina": "Roku 43 vytáhnou" },
+    { "rok": "42", "misto": "Filippi", "odstavecZacina": "Roku 42 táhnou" },
+    { "rok": "36", "misto": "Naulochos", "odstavecZacina": "Sextos Pompeius drží" },
+    { "rok": "31", "misto": "Aktium", "odstavecZacina": "Druhého září roku" },
+    { "rok": "30", "misto": "Alexandrie", "odstavecZacina": "Antonius dopluje do" }
+  ],
   "sections": {
     "kontext": [
       

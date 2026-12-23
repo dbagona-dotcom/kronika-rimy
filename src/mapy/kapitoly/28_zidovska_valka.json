@@ -1,0 +1,169 @@
+{
+  "nazev": "Židovská válka",
+  "vyrezy": [{ "zapad": 34.4, "jih": 31.1, "vychod": 36, "sever": 33.2 }],
+  "kroky": [
+    {
+      "kotva": "Jotapata v Galileji klade vážný odpor.",
+      "rok": "67 n. l.",
+      "popisek": "Vespasianus obléhá Jotapatu, brání ji Iosephos.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Vespasianus"
+    },
+    {
+      "kotva": "Pak Římané proniknou skrz.",
+      "rok": "67 n. l.",
+      "popisek": "Římané dobývají Jotapatu.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Přežije, vzdá se a přejde na římskou stranu.",
+      "rok": "67 n. l.",
+      "popisek": "Iosephos se vzdává.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Titus Flavius Vespasianus mladší, třicetiletý",
+      "rok": "70 n. l.",
+      "popisek": "Titus obkličuje Jeruzalém čtyřmi legiemi.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Titus"
+    },
+    {
+      "kotva": "Titus prolomí první za patnáct dní",
+      "rok": "70 n. l.",
+      "popisek": "Titus proráží první dvě hradby.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vně hradeb Římané za třicet sedm dní",
+      "rok": "70 n. l.",
+      "popisek": "Římané stavějí kolem města obléhací val.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Antoniina věž padne v červenci",
+      "rok": "70 n. l.",
+      "popisek": "Pevnost Antonia padá.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Druhý chrám, dokončený Herodem",
+      "rok": "70 n. l.",
+      "popisek": "Chrám hoří.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Jeruzalém padne.",
+      "rok": "70 n. l.",
+      "popisek": "Jeruzalém padá.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Sto kilometrů jihovýchodně, na skalní plošině",
+      "rok": "73 nebo 74 n. l.",
+      "popisek": "Povstalci drží pevnost Masada.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 73 ji oblehne legát Lucius Flavius Silva",
+      "rok": "73 nebo 74 n. l.",
+      "popisek": "Silva obléhá Masadu.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Tisíce vojáků a zajatců sypanou cestu budují měsíce.",
+      "rok": "73 nebo 74 n. l.",
+      "popisek": "Římané sypou rampu k hradbám.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Uvnitř leží devět set šedesát mrtvých těl.",
+      "rok": "73 nebo 74 n. l.",
+      "popisek": "Římané nacházejí obránce mrtvé.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [32.83, 35.28],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Jotapata", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [31.78, 35.23],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Jeruzalém", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [31.32, 35.35],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Masada", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [32.92, 35.08],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Ptolemais" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [32.5, 34.9],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Caesarea" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Vespasianus",
+      "dolozena": true,
+      "body": [
+        [32.92, 35.08],
+        [32.83, 35.28]
+      ]
+    },
+    {
+      "krok": 3,
+      "kdo": "Titus",
+      "dolozena": true,
+      "body": [
+        [32.5, 34.9],
+        [32.28, 35.19],
+        [31.95, 35.22],
+        [31.78, 35.23]
+      ]
+    }
+  ]
+}

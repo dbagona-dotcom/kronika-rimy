@@ -12,6 +12,12 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "73", "misto": "Kyzikus", "odstavecZacina": "Mithridates oblehne Kyzikus," },
+    { "rok": "69", "misto": "Tigranocerta", "odstavecZacina": "U Tigranocerty Tigranes" },
+    { "rok": "66", "misto": "Lykos", "odstavecZacina": "Pompeius napadne Mithridatův" },
+    { "rok": "63", "misto": "Pantikapaion", "odstavecZacina": "Mithridates dorazí na" }
+  ],
   "sections": {
     "kontext": [
       

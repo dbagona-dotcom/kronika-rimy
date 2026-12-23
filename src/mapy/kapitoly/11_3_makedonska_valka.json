@@ -1,0 +1,148 @@
+{
+  "nazev": "Třetí makedonská válka",
+  "vyrezy": [
+    { "zapad": 12.8, "jih": 38.8, "vychod": 26.3, "sever": 42.7 },
+    { "zapad": 20.3, "jih": 38.8, "vychod": 26.3, "sever": 41.4 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Obě armády stojí naproti sobě přes řeku Leukos.",
+      "rok": "168 př. n. l.",
+      "popisek": "Paullus a Perseus stojí proti sobě u Pydny.",
+      "poznamky": [
+        "Bojovalo se na rovině jižně od Pydny mezi řekami Aison a Leukos. Přesné místo se nezná."
+      ],
+      "mista": [0],
+      "vyrez": 1,
+      "trasa": "Perseus"
+    },
+    {
+      "kotva": "Noc před bitvou se zatmí měsíc.",
+      "rok": "168 př. n. l.",
+      "popisek": "Zatmění Měsíce děsí římské vojáky.",
+      "poznamky": [
+        "Bojovalo se na rovině jižně od Pydny mezi řekami Aison a Leukos. Přesné místo se nezná."
+      ],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Falanga nastupuje.",
+      "rok": "168 př. n. l.",
+      "popisek": "Falanga tlačí římské oddíly zpátky.",
+      "poznamky": [
+        "Bojovalo se na rovině jižně od Pydny mezi řekami Aison a Leukos. Přesné místo se nezná."
+      ],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Manipulus vklouzne dovnitř.",
+      "rok": "168 př. n. l.",
+      "popisek": "Manipuly pronikají do mezer ve falanze.",
+      "poznamky": [
+        "Bojovalo se na rovině jižně od Pydny mezi řekami Aison a Leukos. Přesné místo se nezná."
+      ],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Perseus prchá.",
+      "rok": "168 př. n. l.",
+      "popisek": "Perseus prchá, Řím vítězí.",
+      "poznamky": [
+        "Bojovalo se na rovině jižně od Pydny mezi řekami Aison a Leukos. Přesné místo se nezná."
+      ],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Perseus se skryje v chrámu na Samothraké",
+      "rok": "168 př. n. l.",
+      "popisek": "Perseus se na Samothraké vzdává Římanům.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 1,
+      "trasa": "Perseus"
+    },
+    {
+      "kotva": "Zemře v Albě Fucens rok po triumfu.",
+      "rok": "po roce 167 př. n. l.",
+      "popisek": "Perseus umírá v zajetí v Albě Fucens.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Paullus projde sedmdesáti epirskými městy v jediný den.",
+      "rok": "167 př. n. l.",
+      "popisek": "Paullus plení sedmdesát epirských měst.",
+      "poznamky": [
+        "Bod leží ve vnitrozemí Epiru u Passaronu, kde stál Paullus s vojskem. Sedmdesát měst bylo rozeseto po celé zemi Molossů."
+      ],
+      "mista": [3],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.33, 22.54],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Pydna", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [40.5, 25.53],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Samothraké", "vysledek": "vitezstvi" }],
+      "strany": ["pod", "pod"]
+    },
+    {
+      "gps": [42.08, 13.41],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 6, "nazev": "Alba Fucens", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.7, 20.75],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Epirus", "vysledek": null }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [40.83, 23.84],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Amfipolis" }],
+      "strany": ["nad", "vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Perseus",
+      "dolozena": true,
+      "body": [
+        [40.33, 22.54],
+        [40.55, 22.55],
+        [40.75, 22.52],
+        [40.75, 23.1],
+        [40.83, 23.84]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Perseus",
+      "dolozena": true,
+      "body": [
+        [40.83, 23.84],
+        [40.6, 24.1],
+        [40.5, 24.9],
+        [40.5, 25.53]
+      ]
+    }
+  ]
+}

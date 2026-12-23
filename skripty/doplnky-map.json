@@ -1,0 +1,411 @@
+{
+  "_popis": "Doplňky k podkladům map: přiblížené výřezy a trasy odvozené z textu kapitol a literatury. Všechny trasy jsou schematické.",
+  "02": {
+    "vyrezy": [
+      {
+        "zapad": 12.35,
+        "jih": 41.35,
+        "vychod": 13.1,
+        "sever": 42.05,
+        "priblizeni": true
+      }
+    ]
+  },
+  "04": {
+    "vyrezy": [
+      {
+        "zapad": 11.5,
+        "jih": 41.0,
+        "vychod": 15.1,
+        "sever": 43.9
+      }
+    ]
+  },
+  "06": {
+    "vyrezy": [
+      {
+        "zapad": 11.9,
+        "jih": 36.6,
+        "vychod": 15.9,
+        "sever": 38.6
+      }
+    ]
+  },
+  "11": {
+    "vyrezy": [
+      {
+        "zapad": 20.3,
+        "jih": 38.8,
+        "vychod": 26.3,
+        "sever": 41.4
+      }
+    ]
+  },
+  "13": {
+    "vyrezy": [
+      {
+        "zapad": -4.5,
+        "jih": 40.0,
+        "vychod": 2.0,
+        "sever": 43.4
+      }
+    ]
+  },
+  "18": {
+    "zdroj": "Plútarchos, Sertorius 12 a 18-21, Pompeius 18-19; Appiános, Občanské války 1.108-112; moderní pořadí událostí podle en.wikipedia.org/wiki/Sertorian_War",
+    "vyrez": {
+      "zapad": -7.4,
+      "jih": 35.5,
+      "vychod": 3.3,
+      "sever": 43
+    },
+    "orientacni_mista": [
+      {
+        "id": "tingis",
+        "nazev_na_mape": "Tingis",
+        "lat": 35.79,
+        "lon": -5.81
+      },
+      {
+        "id": "pyreneje",
+        "nazev_na_mape": "Pyreneje",
+        "lat": 42.46,
+        "lon": 2.86
+      }
+    ],
+    "trasy": [
+      {
+        "kdo": "Sertorius",
+        "z": "tingis",
+        "do": "baetis",
+        "zpusob": "pesky",
+        "body": [
+          [36.05, -5.75],
+          [36.7, -5.8]
+        ],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Pompeius",
+        "z": "pyreneje",
+        "do": "lauro",
+        "zpusob": "pesky",
+        "body": [
+          [41.98, 2.82],
+          [41.12, 1.25],
+          [40.8, 0.55],
+          [39.95, -0.1]
+        ],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Pompeius",
+        "z": "valentia",
+        "do": "sucro",
+        "zpusob": "pesky",
+        "body": [],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Metellus",
+        "z": "italica",
+        "do": "sucro",
+        "zpusob": "pesky",
+        "body": [
+          [37.88, -4.78],
+          [38.05, -3.6],
+          [38.95, -1.9]
+        ],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Sertorius",
+        "z": "sucro",
+        "do": "osca",
+        "zpusob": "pesky",
+        "body": [
+          [40.2, -1.6],
+          [41.1, -2.6],
+          [41.78, -3.37],
+          [42.3, -1.96]
+        ],
+        "jistota": "schematicka"
+      }
+    ]
+  },
+  "22": {
+    "vyrezy": [
+      {
+        "zapad": 10.5,
+        "jih": 39.5,
+        "vychod": 20.5,
+        "sever": 44.6
+      }
+    ]
+  },
+  "23": {
+    "vyrezy": [
+      {
+        "zapad": 10.5,
+        "jih": 30.4,
+        "vychod": 30.4,
+        "sever": 46.4
+      }
+    ]
+  },
+  "24": {
+    "zdroj": "Cassius Dio 56.19-21; Tacitus, Letopisy 1.61; rekonstrukce pochodu: J. Lendering, livius.org/articles/battle/teutoburg-forest-9-ce",
+    "vyrezy": [
+      {
+        "zapad": 5.8,
+        "jih": 49.7,
+        "vychod": 9.8,
+        "sever": 53.4
+      },
+      {
+        "zapad": 7.45,
+        "jih": 51.93,
+        "vychod": 9.0,
+        "sever": 52.5,
+        "priblizeni": true
+      }
+    ],
+    "orientacni_mista": [
+      {
+        "id": "weser_tabor",
+        "nazev_na_mape": "Varův tábor",
+        "lat": 52.25,
+        "lon": 8.91,
+        "jen_vyrez": 2
+      }
+    ],
+    "zastavky": [
+      {
+        "id": "den1",
+        "nazev_na_mape": "1. noc",
+        "kotva": "První den Římané drží tvar",
+        "popisek": "První den končí v nouzovém táboře.",
+        "lat": 52.37,
+        "lon": 8.04,
+        "poloha_poznamka": "Místo tábora se nezná. Bod leží u dnešního Engteru, kde se dá přejít hřeben Wiehengebirge.",
+        "jen_vyrez": 2
+      },
+      {
+        "id": "den2",
+        "nazev_na_mape": "2. den",
+        "kotva": "Druhý den se kolona pokouší probít",
+        "lat": 52.2,
+        "lon": 7.88,
+        "poloha_poznamka": "Cesta druhého dne je odhad. Vede rovinou u dnešního Osnabrücku k Lengerichu.",
+        "jen_vyrez": 2
+      },
+      {
+        "id": "den3",
+        "nazev_na_mape": "3. den",
+        "kotva": "Třetí den přestane fungovat velení.",
+        "lat": 52.0,
+        "lon": 7.78,
+        "poloha_poznamka": "Kde Varus zemřel, se neví. Bod leží v údolí Emže u dnešního Münsteru, kam konec bojů klade jedna z rekonstrukcí. Podle Dia šlo o čtvrtý den.",
+        "jen_vyrez": 2
+      }
+    ],
+    "trasy": [
+      {
+        "kdo": "Varus",
+        "z": "weser_tabor",
+        "do": "teutoburg",
+        "zpusob": "pesky",
+        "body": [
+          [52.3, 8.65],
+          [52.36, 8.32]
+        ],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Varus",
+        "z": "teutoburg",
+        "do": "den1",
+        "zpusob": "pesky",
+        "body": [],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Varus",
+        "z": "den1",
+        "do": "den2",
+        "zpusob": "pesky",
+        "body": [[52.29, 7.95]],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Varus",
+        "z": "den2",
+        "do": "den3",
+        "zpusob": "pesky",
+        "body": [[52.1, 7.8]],
+        "jistota": "schematicka"
+      }
+    ]
+  },
+  "25": {
+    "vyrezy": [
+      {
+        "zapad": -4.6,
+        "jih": 50.1,
+        "vychod": 2.1,
+        "sever": 55.2
+      }
+    ]
+  },
+  "27": {
+    "vyrezy": [
+      {
+        "zapad": 6.6,
+        "jih": 41.4,
+        "vychod": 16.4,
+        "sever": 47.2
+      }
+    ]
+  },
+  "30": {
+    "zdroj": "Tři proudy uvádí text kapitoly. Směry podle en.wikipedia.org/wiki/Battle_of_Sarmizegetusa a Second_Dacian_War: Tibiscum a Železná vrata, údolí řeky Jiu, průsmyk Červená věž na Oltu.",
+    "vyrez": {
+      "zapad": 11.8,
+      "jih": 41.4,
+      "vychod": 24.7,
+      "sever": 46.3
+    },
+    "vyrezy": [
+      {
+        "zapad": 21.8,
+        "jih": 44.2,
+        "vychod": 24.7,
+        "sever": 46.3
+      }
+    ],
+    "orientacni_mista": [
+      {
+        "id": "tibiscum",
+        "nazev_na_mape": "Tibiscum",
+        "lat": 45.47,
+        "lon": 22.19
+      }
+    ],
+    "zastavky": [
+      {
+        "id": "tri_proudy",
+        "kotva": "Sílu rozdělí do tří proudů.",
+        "popisek": "Vojsko postupuje ve třech proudech.",
+        "lat": null,
+        "lon": null,
+        "poloha_poznamka": "Text neuvádí, kudy proudy šly. Směry jsou odhad podle průsmyků: Železná vrata, údolí Jiu a řeka Olt."
+      }
+    ],
+    "trasy": [
+      {
+        "kdo": "Římané",
+        "z": "most",
+        "do": "blidaru",
+        "zpusob": "pesky",
+        "body": [
+          [44.72, 22.4],
+          [45.15, 22.3],
+          [45.47, 22.19],
+          [45.51, 22.6],
+          [45.6, 22.93]
+        ],
+        "jistota": "schematicka",
+        "ukaz_u": "tri_proudy"
+      },
+      {
+        "kdo": "Římané",
+        "z": "most",
+        "do": "sarmizegetusa",
+        "zpusob": "pesky",
+        "body": [
+          [44.8, 23.2],
+          [45.18, 23.38],
+          [45.4, 23.38]
+        ],
+        "jistota": "schematicka",
+        "ukaz_u": "tri_proudy"
+      },
+      {
+        "kdo": "Římané",
+        "z": "most",
+        "do": "blidaru",
+        "zpusob": "pesky",
+        "body": [
+          [44.45, 23.6],
+          [44.6, 24.3],
+          [45.1, 24.35],
+          [45.57, 24.27],
+          [45.85, 23.9],
+          [45.86, 23.25]
+        ],
+        "jistota": "schematicka",
+        "ukaz_u": "tri_proudy"
+      }
+    ]
+  },
+  "31": {
+    "vyrezy": [
+      {
+        "zapad": 31.9,
+        "jih": 29.9,
+        "vychod": 48.4,
+        "sever": 41.0
+      }
+    ]
+  },
+  "32": {
+    "zdroj": "Směry podle textu kapitoly (Jantarová stezka, povodí Moravy, Váh) a rozmístění táborů: leiza.de, Marching or temporary camps north to the Middle Danube",
+    "vyrezy": [
+      {
+        "zapad": 15.9,
+        "jih": 48.75,
+        "vychod": 17.5,
+        "sever": 49.75,
+        "priblizeni": true
+      }
+    ],
+    "trasy": [
+      {
+        "kdo": "Římané",
+        "z": "carnuntum",
+        "do": "musov",
+        "zpusob": "pesky",
+        "body": [
+          [48.35, 16.9],
+          [48.62, 16.94],
+          [48.76, 16.85]
+        ],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Římané",
+        "z": "musov",
+        "do": "jevicko",
+        "zpusob": "pesky",
+        "body": [
+          [49.05, 16.6],
+          [49.2, 16.6],
+          [49.45, 16.65]
+        ],
+        "jistota": "schematicka"
+      },
+      {
+        "kdo": "Římané",
+        "z": "brigetio",
+        "do": "trencin",
+        "zpusob": "pesky",
+        "body": [
+          [47.95, 18.0],
+          [48.3, 17.8],
+          [48.6, 17.83]
+        ],
+        "jistota": "schematicka"
+      }
+    ]
+  }
+}

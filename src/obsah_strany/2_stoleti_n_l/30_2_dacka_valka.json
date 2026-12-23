@@ -12,6 +12,10 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "105", "misto": "Drobeta", "odstavecZacina": "Na jaře roku" },
+    { "rok": "106", "misto": "Sarmizegetusa", "odstavecZacina": "Sarmizegetusa Regia stojí" }
+  ],
   "sections": {
     "kontext": [
       

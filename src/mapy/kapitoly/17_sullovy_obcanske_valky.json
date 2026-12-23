@@ -1,0 +1,219 @@
+{
+  "nazev": "Sullovy občanské války",
+  "vyrezy": [{ "zapad": 11.8, "jih": 37.3, "vychod": 27.2, "sever": 42.6 }],
+  "kroky": [
+    {
+      "kotva": "Athény se postaví na Mithridatovu stranu a uzavřou brány.",
+      "rok": "87 až 86 př. n. l.",
+      "popisek": "Sulla obléhá Athény.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Athény padnou roku 86",
+      "rok": "87 až 86 př. n. l.",
+      "popisek": "Sulla dobývá Athény.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U Chaironeie v Boiótii stojí Sulla",
+      "rok": "86 př. n. l.",
+      "popisek": "Sulla poráží Archelaa u Chaironeie.",
+      "poznamky": ["Bod ukazuje město. Bojovalo se v údolí řeky Kéfisos u něj."],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Sulla"
+    },
+    {
+      "kotva": "Roku 85 u bažinatého jezera Kopais nedaleko Orchomenu",
+      "rok": "86 nebo 85 př. n. l.",
+      "popisek": "Sulla poráží Archelaa u Orchomenu.",
+      "poznamky": [
+        "Bojovalo se na rovině mezi Orchomenem a bažinami jezera Kopais, které je dnes vysušené."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Sulla"
+    },
+    {
+      "kotva": "Generál vyrazí vstříc utíkajícím mužům",
+      "rok": "86 nebo 85 př. n. l.",
+      "popisek": "Sulla zastavuje své prchající vojáky.",
+      "poznamky": [
+        "Bojovalo se na rovině mezi Orchomenem a bažinami jezera Kopais, které je dnes vysušené."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Ráno vtrhnou přes sušší vrstvu bláta",
+      "rok": "86 nebo 85 př. n. l.",
+      "popisek": "Římané dobývají Archelaův tábor.",
+      "poznamky": [
+        "Bojovalo se na rovině mezi Orchomenem a bažinami jezera Kopais, které je dnes vysušené."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Mithridates přijme podmínky.",
+      "rok": "85 př. n. l.",
+      "popisek": "Mithridates přijímá mír v Dardanu.",
+      "poznamky": [
+        "Text místo nejmenuje. Podle Plútarcha se Sulla s Mithridatem sešel v Dardanu v Tróadě."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Spojí se s konzulem Luciem Corneliem Cinnou a táhne na Řím.",
+      "rok": "87 př. n. l.",
+      "popisek": "Marius a Cinna dobývají Řím.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Sulla přistane v jižní Itálii roku 83",
+      "rok": "83 př. n. l.",
+      "popisek": "Sulla přistává s vojskem v Brundisiu.",
+      "poznamky": ["Text přístav nejmenuje. Podle Appiána i Plútarcha to bylo Brundisium."],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Samnický vůdce Pontius Telesinus stále drží",
+      "rok": "82 př. n. l.",
+      "popisek": "Telesinus chce osvobodit obléhané Praeneste.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Rozhodující bitva přijde první den listopadu 82",
+      "rok": "82 př. n. l.",
+      "popisek": "Sulla a Crassus vítězí před Collinskou branou.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0,
+      "trasa": "Sulla"
+    },
+    {
+      "kotva": "Křídlo, kde velí Sulla, ztrácí pod náporem",
+      "rok": "82 př. n. l.",
+      "popisek": "Sullovo křídlo ustupuje k hradbám.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Až v průběhu tmy oddíly pravého křídla",
+      "rok": "82 př. n. l.",
+      "popisek": "Crassus vítězí na pravém křídle.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Sulla je soustředí do nedaleké struktury Circu.",
+      "rok": "82 př. n. l.",
+      "popisek": "Sulla nechává pobít zajatce.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [37.98, 23.72],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Athény", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [38.49, 22.85],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Chaironeia", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [38.48, 22.99],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Orchomenos", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad"]
+    },
+    {
+      "gps": [40.08, 26.39],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 6, "nazev": "Dardanos", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Řím", "vysledek": "obcanska_valka" }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [40.64, 17.94],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 8, "nazev": "Brundisium", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.84, 12.89],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Praeneste", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.91, 12.5],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Collinská brána", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravoNad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 2,
+      "kdo": "Sulla",
+      "dolozena": false,
+      "body": [
+        [37.98, 23.72],
+        [38.32, 23.32],
+        [38.49, 22.85]
+      ]
+    },
+    {
+      "krok": 3,
+      "kdo": "Sulla",
+      "dolozena": false,
+      "body": [
+        [38.49, 22.85],
+        [38.48, 22.99]
+      ]
+    },
+    {
+      "krok": 10,
+      "kdo": "Sulla",
+      "dolozena": false,
+      "body": [
+        [40.64, 17.94],
+        [41.09, 14.25],
+        [41.49, 13.83],
+        [41.91, 12.5]
+      ]
+    }
+  ]
+}

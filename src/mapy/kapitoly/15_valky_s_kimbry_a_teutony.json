@@ -1,0 +1,169 @@
+{
+  "nazev": "Války s Kimbry a Teutony",
+  "vyrezy": [{ "zapad": 4, "jih": 42.8, "vychod": 12, "sever": 46.8 }],
+  "kroky": [
+    {
+      "kotva": "Marius je čeká v opevněném táboře u řeky Rhodanus.",
+      "rok": "102 př. n. l.",
+      "popisek": "Marius čeká v táboře a nechává Teutony projít.",
+      "poznamky": [
+        "Tábor se nenašel. Bod leží u dolní Rhôny, kde Marius nechal vyhloubit průplav k moři. Orosius ho klade k soutoku Rhôny a Isère (44.98, 4.86)."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Čas přijde u Aquae Sextiae.",
+      "rok": "102 př. n. l.",
+      "popisek": "Marius poráží Ambrony a Teutony.",
+      "poznamky": [
+        "Bod ukazuje město Aquae Sextiae, dnešní Aix-en-Provence. Bojiště v okolí není bezpečně určené."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Marius"
+    },
+    {
+      "kotva": "Římské oddíly jdou pro vodu k řece",
+      "rok": "102 př. n. l.",
+      "popisek": "Ambroni útočí na Římany u řeky.",
+      "poznamky": [
+        "Bod ukazuje město Aquae Sextiae, dnešní Aix-en-Provence. Bojiště v okolí není bezpečně určené."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Druhý den nastupují Teutoni.",
+      "rok": "102 př. n. l.",
+      "popisek": "Teutoni útočí do svahu.",
+      "poznamky": [
+        "Bod ukazuje město Aquae Sextiae, dnešní Aix-en-Provence. Bojiště v okolí není bezpečně určené."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Marcellův oddíl udeří z rokle.",
+      "rok": "102 př. n. l.",
+      "popisek": "Marcellus útočí Teutonům do zad.",
+      "poznamky": [
+        "Bod ukazuje město Aquae Sextiae, dnešní Aix-en-Provence. Bojiště v okolí není bezpečně určené."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Kimbrové mezitím přešli Alpy.",
+      "rok": "102 př. n. l.",
+      "popisek": "Kimbrové zatlačují Catula od řeky Athesis.",
+      "poznamky": [
+        "Text místo nejmenuje. Podle Livia a Plútarcha Catulus bránil řeku Athesis, dnešní Adiži. Úsek řeky se nezná, bod leží u jejího výstupu z hor."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U řeky Pád se Marius spojí s Catulem.",
+      "rok": "101 př. n. l.",
+      "popisek": "Marius se spojuje s Catulem u řeky Pád.",
+      "poznamky": ["Úsek řeky prameny neuvádějí."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V létě roku 101 se armády střetnou u Vercell.",
+      "rok": "101 př. n. l.",
+      "popisek": "Marius a Catulus porážejí Kimbry.",
+      "poznamky": [
+        "Bod ukazuje město Vercellae, dnešní Vercelli. Plútarchos píše jen o rovině u Vercell. Část badatelů hledá bojiště na dolním Pádu u Roviga a Ferrary."
+      ],
+      "mista": [3],
+      "vyrez": 0,
+      "trasa": "Kimbrové"
+    },
+    {
+      "kotva": "Kimbrové přijdou v ranní mlze.",
+      "rok": "101 př. n. l.",
+      "popisek": "Kimbrové nastupují v ranní mlze.",
+      "poznamky": [
+        "Bod ukazuje město Vercellae, dnešní Vercelli. Plútarchos píše jen o rovině u Vercell. Část badatelů hledá bojiště na dolním Pádu u Roviga a Ferrary."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V táboře za bojištěm zabijí kimbrijské ženy své děti.",
+      "rok": "101 př. n. l.",
+      "popisek": "Kimbrijské ženy v táboře zabíjejí děti i sebe.",
+      "poznamky": [
+        "Bod ukazuje město Vercellae, dnešní Vercelli. Plútarchos píše jen o rovině u Vercell. Část badatelů hledá bojiště na dolním Pádu u Roviga a Ferrary."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [43.7, 4.66],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Rhodanus", "vysledek": null }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [43.53, 5.45],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Aquae Sextiae", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.55, 10.9],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Athesis", "vysledek": "porazka" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [45.32, 8.43],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Vercellae", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [43.31, 5.4],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Massilia" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.46, 9.19],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Mediolanum" }],
+      "strany": ["nad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 1,
+      "kdo": "Marius",
+      "dolozena": true,
+      "body": [
+        [43.7, 4.66],
+        [43.53, 5.45]
+      ]
+    },
+    {
+      "krok": 7,
+      "kdo": "Kimbrové",
+      "dolozena": false,
+      "body": [
+        [45.55, 10.9],
+        [45.4, 9.6],
+        [45.32, 8.43]
+      ]
+    }
+  ]
+}

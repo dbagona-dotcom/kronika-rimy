@@ -12,6 +12,12 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "114", "misto": "Arménie", "odstavecZacina": "Traianus vtáhne do" },
+    { "rok": "115", "misto": "Mezopotámie", "odstavecZacina": "Roku 115 Traianus" },
+    { "rok": "116", "misto": "Ktésifón", "odstavecZacina": "Roku 116 Traianus" },
+    { "rok": "117", "misto": "Selinus", "odstavecZacina": "Srpen roku 117." }
+  ],
   "sections": {
     "kontext": [
       

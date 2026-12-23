@@ -12,6 +12,10 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "90", "misto": "Tolenus", "odstavecZacina": "Konzul Publius Rutilius" },
+    { "rok": "89", "misto": "Asculum", "odstavecZacina": "Roku 89 oblehne" }
+  ],
   "sections": {
     "kontext": [
       

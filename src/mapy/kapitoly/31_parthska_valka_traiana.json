@@ -1,0 +1,169 @@
+{
+  "nazev": "Parthská válka Traiana",
+  "vyrezy": [
+    { "zapad": 21, "jih": 29.9, "vychod": 48.4, "sever": 41 },
+    { "zapad": 31.9, "jih": 29.9, "vychod": 48.4, "sever": 41 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Traianus vtáhne do Arménie a parthský loutkový kandidát",
+      "rok": "114 n. l.",
+      "popisek": "Parthamasiris klade diadém k Traianovým nohám.",
+      "poznamky": [
+        "Text místo nejmenuje. Dio uvádí Elegeiu v Arménii. Bod je poloha z Barrington Atlasu (Pekeriç), hledá se i u Erzurumu."
+      ],
+      "mista": [0],
+      "vyrez": 1,
+      "trasa": "Traianus"
+    },
+    {
+      "kotva": "Nisibis, Singara, Dura Europos.",
+      "rok": "115 n. l.",
+      "popisek": "Města severní Mezopotámie padají jedno po druhém.",
+      "poznamky": [],
+      "mista": [1, 2, 3],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 116 Traianus dobude parthské hlavní město",
+      "rok": "116 n. l.",
+      "popisek": "Traianus dobývá Ktésifón.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Armáda dojde k Perskému zálivu.",
+      "rok": "116 n. l.",
+      "popisek": "Traianus dochází k Perskému zálivu.",
+      "poznamky": [
+        "Bod ukazuje přístav Charax Spasinou, kam Traianus dorazil. Pobřeží tehdy leželo dál ve vnitrozemí než dnes."
+      ],
+      "mista": [5],
+      "vyrez": 1,
+      "trasa": "Traianus"
+    },
+    {
+      "kotva": "Kyrenaika přijde o desítky tisíc obyvatel",
+      "rok": "115 až 117 n. l.",
+      "popisek": "Povstání zachvacuje Kyrenaiku, Kypr a Egypt.",
+      "poznamky": [
+        "Text jmenuje jen Kyrenaiku. Bod ukazuje její hlavní město Kyréné.",
+        "Text jmenuje jen Kypr. Bod ukazuje Salaminu, kterou povstalci zpustošili."
+      ],
+      "mista": [6, 7, 8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Traianus umírá v kilikijském Selinu",
+      "rok": "117 n. l.",
+      "popisek": "Traianus umírá v Selinu.",
+      "poznamky": [],
+      "mista": [9],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [39.82, 40.24],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Elegeia", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [37.07, 41.22],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Nisibis", "vysledek": "vitezstvi" }],
+      "strany": ["nad", "vpravo"]
+    },
+    {
+      "gps": [36.32, 41.86],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 1, "nazev": "Singara", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [34.75, 40.73],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 1, "nazev": "Dura Europos", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [33.09, 44.58],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Ktésifón", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "vpravo"]
+    },
+    {
+      "gps": [30.81, 47.56],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Perský záliv", "vysledek": null }],
+      "strany": ["vlevo", "vlevo"]
+    },
+    {
+      "gps": [32.82, 21.86],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 4, "nazev": "Kyréné", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [35.18, 33.9],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 4, "nazev": "Salamis", "vysledek": null }],
+      "strany": ["vlevo", "vpravo"]
+    },
+    {
+      "gps": [31.2, 29.92],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 4, "nazev": "Alexandrie", "vysledek": null }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [36.27, 32.29],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Selinus", "vysledek": null }],
+      "strany": ["vlevo", "nad"]
+    },
+    {
+      "gps": [36.22, 36.18],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Antiocheia" }],
+      "strany": ["nad", "vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Traianus",
+      "dolozena": false,
+      "body": [
+        [36.22, 36.18],
+        [37.2, 37.6],
+        [38.35, 38.31],
+        [39.9, 39.2],
+        [39.82, 40.24]
+      ]
+    },
+    {
+      "krok": 3,
+      "kdo": "Traianus",
+      "dolozena": false,
+      "body": [
+        [33.09, 44.58],
+        [32.4, 45.8],
+        [31.3, 47.1],
+        [30.81, 47.56]
+      ]
+    }
+  ]
+}

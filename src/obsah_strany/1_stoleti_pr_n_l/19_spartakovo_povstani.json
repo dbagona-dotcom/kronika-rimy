@@ -13,6 +13,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "73", "misto": "Vesuv", "odstavecZacina": "Pretor Gaius Claudius" },
+    { "rok": "72", "misto": "Garganus", "odstavecZacina": "Rok 72 přinese" },
+    { "rok": "71", "misto": "Silarus", "odstavecZacina": "V závěrečné bitvě" }
+  ],
   "sections": {
     "kontext": [
       

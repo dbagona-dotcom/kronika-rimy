@@ -1,0 +1,215 @@
+{
+  "nazev": "Sertorijská válka",
+  "vyrezy": [{ "zapad": -7.4, "jih": 35.5, "vychod": 3.3, "sever": 43 }],
+  "kroky": [
+    {
+      "kotva": "Sertorius porazí proprétora Lucia Fufidea u řeky Baetis",
+      "rok": "80 př. n. l.",
+      "popisek": "Sertorius poráží Fufidia u řeky Baetis.",
+      "poznamky": [
+        "Bojovalo se na břehu řeky Baetis, dnešního Guadalquiviru. Přesné místo prameny neuvádějí, bod leží u dnešní Sevilly."
+      ],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Sertorius"
+    },
+    {
+      "kotva": "Pompeius přitáhne k městu Lauro.",
+      "rok": "76 př. n. l.",
+      "popisek": "Sertorius obléhá Lauro.",
+      "poznamky": [
+        "Lauro se bezpečně neurčilo, leželo nejspíš v okolí Valencie. Bod ukazuje jeden z návrhů, dnešní Llírii. Pleiades nechává otevřené, zda bylo severně, nebo jižně od Valencie."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Pompeius"
+    },
+    {
+      "kotva": "Když se pokusí vyrazit, narazí na Sertoriovy muže",
+      "rok": "76 př. n. l.",
+      "popisek": "Sertorius svírá Pompeia ze dvou stran.",
+      "poznamky": [
+        "Lauro se bezpečně neurčilo, leželo nejspíš v okolí Valencie. Bod ukazuje jeden z návrhů, dnešní Llírii. Pleiades nechává otevřené, zda bylo severně, nebo jižně od Valencie."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Lauro padne.",
+      "rok": "76 př. n. l.",
+      "popisek": "Sertorius dobývá Lauro.",
+      "poznamky": [
+        "Lauro se bezpečně neurčilo, leželo nejspíš v okolí Valencie. Bod ukazuje jeden z návrhů, dnešní Llírii. Pleiades nechává otevřené, zda bylo severně, nebo jižně od Valencie."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U řeky Sucro zasadí Pompeiu těžké ztráty",
+      "rok": "75 př. n. l.",
+      "popisek": "Sertorius a Pompeius bojují u řeky Sucro.",
+      "poznamky": [
+        "Bod ukazuje město Sucro na dolním toku stejnojmenné řeky (dnešní Júcar). Bojiště se přesně nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Pompeius, Metellus"
+    },
+    {
+      "kotva": "Ale Metellus dorazí včas a Sertorius se stáhne.",
+      "rok": "75 př. n. l.",
+      "popisek": "Sertorius ustupuje před Metellem.",
+      "poznamky": [
+        "Bod ukazuje město Sucro na dolním toku stejnojmenné řeky (dnešní Júcar). Bojiště se přesně nezná."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Metellus mezitím posílá Sertoriova zástupce Hirtuleia",
+      "rok": "75 př. n. l.",
+      "popisek": "Metellus poráží Hirtuleia.",
+      "poznamky": [
+        "Text místo nejmenuje. Bod ukazuje Italiku, kde podle Orosia Metellus Hirtuleia porazil. Jiné prameny kladou Hirtuleiovu smrt k Segovii."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 72 pozve Sertoria na hostinu.",
+      "rok": "73 nebo 72 př. n. l.",
+      "popisek": "Perpenna nechává Sertoria zabít při hostině.",
+      "poznamky": ["Text místo nejmenuje. Velleius klade vraždu do Oscy, dnešní Huescy."],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Sertorius"
+    }
+  ],
+  "mista": [
+    {
+      "gps": [37.42, -5.98],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Baetis", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.63, -0.59],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Lauro", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [39.15, -0.44],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Sucro", "vysledek": "obcanska_valka" }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [37.44, -6.04],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Italica", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [42.14, -0.41],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Osca", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.47, -0.4],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Valentia" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.12, 1.25],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Tarraco" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.61, -0.99],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Nové Kartágo" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [35.79, -5.81],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Tingis" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [42.46, 2.86],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Pyreneje" }],
+      "strany": ["nad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Sertorius",
+      "dolozena": false,
+      "body": [
+        [35.79, -5.81],
+        [36.05, -5.75],
+        [36.7, -5.8],
+        [37.42, -5.98]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Pompeius",
+      "dolozena": false,
+      "body": [
+        [42.46, 2.86],
+        [41.98, 2.82],
+        [41.12, 1.25],
+        [40.8, 0.55],
+        [39.95, -0.1],
+        [39.63, -0.59]
+      ]
+    },
+    {
+      "krok": 4,
+      "kdo": "Pompeius",
+      "dolozena": false,
+      "body": [
+        [39.47, -0.4],
+        [39.15, -0.44]
+      ]
+    },
+    {
+      "krok": 4,
+      "kdo": "Metellus",
+      "dolozena": false,
+      "body": [
+        [37.44, -6.04],
+        [37.88, -4.78],
+        [38.05, -3.6],
+        [38.95, -1.9],
+        [39.15, -0.44]
+      ]
+    },
+    {
+      "krok": 7,
+      "kdo": "Sertorius",
+      "dolozena": false,
+      "body": [
+        [39.15, -0.44],
+        [40.2, -1.6],
+        [41.1, -2.6],
+        [41.78, -3.37],
+        [42.3, -1.96],
+        [42.14, -0.41]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "nazev": "Jugurthinská válka",
+  "vyrezy": [{ "zapad": 5.8, "jih": 35.6, "vychod": 13.4, "sever": 42.6 }],
+  "kroky": [
+    {
+      "kotva": "Jugurtha přijede do Říma pod diplomatickou imunitou",
+      "rok": "111 př. n. l.",
+      "popisek": "Jugurtha v Římě nechává zavraždit svědka.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Konzul Albinus utrpí roku 110 drtivou porážku u Suthul.",
+      "rok": "110 až 109 př. n. l.",
+      "popisek": "Jugurtha posílá římskou armádu pod jho.",
+      "poznamky": [
+        "Suthul se nenašel. Barrington Atlas ho s otazníkem klade poblíž Calamy (dnešní Guelma), tam je i bod. Tábor byl navíc přepaden až kus od města, kam Jugurtha Římany vylákal."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vjede v noci do Bocchova tábora s malým doprovodem.",
+      "rok": "105 př. n. l.",
+      "popisek": "Sulla přijíždí za Bocchem vyjednávat.",
+      "poznamky": [
+        "Sallustius místo schůzky nejmenuje. Sulla k Bocchovi vyrazil od Mariova vojska u Cirty."
+      ],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Bocchus přikývne, Jugurthu vyláká na schůzku",
+      "rok": "105 př. n. l.",
+      "popisek": "Bocchus předává Jugurthu Sullovi.",
+      "poznamky": [
+        "Sallustius místo schůzky nejmenuje. Sulla k Bocchovi vyrazil od Mariova vojska u Cirty."
+      ],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pak ho svlečou a uvrhnou do Tullianu",
+      "rok": "104 př. n. l.",
+      "popisek": "Jugurtha umírá ve vězení Tullianum.",
+      "poznamky": ["Vězení Tullianum leží pod Kapitolem u Fóra."],
+      "mista": [0],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 0, "nazev": "Řím", "vysledek": null },
+        { "krok": 4, "nazev": "Řím", "vysledek": null }
+      ],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [36.46, 7.43],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Suthul", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [36.37, 6.61],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Cirta" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [37.06, 10.06],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Utica" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": []
+}

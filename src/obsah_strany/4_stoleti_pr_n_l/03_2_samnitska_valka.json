@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "321", "misto": "Caudium", "odstavecZacina": "V roce 321" },
+    { "rok": "320", "misto": "Luceria", "odstavecZacina": "Roku 320 konzulové" },
+    { "rok": "305", "misto": "Bovianum", "odstavecZacina": "Roku 305 prorazí" }
+  ],
   "sections": {
     "kontext": [
       

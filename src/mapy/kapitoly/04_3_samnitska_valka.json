@@ -1,0 +1,188 @@
+{
+  "nazev": "Třetí samnitská válka",
+  "vyrezy": [
+    { "zapad": 11.5, "jih": 40, "vychod": 17.8, "sever": 43.9 },
+    { "zapad": 11.5, "jih": 41, "vychod": 15.1, "sever": 43.9 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Roku 297 konzul Quintus Fabius Maximus Rullianus",
+      "rok": "297 př. n. l.",
+      "popisek": "Fabius poráží Samnity u Tiferna.",
+      "poznamky": [
+        "Tifernum se nenašlo. Bod ukazuje San Pasquale u Faicchia, které Barrington Atlas uvádí s otazníkem. Druhá možnost je okolí pohoří Matese a řeky Biferno (antický Tifernus) blíž k Bovianu."
+      ],
+      "mista": [0],
+      "vyrez": 1,
+      "trasa": "Fabius"
+    },
+    {
+      "kotva": "Roku 295 se koaliční síly soustředí u Sentina v Umbrii.",
+      "rok": "295 př. n. l.",
+      "popisek": "Fabius vítězí u Sentina, Decius v bitvě padá.",
+      "poznamky": [
+        "Bod ukazuje město Sentinum u dnešního Sassoferrata. Bojovalo se na jeho území, přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 1,
+      "trasa": "Fabius a Decius"
+    },
+    {
+      "kotva": "Vozy vyjedou do Deciova křídla",
+      "rok": "295 př. n. l.",
+      "popisek": "Galské vozy rozrážejí Deciovo křídlo.",
+      "poznamky": [
+        "Bod ukazuje město Sentinum u dnešního Sassoferrata. Bojovalo se na jeho území, přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Decius povolá pontifika.",
+      "rok": "295 př. n. l.",
+      "popisek": "Decius se zasvěcuje podsvětním bohům.",
+      "poznamky": [
+        "Bod ukazuje město Sentinum u dnešního Sassoferrata. Bojovalo se na jeho území, přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Padne probodnut kopími.",
+      "rok": "295 př. n. l.",
+      "popisek": "Decius padá v galských řadách.",
+      "poznamky": [
+        "Bod ukazuje město Sentinum u dnešního Sassoferrata. Bojovalo se na jeho území, přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Na pravém křídle Fabius záměrně vyčkává.",
+      "rok": "295 př. n. l.",
+      "popisek": "Fabius vyčkává a šetří síly.",
+      "poznamky": [
+        "Bod ukazuje město Sentinum u dnešního Sassoferrata. Bojovalo se na jeho území, přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Formace se rozpadají.",
+      "rok": "295 př. n. l.",
+      "popisek": "Samnité a Galové se dávají na útěk.",
+      "poznamky": [
+        "Bod ukazuje město Sentinum u dnešního Sassoferrata. Bojovalo se na jeho území, přesné místo se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 293 konzul Lucius Papirius Cursor oblehne Aquilonii.",
+      "rok": "293 př. n. l.",
+      "popisek": "Cursor poráží Lněnou legii u Aquilonie.",
+      "poznamky": [
+        "Poloha se neví. Bod ukazuje Monte Vairano u Campobassa. Barrington Atlas jako druhou možnost uvádí Lacedonii (41.05, 15.42). Pro oblast u Boviana mluví Livius, podle kterého tam po bitvě utekla samnitská jízda."
+      ],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Samnité postaví do první linie Legio Linteata",
+      "rok": "293 př. n. l.",
+      "popisek": "Lněná legie nastupuje v první linii.",
+      "poznamky": [
+        "Poloha se neví. Bod ukazuje Monte Vairano u Campobassa. Barrington Atlas jako druhou možnost uvádí Lacedonii (41.05, 15.42). Pro oblast u Boviana mluví Livius, podle kterého tam po bitvě utekla samnitská jízda."
+      ],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Cursor vyšle pomocné sbory",
+      "rok": "293 př. n. l.",
+      "popisek": "Pomocné sbory víří prach za samnitskou linií.",
+      "poznamky": [
+        "Poloha se neví. Bod ukazuje Monte Vairano u Campobassa. Barrington Atlas jako druhou možnost uvádí Lacedonii (41.05, 15.42). Pro oblast u Boviana mluví Livius, podle kterého tam po bitvě utekla samnitská jízda."
+      ],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Lněná legie se v panice rozpadne",
+      "rok": "293 př. n. l.",
+      "popisek": "Lněná legie se rozpadá a utíká.",
+      "poznamky": [
+        "Poloha se neví. Bod ukazuje Monte Vairano u Campobassa. Barrington Atlas jako druhou možnost uvádí Lacedonii (41.05, 15.42). Pro oblast u Boviana mluví Livius, podle kterého tam po bitvě utekla samnitská jízda."
+      ],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "A na samém konci sítě čeká Tarentum.",
+      "rok": null,
+      "popisek": "Na jihu leží řecké město Tarentum.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [41.28, 14.48],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Tifernum", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "vpravo"]
+    },
+    {
+      "gps": [43.43, 12.86],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Sentinum", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [41.54, 14.59],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Aquilonia", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [40.47, 17.24],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 11, "nazev": "Tarentum", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vlevo", "vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Fabius",
+      "dolozena": false,
+      "body": [
+        [41.89, 12.49],
+        [41.72, 13.61],
+        [41.28, 14.48]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Fabius a Decius",
+      "dolozena": false,
+      "body": [
+        [41.89, 12.49],
+        [43.02, 11.95],
+        [43.36, 12.57],
+        [43.43, 12.86]
+      ]
+    }
+  ]
+}

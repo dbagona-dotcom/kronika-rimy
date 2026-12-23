@@ -1,0 +1,187 @@
+{
+  "nazev": "Druhá makedonská válka",
+  "vyrezy": [{ "zapad": 18.9, "jih": 37.2, "vychod": 24.6, "sever": 41.4 }],
+  "kroky": [
+    {
+      "kotva": "Oblehne Atrax v Thessálii a drží ho měsíce.",
+      "rok": "198 př. n. l.",
+      "popisek": "Atrax odolává obléhání.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Flamininus"
+    },
+    {
+      "kotva": "Římané několikrát zaútočí na jeho linii obrany",
+      "rok": "199 až 198 př. n. l.",
+      "popisek": "Makedonci brání soutěsku řeky Aous.",
+      "poznamky": [
+        "Text průsmyk nejmenuje. Filip bránil soutěsku řeky Aous (dnešní Vjosa) u Antigoneie. Přesné místo linie se nezná."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Svolá kongres Achájského spolku v Sikyonu",
+      "rok": "198 př. n. l.",
+      "popisek": "Achájci přecházejí na římskou stranu.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Rok předtím se Flamininus s králem setkali u Nikaie",
+      "rok": "198 př. n. l.",
+      "popisek": "Flamininus a Filip jednají o míru u Nikaie.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Bitva u Kynoskefal začne bez plánování.",
+      "rok": "197 př. n. l.",
+      "popisek": "Flamininus poráží makedonskou falangu.",
+      "poznamky": [
+        "Bod ukazuje kopce severně od obce Zoodochos Pigi, kam bitvu klade N. G. L. Hammond. Jiné návrhy leží v téže pahorkatině dál na východ, Pleiades má orientační bod 39.25, 22.75."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pravé křídlo falangy bojuje z kopce dolů",
+      "rok": "197 př. n. l.",
+      "popisek": "Pravé křídlo falangy tlačí Římany dolů.",
+      "poznamky": [
+        "Bod ukazuje kopce severně od obce Zoodochos Pigi, kam bitvu klade N. G. L. Hammond. Jiné návrhy leží v téže pahorkatině dál na východ, Pleiades má orientační bod 39.25, 22.75."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vezme dvacet manipulů z vítězícího pravého křídla",
+      "rok": "197 př. n. l.",
+      "popisek": "Římský tribun útočí falanze do zad.",
+      "poznamky": [
+        "Bod ukazuje kopce severně od obce Zoodochos Pigi, kam bitvu klade N. G. L. Hammond. Jiné návrhy leží v téže pahorkatině dál na východ, Pleiades má orientační bod 39.25, 22.75."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Král prchá.",
+      "rok": "197 př. n. l.",
+      "popisek": "Filip prchá z bojiště.",
+      "poznamky": [
+        "Bod ukazuje kopce severně od obce Zoodochos Pigi, kam bitvu klade N. G. L. Hammond. Jiné návrhy leží v téže pahorkatině dál na východ, Pleiades má orientační bod 39.25, 22.75."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Následujícího roku Flamininus vystoupí na Isthmijských hrách",
+      "rok": "196 př. n. l.",
+      "popisek": "Flamininus vyhlašuje svobodu řeckých měst.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vyklidí i Korint, Chalkidu a Demetrias.",
+      "rok": "194 př. n. l.",
+      "popisek": "Římané vyklízejí Korint, Chalkidu a Demetrias.",
+      "poznamky": [],
+      "mista": [6, 7, 8],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [39.57, 22.19],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Atrax", "vysledek": "porazka" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [40.31, 20.17],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Aous", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.98, 22.71],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 2, "nazev": "Sikyon", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [38.81, 22.62],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 3, "nazev": "Nikaia", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.37, 22.41],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Kynoskefalai", "vysledek": "vitezstvi" }],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [37.92, 22.99],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 8, "nazev": "Isthmia", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.91, 22.88],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Korint", "vysledek": null }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [38.46, 23.62],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Chalkis", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.35, 22.92],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Demetrias", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [40.72, 19.47],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Apollonia" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [40.75, 22.52],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Pella" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Flamininus",
+      "dolozena": false,
+      "body": [
+        [40.31, 20.17],
+        [39.75, 20.95],
+        [39.45, 21.65],
+        [39.57, 22.19]
+      ]
+    }
+  ]
+}
