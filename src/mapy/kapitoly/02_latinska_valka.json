@@ -1,0 +1,224 @@
+{
+  "nazev": "Latinská válka",
+  "vyrezy": [
+    { "zapad": 12.1, "jih": 40.6, "vychod": 14.8, "sever": 42.4 },
+    { "zapad": 12.35, "jih": 41.35, "vychod": 13.1, "sever": 42.05, "priblizeni": true }
+  ],
+  "kroky": [
+    {
+      "kotva": "Setkají se u Veseris poblíž Vesuvu",
+      "rok": "340 př. n. l.",
+      "popisek": "Decius umírá a Torquatus poráží Latiny u Veseris.",
+      "poznamky": [
+        "Veseris se nepodařilo najít, Pleiades ho vede jako neurčený. Bod leží na severním úpatí Vesuvu podle Livia 8.8.19. Proti tomu stojí, že poražení podle Livia utekli do Minturn a Vescie, tedy daleko na sever k řece Liris, a že Diodóros zná z tohoto roku jen bitvu u Suessy."
+      ],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Decius a Torquatus"
+    },
+    {
+      "kotva": "Před bitvou přinese věštec zprávu.",
+      "rok": "340 př. n. l.",
+      "popisek": "Decius se zasvěcuje podsvětním bohům.",
+      "poznamky": [
+        "Veseris se nepodařilo najít, Pleiades ho vede jako neurčený. Bod leží na severním úpatí Vesuvu podle Livia 8.8.19. Proti tomu stojí, že poražení podle Livia utekli do Minturn a Vescie, tedy daleko na sever k řece Liris, a že Diodóros zná z tohoto roku jen bitvu u Suessy."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vjede přímo do středu latinských řad.",
+      "rok": "340 př. n. l.",
+      "popisek": "Decius padá uprostřed latinských řad.",
+      "poznamky": [
+        "Veseris se nepodařilo najít, Pleiades ho vede jako neurčený. Bod leží na severním úpatí Vesuvu podle Livia 8.8.19. Proti tomu stojí, že poražení podle Livia utekli do Minturn a Vescie, tedy daleko na sever k řece Liris, a že Diodóros zná z tohoto roku jen bitvu u Suessy."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Torquatus pravé křídlo drží a bitvu dorazí.",
+      "rok": "340 př. n. l.",
+      "popisek": "Torquatus vítězí na pravém křídle.",
+      "poznamky": [
+        "Veseris se nepodařilo najít, Pleiades ho vede jako neurčený. Bod leží na severním úpatí Vesuvu podle Livia 8.8.19. Proti tomu stojí, že poražení podle Livia utekli do Minturn a Vescie, tedy daleko na sever k řece Liris, a že Diodóros zná z tohoto roku jen bitvu u Suessy."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Jeho vlastní syn rozkaz porušil.",
+      "rok": "340 př. n. l.",
+      "popisek": "Torquatus dává popravit syna za porušení rozkazu.",
+      "poznamky": [
+        "Veseris se nepodařilo najít, Pleiades ho vede jako neurčený. Bod leží na severním úpatí Vesuvu podle Livia 8.8.19. Proti tomu stojí, že poražení podle Livia utekli do Minturn a Vescie, tedy daleko na sever k řece Liris, a že Diodóros zná z tohoto roku jen bitvu u Suessy."
+      ],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Ještě téhož roku se Kampánci pokusí o nový střet u Trifana",
+      "rok": "340 př. n. l.",
+      "popisek": "Torquatus vítězí u Trifana.",
+      "poznamky": [
+        "Livius klade Trifanum mezi Sinuessu a Minturny. Samotné místo se nenašlo. Bod leží uprostřed mezi oběma městy."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Torquatus"
+    },
+    {
+      "kotva": "Tibur se vzdá.",
+      "rok": "338 př. n. l.",
+      "popisek": "Tibur se vzdává Římu.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Aricia se vzdá.",
+      "rok": "338 př. n. l.",
+      "popisek": "Aricia se vzdává Římu.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Lanuvium se vzdá.",
+      "rok": "338 př. n. l.",
+      "popisek": "Lanuvium se vzdává Římu.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Velitrae, která se ke vzpouře přidala",
+      "rok": "338 př. n. l.",
+      "popisek": "Řím nechává strhnout hradby města Velitrae.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Pedum se brání jako poslední",
+      "rok": "338 př. n. l.",
+      "popisek": "Řím dobývá Pedum.",
+      "poznamky": [
+        "Pedum leželo mezi Tiburem a Praeneste. Často se spojuje s dnešním Gallicano nel Lazio, tam je i bod. Barrington Atlas uvádí s otazníkem Corcolle (41.91, 12.74)."
+      ],
+      "mista": [6],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Antium, přístav na tyrhénském pobřeží",
+      "rok": "338 př. n. l.",
+      "popisek": "Antium se vzdává a Řím mu bere lodě.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Capua dostane občanství bez hlasovacích práv.",
+      "rok": "338 př. n. l.",
+      "popisek": "Capua dostává občanství bez volebního práva.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.87, 14.4],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Veseris", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.2, 13.83],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Trifanum", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.96, 12.8],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 6, "nazev": "Tibur", "vysledek": "vitezstvi" }],
+      "strany": ["nad", "vpravo"]
+    },
+    {
+      "gps": [41.72, 12.67],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 7, "nazev": "Aricia", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "vlevo"]
+    },
+    {
+      "gps": [41.67, 12.7],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 8, "nazev": "Lanuvium", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoPod", "vlevo"]
+    },
+    {
+      "gps": [41.69, 12.78],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Velitrae", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [41.87, 12.82],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Pedum", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [41.46, 12.63],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 11, "nazev": "Antium", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "vpravo"]
+    },
+    {
+      "gps": [41.09, 14.25],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 12, "nazev": "Capua", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vlevo", "vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Decius a Torquatus",
+      "dolozena": true,
+      "body": [
+        [41.89, 12.49],
+        [42.01, 13.61],
+        [42.12, 13.84],
+        [41.09, 14.25],
+        [40.87, 14.4]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Torquatus",
+      "dolozena": false,
+      "body": [
+        [40.87, 14.4],
+        [41.09, 14.25],
+        [41.2, 13.83]
+      ]
+    }
+  ]
+}

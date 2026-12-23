@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "67", "misto": "Jotapata", "odstavecZacina": "Jotapata v Galileji" },
+    { "rok": "70", "misto": "Jeruzalém", "odstavecZacina": "Titus Flavius Vespasianus" },
+    { "rok": "73", "misto": "Masada", "odstavecZacina": "Roku 73 ji" }
+  ],
   "sections": {
     "kontext": [
       

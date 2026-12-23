@@ -13,6 +13,10 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "343", "misto": "Gaurus", "odstavecZacina": "První střet přijde" },
+    { "rok": "343", "misto": "Saticula", "odstavecZacina": "U Saticula to" }
+  ],
   "sections": {
     "kontext": [
 

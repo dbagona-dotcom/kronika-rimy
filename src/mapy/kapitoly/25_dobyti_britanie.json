@@ -1,0 +1,217 @@
+{
+  "nazev": "Dobytí Británie",
+  "vyrezy": [
+    { "zapad": -4.6, "jih": 41.4, "vychod": 13.4, "sever": 55.2 },
+    { "zapad": -4.6, "jih": 50.1, "vychod": 2.1, "sever": 55.2 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Flotila přistane u Richborough.",
+      "rok": "43 n. l.",
+      "popisek": "Plautiovo vojsko se vyloďuje bez odporu.",
+      "poznamky": [
+        "Bod ukazuje Rutupiae (Richborough), kde se našel opevněný předmostí z doby invaze. Část badatelů klade hlavní vylodění na jižní pobřeží k Chichesteru. Dio místo neuvádí, píše jen o třech proudech."
+      ],
+      "mista": [0],
+      "vyrez": 1,
+      "trasa": "Plautius"
+    },
+    {
+      "kotva": "Caratak a Togodumnus shromáždí koalici na řece Medway.",
+      "rok": "43 n. l.",
+      "popisek": "Britové brání přechod řeky Medway.",
+      "poznamky": ["Dio řeku nejmenuje, Medway je moderní určení. Bod leží jižně od Rochesteru."],
+      "mista": [1],
+      "vyrez": 1,
+      "trasa": "Plautius"
+    },
+    {
+      "kotva": "Pak ze severu, bez varování zaútočí Batavci.",
+      "rok": "43 n. l.",
+      "popisek": "Batavci přeplouvají řeku a útočí zezadu.",
+      "poznamky": ["Dio řeku nejmenuje, Medway je moderní určení. Bod leží jižně od Rochesteru."],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Hosidius Geta vede útok přes otevřený svah",
+      "rok": "43 n. l.",
+      "popisek": "Geta uniká obklíčení.",
+      "poznamky": ["Dio řeku nejmenuje, Medway je moderní určení. Bod leží jižně od Rochesteru."],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Britská linie se na konci druhého dne zlomí.",
+      "rok": "43 n. l.",
+      "popisek": "Druhý den Britové ustupují za Temži.",
+      "poznamky": ["Dio řeku nejmenuje, Medway je moderní určení. Bod leží jižně od Rochesteru."],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Přechod Temže stojí Římany další krev.",
+      "rok": "43 n. l.",
+      "popisek": "Římané přecházejí Temži.",
+      "poznamky": [
+        "Dio píše o brodu blízko ústí a o mostu výš po proudu. Místo se nezná, bod ukazuje pozdější Londinium."
+      ],
+      "mista": [2],
+      "vyrez": 1,
+      "trasa": "Plautius"
+    },
+    {
+      "kotva": "Přijme velení, vpochoduje do Camuloduna",
+      "rok": "43 n. l.",
+      "popisek": "Claudius vstupuje do Camuloduna.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 1,
+      "trasa": "Claudius"
+    },
+    {
+      "kotva": "Na jihozápad se stáčí II. Augusta.",
+      "rok": "43 až 47 n. l.",
+      "popisek": "Vespasianus dobývá hradiště na jihozápadě.",
+      "poznamky": [
+        "Text jednotlivá hradiště nejmenuje. Bod ukazuje Maiden Castle v Dorsetu, zástupce hradišť v oblasti Vespasianova tažení."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 51 ho nový místodržitel Publius Ostorius Scapula",
+      "rok": "50 nebo 51 n. l.",
+      "popisek": "Ostorius poráží Carataka ve Walesu.",
+      "poznamky": [
+        "Tacitus popisuje kopec nad řekou v zemi Ordoviků. Bod ukazuje Cefn Carnedd u Caersws. Dalšími kandidáty jsou Caer Caradoc, Llanymynech nebo Breiddin."
+      ],
+      "mista": [5],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Caratak uprchne na sever ke královně Brigantů Cartimandui",
+      "rok": "51 n. l.",
+      "popisek": "Cartimandua vydává Carataka Římanům.",
+      "poznamky": [
+        "Text místo neuvádí. Bod ukazuje Stanwick, velké opevněné sídlo Brigantů, které se s Cartimanduou spojuje."
+      ],
+      "mista": [6],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Je odvlečen do Říma.",
+      "rok": "51 n. l.",
+      "popisek": "Claudius dává Caratakovi milost.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [51.29, 1.33],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Richborough", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [51.36, 0.46],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Medway", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "vlevoPod"]
+    },
+    {
+      "gps": [51.51, -0.06],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Temže", "vysledek": "vitezstvi" }],
+      "strany": ["nad", "vlevo"]
+    },
+    {
+      "gps": [51.89, 0.9],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Camulodunum", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad", "vpravo"]
+    },
+    {
+      "gps": [50.69, -2.47],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "II. Augusta", "vysledek": "vitezstvi" }],
+      "strany": ["pod", "vpravo"]
+    },
+    {
+      "gps": [52.51, -3.47],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 8, "nazev": "Caratakova poslední bitva", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad", "vpravo"]
+    },
+    {
+      "gps": [54.5, -1.72],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Brigantové", "vysledek": null }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 10, "nazev": "Řím", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [50.73, 1.62],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Gesoriacum" }],
+      "strany": ["vpravoPod", "vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Plautius",
+      "dolozena": false,
+      "body": [
+        [50.73, 1.62],
+        [50.95, 1.6],
+        [51.29, 1.33]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Plautius",
+      "dolozena": false,
+      "body": [
+        [51.29, 1.33],
+        [51.27, 1.05],
+        [51.36, 0.46]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Plautius",
+      "dolozena": false,
+      "body": [
+        [51.36, 0.46],
+        [51.42, 0.2],
+        [51.51, -0.06]
+      ]
+    },
+    {
+      "krok": 6,
+      "kdo": "Claudius",
+      "dolozena": false,
+      "body": [
+        [51.51, -0.06],
+        [51.7, 0.45],
+        [51.89, 0.9]
+      ]
+    }
+  ]
+}

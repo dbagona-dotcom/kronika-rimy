@@ -1,0 +1,211 @@
+{
+  "nazev": "Syrská válka",
+  "vyrezy": [{ "zapad": 21.6, "jih": 37.2, "vychod": 31.2, "sever": 41.6 }],
+  "kroky": [
+    {
+      "kotva": "Antiochos obsadí Thermopyly a opakuje defenzivní scénář",
+      "rok": "191 př. n. l.",
+      "popisek": "Glabrio útočí na Thermopyly.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Bývalý konzul Marcus Porcius Cato vezme oddíl",
+      "rok": "191 př. n. l.",
+      "popisek": "Cato obchází průsmyk horskou stezkou.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Za úsvitu udeří na seleukovský tábor seshora",
+      "rok": "191 př. n. l.",
+      "popisek": "Cato útočí shora na Antiochův tábor.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Dvě námořní bitvy situaci změní",
+      "rok": "191 př. n. l.",
+      "popisek": "Římské loďstvo vítězí u Koryku a Mionnesu.",
+      "poznamky": [
+        "Bitva se odehrála na moři u mysu Korykos na jih od Erythrai. Přesné místo se nezná.",
+        "Bitva se odehrála na moři u mysu Myonnesos mezi Teem a Samem. Přesné místo se nezná."
+      ],
+      "mista": [1, 2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Lucius Cornelius Scipio přejde s armádou do Asie.",
+      "rok": "190 př. n. l.",
+      "popisek": "Scipionové přecházejí s armádou do Asie.",
+      "poznamky": [
+        "Bod leží na asijském břehu Hellespontu. Místo přepravy Livius neuvádí, armáda pak šla přes Dardanos."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Před samotnou bitvou ale onemocní a zůstane v přístavu Elaia.",
+      "rok": "190 př. n. l.",
+      "popisek": "Scipio Africanus zůstává nemocný v Elaii.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Scipionové"
+    },
+    {
+      "kotva": "Obě armády nastoupí na pláni u Magnésie.",
+      "rok": "190 př. n. l.",
+      "popisek": "Řím a Eumenes porážejí Antiocha u Magnésie.",
+      "poznamky": [
+        "Bojovalo se na rovině u Magnésie pod Sipylem, dnešní Manisy. Přesné místo se nezná."
+      ],
+      "mista": [5],
+      "vyrez": 0,
+      "trasa": "Lucius Scipio"
+    },
+    {
+      "kotva": "Srpové vozy vyjedou jako první.",
+      "rok": "190 př. n. l.",
+      "popisek": "Eumenes rozhání srpové vozy.",
+      "poznamky": [
+        "Bojovalo se na rovině u Magnésie pod Sipylem, dnešní Manisy. Přesné místo se nezná."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vede katafrakty do římského levého křídla",
+      "rok": "190 př. n. l.",
+      "popisek": "Antiochos prolamuje římské levé křídlo.",
+      "poznamky": [
+        "Bojovalo se na rovině u Magnésie pod Sipylem, dnešní Manisy. Přesné místo se nezná."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Sloni pod tlakem střel a hluku se splaší",
+      "rok": "190 př. n. l.",
+      "popisek": "Sloni se plaší a rozbíjejí falangu.",
+      "poznamky": [
+        "Bojovalo se na rovině u Magnésie pod Sipylem, dnešní Manisy. Přesné místo se nezná."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Mír podepsaný roku 188 v Apameii",
+      "rok": "188 př. n. l.",
+      "popisek": "Řím a Antiochos uzavírají mír v Apameii.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 183 Římané vypátrají Hannibala v Bithýnii.",
+      "rok": "183 př. n. l.",
+      "popisek": "Hannibal si v Bithýnii bere život.",
+      "poznamky": ["Text místo nejmenuje. Podle Plútarcha žil Hannibal u vesnice Libyssa."],
+      "mista": [7],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [38.8, 22.53],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Thermopyly", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [38.08, 26.57],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Korykos", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [37.99, 26.83],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Mionnesos", "vysledek": "vitezstvi" }],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [40.2, 26.55],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Hellespont", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [38.94, 27.06],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Elaia", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [38.66, 27.5],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Magnésie", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [38.07, 30.17],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Apameia", "vysledek": null }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [40.79, 29.54],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 11, "nazev": "Libyssa", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.13, 27.19],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Pergamon" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.94, 27.34],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Efesos" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 5,
+      "kdo": "Scipionové",
+      "dolozena": true,
+      "body": [
+        [40.2, 26.55],
+        [39.96, 26.27],
+        [39.62, 26.95],
+        [39.3, 26.95],
+        [38.94, 27.06]
+      ]
+    },
+    {
+      "krok": 6,
+      "kdo": "Lucius Scipio",
+      "dolozena": false,
+      "body": [
+        [38.94, 27.06],
+        [38.95, 27.6],
+        [38.66, 27.5]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "nazev": "Druhá samnitská válka",
+  "vyrezy": [{ "zapad": 12.1, "jih": 40.5, "vychod": 15.8, "sever": 42.2 }],
+  "kroky": [
+    {
+      "kotva": "Neapolis přejde pod římskou ochranu.",
+      "rok": "326 př. n. l.",
+      "popisek": "Neapolis přechází na stranu Říma.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Cesta vede přes úzkou soutěsku u Caudium.",
+      "rok": "321 př. n. l.",
+      "popisek": "Samnité zavírají římskou armádu v soutěsce.",
+      "poznamky": [
+        "Bod ukazuje Forchii podle Barrington Atlasu, v údolí mezi Arienzem a Arpaiou. Další návrhy jsou údolí mezi Arpaiou a Montesarchiem a údolí mezi Sant'Agata de' Goti a Moianem. Liviův popis terénu přesně nesedí na žádné z nich."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Postumius a Veturius"
+    },
+    {
+      "kotva": "Samnitský velitel Gaius Pontius zavřel past",
+      "rok": "321 př. n. l.",
+      "popisek": "Pontius uzavírá soutěsku na obou koncích.",
+      "poznamky": [
+        "Bod ukazuje Forchii podle Barrington Atlasu, v údolí mezi Arienzem a Arpaiou. Další návrhy jsou údolí mezi Arpaiou a Montesarchiem a údolí mezi Sant'Agata de' Goti a Moianem. Liviův popis terénu přesně nesedí na žádné z nich."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Celá armáda sedí v horském koridoru.",
+      "rok": "321 př. n. l.",
+      "popisek": "Římanům v soutěsce docházejí zásoby.",
+      "poznamky": [
+        "Bod ukazuje Forchii podle Barrington Atlasu, v údolí mezi Arienzem a Arpaiou. Další návrhy jsou údolí mezi Arpaiou a Montesarchiem a údolí mezi Sant'Agata de' Goti a Moianem. Liviův popis terénu přesně nesedí na žádné z nich."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pontius nechá postavit oblouk ze tří kopí.",
+      "rok": "321 př. n. l.",
+      "popisek": "Římané procházejí pod jhem.",
+      "poznamky": [
+        "Bod ukazuje Forchii podle Barrington Atlasu, v údolí mezi Arienzem a Arpaiou. Další návrhy jsou údolí mezi Arpaiou a Montesarchiem a údolí mezi Sant'Agata de' Goti a Moianem. Liviův popis terénu přesně nesedí na žádné z nich."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V Římě senát smlouvu odmítne ratifikovat.",
+      "rok": "321 př. n. l.",
+      "popisek": "Senát odmítá smlouvu a vydává oba konzuly.",
+      "poznamky": [
+        "Bod ukazuje Forchii podle Barrington Atlasu, v údolí mezi Arienzem a Arpaiou. Další návrhy jsou údolí mezi Arpaiou a Montesarchiem a údolí mezi Sant'Agata de' Goti a Moianem. Liviův popis terénu přesně nesedí na žádné z nich."
+      ],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 320 konzulové Lucius Papirius Cursor",
+      "rok": "320 př. n. l.",
+      "popisek": "Cursor a Philo dobývají Lucerii.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V roce 315 Samnité zvítězí u Lautulae",
+      "rok": "315 př. n. l.",
+      "popisek": "Samnité vítězí u Lautulae.",
+      "poznamky": [
+        "Lautulae je průsmyk nad Tarracinou, dnešní Terracinou. Bod je orientační poloha z Pleiades, přesné bojiště se nezná."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Přímá trasa z Říma do Capuy",
+      "rok": "312 př. n. l.",
+      "popisek": "Appius Claudius staví silnici z Říma do Capuy.",
+      "poznamky": ["Bod ukazuje Capuu, konec prvního úseku silnice."],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Luceria v Apulii roku 314, Saticula, Interamna.",
+      "rok": "314 př. n. l.",
+      "popisek": "Kolonie vznikají v Lucerii, Saticule a Interamně.",
+      "poznamky": [
+        "Myslí se Interamna Lirenas v údolí řeky Liris, ne Interamna v Umbrii (dnešní Terni)."
+      ],
+      "mista": [2, 5, 6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Zaútočí na Bovianum, kmenové centrum Pentrijských Samnitů.",
+      "rok": "305 př. n. l.",
+      "popisek": "Řím dobývá Bovianum.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.84, 14.25],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Neapolis", "vysledek": "vitezstvi" }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [41.03, 14.54],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Caudinské soutěsky", "vysledek": "porazka" }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [41.51, 15.34],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 6, "nazev": "Luceria", "vysledek": "vitezstvi" },
+        { "krok": 9, "nazev": "Luceria", "vysledek": null }
+      ],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.32, 13.26],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Lautulae", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.09, 14.25],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 8, "nazev": "Capua", "vysledek": null }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [41.09, 14.5],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Saticula", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.43, 13.75],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 9, "nazev": "Interamna", "vysledek": null }],
+      "strany": ["vlevoNad"]
+    },
+    {
+      "gps": [41.49, 14.47],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Bovianum", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.04, 14.36],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Calatia" }],
+      "strany": ["vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 1,
+      "kdo": "Postumius a Veturius",
+      "dolozena": true,
+      "body": [
+        [41.04, 14.36],
+        [41.03, 14.54]
+      ]
+    }
+  ]
+}

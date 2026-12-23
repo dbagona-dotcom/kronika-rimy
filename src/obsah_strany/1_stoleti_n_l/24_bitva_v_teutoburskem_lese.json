@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "9", "misto": "Teutoburský les", "odstavecZacina": "Kolona vstoupí do" },
+    { "rok": "15", "misto": "Dlouhé mosty", "odstavecZacina": "Ještě téhož roku" },
+    { "rok": "16", "misto": "Weser", "odstavecZacina": "Roku 16 Germanicus" }
+  ],
   "sections": {
     "kontext": [
       "Čtyřicet let Augustovy vlády se na říši podepsalo. Silnice z kamene spojují provincie od Hispánie po Sýrii. Obchod proudí pod ochranou práva. Galie, krvavě dobytá za Caesarových osmi let, pomalu přijímá latinský jazyk, římské stavby a provinciální správu. Augustovi je dvaašedesát let. Říká se mu otec vlasti.",

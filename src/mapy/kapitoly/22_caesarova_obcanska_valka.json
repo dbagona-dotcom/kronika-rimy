@@ -1,0 +1,415 @@
+{
+  "nazev": "Caesarova občanská válka",
+  "vyrezy": [
+    { "zapad": -6.6, "jih": 30, "vychod": 33.8, "sever": 46 },
+    { "zapad": 10.5, "jih": 39.5, "vychod": 20.5, "sever": 44.6 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Caesar překračuje Rubikon a zamíří na jih.",
+      "rok": "49 př. n. l.",
+      "popisek": "Caesar překračuje Rubikon a táhne na jih.",
+      "poznamky": [
+        "Která z říček mezi Cesenou a Rimini je antický Rubikon, se neví. Uvádějí se Rubicone, Pisciatello a Uso."
+      ],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Bere Ariminum, po něm Arretium a doráží na Corfinium.",
+      "rok": "49 př. n. l.",
+      "popisek": "Caesar obsazuje Ariminum, Arretium a Corfinium.",
+      "poznamky": [],
+      "mista": [1, 2, 3],
+      "vyrez": 1,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Pompeius zjišťuje, že italské legie",
+      "rok": "49 př. n. l.",
+      "popisek": "Pompeius odplouvá z Brundisia do Řecka.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 1,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Caesar vstupuje do Říma.",
+      "rok": "49 př. n. l.",
+      "popisek": "Caesar vstupuje do Říma a nabízí milost.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 1,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "U hispánského Ilerdy drží dvě zkušené pompeiánské legie",
+      "rok": "49 př. n. l.",
+      "popisek": "Pompeiovy legie u Ilerdy kapitulují.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Přeplouvá na epirský břeh s tím co má.",
+      "rok": "48 př. n. l.",
+      "popisek": "Caesar se v zimě vyloďuje v Epiru.",
+      "poznamky": ["Text místo nejmenuje. Caesar přistál u Palaeste, dnešní Palasa v Albánii."],
+      "mista": [7],
+      "vyrez": 1,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Poté Caesar zaútočí a začne stavět příkopy u Dyrrhachia.",
+      "rok": "48 př. n. l.",
+      "popisek": "Caesar obkličuje Pompeia u Dyrrhachia.",
+      "poznamky": ["Bod leží jižně od města Dyrrhachium, kde stály obě linie opevnění."],
+      "mista": [8],
+      "vyrez": 1,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "V jedné noci prorazí pompeiánská pěchota vnější val",
+      "rok": "48 př. n. l.",
+      "popisek": "Pompeius proráží Caesarovy linie.",
+      "poznamky": ["Bod leží jižně od města Dyrrhachium, kde stály obě linie opevnění."],
+      "mista": [8],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Ustoupí hluboko do Thesálie.",
+      "rok": "48 př. n. l.",
+      "popisek": "Caesar ustupuje do Thessálie.",
+      "poznamky": ["Bod leží jižně od města Dyrrhachium, kde stály obě linie opevnění."],
+      "mista": [8],
+      "vyrez": 1
+    },
+    {
+      "kotva": "U Farsalu v Thesálii dojde k bitvě 9. srpna 48.",
+      "rok": "48 př. n. l.",
+      "popisek": "Caesar poráží Pompeia u Farsalu.",
+      "poznamky": [
+        "Bojovalo se na rovině u řeky Enipeus severně od Farsalu. Přesné místo je sporné."
+      ],
+      "mista": [9],
+      "vyrez": 0,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Uprostřed pole.",
+      "rok": "48 př. n. l.",
+      "popisek": "Caesarovi legionáři se v půli pole zastavují.",
+      "poznamky": [
+        "Bojovalo se na rovině u řeky Enipeus severně od Farsalu. Přesné místo je sporné."
+      ],
+      "mista": [9],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Muži nevrhají pila.",
+      "rok": "48 př. n. l.",
+      "popisek": "Caesarova záloha rozhání Pompeiovu jízdu.",
+      "poznamky": [
+        "Bojovalo se na rovině u řeky Enipeus severně od Farsalu. Přesné místo je sporné."
+      ],
+      "mista": [9],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pompeius prchá k moři ještě před koncem bitvy.",
+      "rok": "48 př. n. l.",
+      "popisek": "Pompeius prchá k moři.",
+      "poznamky": [
+        "Bojovalo se na rovině u řeky Enipeus severně od Farsalu. Přesné místo je sporné."
+      ],
+      "mista": [9],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Zamíří do Egypta.",
+      "rok": "48 př. n. l.",
+      "popisek": "Ptolemaiovi lidé zabíjejí Pompeia u pobřeží.",
+      "poznamky": ["Text místo nejmenuje. Pompeia zabili při přistání u Pelusia."],
+      "mista": [10],
+      "vyrez": 0,
+      "trasa": "Pompeius"
+    },
+    {
+      "kotva": "Ptolemaios zahájí obléhání Alexandrie.",
+      "rok": "48 až 47 př. n. l.",
+      "popisek": "Ptolemaios obléhá Caesara v Alexandrii.",
+      "poznamky": [],
+      "mista": [11],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Teprve příchod spojeneckých legií z Malé Asie",
+      "rok": "48 až 47 př. n. l.",
+      "popisek": "Posily z Asie vysvobozují Caesara.",
+      "poznamky": [],
+      "mista": [11],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Cato se po prohrané bitvě u Thapsu roku 46",
+      "rok": "46 př. n. l.",
+      "popisek": "Caesar vítězí u Thapsu, Cato si bere život v Utice.",
+      "poznamky": [],
+      "mista": [12],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pompeiův syn Gnaeus roku 45 u Mundy zaujme",
+      "rok": "45 př. n. l.",
+      "popisek": "Caesar poráží Pompeiovy syny u Mundy.",
+      "poznamky": [
+        "Poloha Mundy je sporná. Bod ukazuje Cerro de las Camorras podle Barrington Atlasu, který dává otazník. Hledá se v okolí Osuny a La Lantejuely."
+      ],
+      "mista": [13],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V kritickém okamžiku Caesar sesedá z koně.",
+      "rok": "45 př. n. l.",
+      "popisek": "Caesar jde pěšky do první řady.",
+      "poznamky": [
+        "Poloha Mundy je sporná. Bod ukazuje Cerro de las Camorras podle Barrington Atlasu, který dává otazník. Hledá se v okolí Osuny a La Lantejuely."
+      ],
+      "mista": [13],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Patnáctého března roku 44 vstoupí Caesar",
+      "rok": "44 př. n. l.",
+      "popisek": "Spiklenci zabíjejí Caesara v Pompeiově kurii.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [44.1, 12.38],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Rubikon", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoNad", "nad"]
+    },
+    {
+      "gps": [44.06, 12.56],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 1, "nazev": "Ariminum", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravoNad", "vpravo"]
+    },
+    {
+      "gps": [43.47, 11.86],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 1, "nazev": "Arretium", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoPod", "pod"]
+    },
+    {
+      "gps": [42.12, 13.84],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Corfinium", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravoNad", "vpravoNad"]
+    },
+    {
+      "gps": [40.64, 17.94],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Brundisium", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoPod", "vlevoPod"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 3, "nazev": "Řím", "vysledek": null },
+        { "krok": 19, "nazev": "Řím", "vysledek": null }
+      ],
+      "strany": ["vlevoPod", "vlevo"]
+    },
+    {
+      "gps": [41.62, 0.63],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Ilerda", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [40.16, 19.61],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Epirský břeh", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravoNad", "vlevoPod"]
+    },
+    {
+      "gps": [41.27, 19.53],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Dyrrhachium", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravoNad", "vlevo"]
+    },
+    {
+      "gps": [39.33, 22.33],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Farsalos", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [31.04, 32.55],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 13, "nazev": "Pelusion", "vysledek": null }],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [31.2, 29.92],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 14, "nazev": "Alexandrie", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [35.62, 11.03],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 16, "nazev": "Thapsus", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.42, -5.14],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 17, "nazev": "Munda", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.06, 10.06],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Utica" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [39.11, 26.55],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Mytiléné" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 1,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [44.1, 12.38],
+        [44.06, 12.55],
+        [43.6, 13.4],
+        [42.86, 13.6],
+        [42.12, 13.84]
+      ]
+    },
+    {
+      "krok": 2,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [42.12, 13.84],
+        [41.75, 15],
+        [41.2, 16.1],
+        [40.64, 17.94]
+      ]
+    },
+    {
+      "krok": 3,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [40.64, 17.94],
+        [41.09, 14.25],
+        [41.89, 12.49]
+      ]
+    },
+    {
+      "krok": 4,
+      "kdo": "Caesar",
+      "dolozena": false,
+      "body": [
+        [41.89, 12.49],
+        [42.4, 11.95],
+        [43.5, 10.9],
+        [44.12, 10.25],
+        [44.5, 9.2],
+        [44.5, 8.5],
+        [44.15, 7.9],
+        [43.95, 7.4],
+        [43.6, 6.5],
+        [43.45, 5.6],
+        [43.85, 4.6],
+        [43.4, 3.1],
+        [42.6, 2.75],
+        [41.98, 2.75],
+        [41.62, 0.63]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [40.64, 17.94],
+        [40.4, 18.8],
+        [40.16, 19.61]
+      ]
+    },
+    {
+      "krok": 6,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [40.16, 19.61],
+        [40.45, 19.6],
+        [40.72, 19.6],
+        [41.27, 19.53]
+      ]
+    },
+    {
+      "krok": 9,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [41.27, 19.53],
+        [40.72, 19.6],
+        [40.1, 20.6],
+        [39.45, 21.65],
+        [39.33, 22.33]
+      ]
+    },
+    {
+      "krok": 13,
+      "kdo": "Pompeius",
+      "dolozena": false,
+      "body": [
+        [39.11, 26.55],
+        [38.9, 26.7],
+        [38.75, 25.7],
+        [37.85, 25.7],
+        [37.3, 25.95],
+        [36.95, 26.15],
+        [36.3, 26.2],
+        [35.7, 28.3],
+        [35.9, 30.2],
+        [34.45, 32],
+        [32, 32.4],
+        [31.04, 32.55]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "nazev": "Spartakovo povstání",
+  "vyrezy": [{ "zapad": 10.3, "jih": 38, "vychod": 17.4, "sever": 45.1 }],
+  "kroky": [
+    {
+      "kotva": "Pretor Gaius Claudius Glaber zablokuje jedinou přístupnou cestu",
+      "rok": "73 př. n. l.",
+      "popisek": "Glaber zavírá Spartaka na Vesuvu.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V noci se celá skupinka spustí po srázu",
+      "rok": "73 př. n. l.",
+      "popisek": "Spartakus slézá skálu a dobývá Glaberův tábor.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Nakonec Varinia zasáhne přímo.",
+      "rok": "73 př. n. l.",
+      "popisek": "Spartakus poráží Varinia a bere mu koně.",
+      "poznamky": ["Místo prameny neuvádějí, bojovalo se v Kampánii nebo Lukánii."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Gellius ho zachytí u hory Garganus v Apulii",
+      "rok": "72 př. n. l.",
+      "popisek": "Crixus padá u hory Garganus.",
+      "poznamky": ["Bod ukazuje jižní úpatí pohoří Gargano. Přesné místo se nezná."],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pak obrátí armádu na sever, zaútočí na Lentula",
+      "rok": "72 př. n. l.",
+      "popisek": "Spartakus poráží oba konzuly.",
+      "poznamky": ["Podle Appiána se bojovalo v Apeninách cestou na sever, přesné místo neuvádí."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Spartakus zavelí k Alpám.",
+      "rok": "72 př. n. l.",
+      "popisek": "Spartakus se od Alp obrací zpátky na jih.",
+      "poznamky": [
+        "Text místo nejmenuje. Nejdál na sever došel Spartakus k Mutině, dnešní Modeně, kde porazil místodržitele Cassia."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Spartakus"
+    },
+    {
+      "kotva": "Crassus zaútočí na každou skupinu zvlášť",
+      "rok": "71 př. n. l.",
+      "popisek": "Crassus poráží Casta a Cannica.",
+      "poznamky": ["Plútarchos mluví o lukánském jezeře, jehož poloha je sporná."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Příkop přes celou Kalábrii od moře k moři.",
+      "rok": "71 př. n. l.",
+      "popisek": "Crassus zavírá Spartaka za příkopem.",
+      "poznamky": [
+        "Průběh příkopu se nezná. Bod leží v nejužším místě Kalábrie. Plútarchos udává délku 300 stadií, asi 55 km."
+      ],
+      "mista": [3],
+      "vyrez": 0,
+      "trasa": "Spartakus"
+    },
+    {
+      "kotva": "Spartakus najme kilikijské piráty na přepravu",
+      "rok": "71 př. n. l.",
+      "popisek": "Piráti berou zálohu a mizí.",
+      "poznamky": [
+        "Průběh příkopu se nezná. Bod leží v nejužším místě Kalábrie. Plútarchos udává délku 300 stadií, asi 55 km."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Prolomení přijde za zimní bouře.",
+      "rok": "71 př. n. l.",
+      "popisek": "Spartakus proráží příkop za sněhové bouře.",
+      "poznamky": [
+        "Průběh příkopu se nezná. Bod leží v nejužším místě Kalábrie. Plútarchos udává délku 300 stadií, asi 55 km."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V závěrečné bitvě u řeky Silarus roku 71",
+      "rok": "71 př. n. l.",
+      "popisek": "Spartakus padá v poslední bitvě.",
+      "poznamky": ["Bod leží na horním toku řeky Silarus, dnešní Sele. Přesné místo se nezná."],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Spartakus"
+    },
+    {
+      "kotva": "Šest tisíc zajatých otroků nechá ukřižovat",
+      "rok": "71 př. n. l.",
+      "popisek": "Crassus dává ukřižovat šest tisíc zajatců.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.82, 14.43],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Vesuv", "vysledek": "porazka" }],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [41.72, 15.75],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Garganus", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [44.65, 10.93],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Mutina", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [38.82, 16.4],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Crassův příkop", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [40.62, 15.14],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Silarus", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad"]
+    },
+    {
+      "gps": [41.09, 14.25],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 11, "nazev": "Capua", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 5,
+      "kdo": "Spartakus",
+      "dolozena": false,
+      "body": [
+        [40.82, 14.43],
+        [41.13, 14.78],
+        [42.1, 13.8],
+        [42.9, 13.6],
+        [43.6, 13.2],
+        [44.05, 12.4],
+        [44.65, 10.93]
+      ]
+    },
+    {
+      "krok": 7,
+      "kdo": "Spartakus",
+      "dolozena": false,
+      "body": [
+        [44.65, 10.93],
+        [43.6, 13.2],
+        [42.9, 13.6],
+        [42.1, 13.8],
+        [41.2, 15],
+        [39.75, 16.4],
+        [39.2, 16.4],
+        [38.82, 16.4]
+      ]
+    },
+    {
+      "krok": 10,
+      "kdo": "Spartakus",
+      "dolozena": false,
+      "body": [
+        [38.82, 16.4],
+        [39.2, 16.4],
+        [39.75, 16.35],
+        [40.62, 15.14]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "nazev": "Rok čtyř císařů",
+  "vyrezy": [
+    { "zapad": 6.6, "jih": 30.4, "vychod": 35.6, "sever": 47.2 },
+    { "zapad": 6.6, "jih": 41.4, "vychod": 16.4, "sever": 47.2 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Dvaadvacátého ledna vytáhnou prétoriáni na Fórum.",
+      "rok": "69 n. l.",
+      "popisek": "Prétoriáni zabíjejí císaře Galbu na Fóru.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Rýnské legie sestoupí Alpami dvěma kolonami",
+      "rok": "69 n. l.",
+      "popisek": "Vitelliovy legie přecházejí Alpy do Itálie.",
+      "poznamky": [
+        "Bod ukazuje Velký svatobernardský průsmyk, kudy šel Caecina. Valens vedl druhou kolonu přes Kottické Alpy, tedy jinudy, než píše text."
+      ],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Obě armády se střetnou u Bedriaka",
+      "rok": "69 n. l.",
+      "popisek": "Vitelliovy legie porážejí Othona u Bedriaka.",
+      "poznamky": [
+        "Bitva se jmenuje podle Bedriaka, bojovalo se ale u silnice Via Postumia blíž ke Cremoně. Bod leží mezi oběma místy."
+      ],
+      "mista": [2],
+      "vyrez": 1,
+      "trasa": "Caecina"
+    },
+    {
+      "kotva": "Pak batavská pomocná jízda na pravém křídle",
+      "rok": "69 n. l.",
+      "popisek": "Batavové udeří do boku Othonova vojska.",
+      "poznamky": [
+        "Bitva se jmenuje podle Bedriaka, bojovalo se ale u silnice Via Postumia blíž ke Cremoně. Bod leží mezi oběma místy."
+      ],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Otho sedí ve stanu a vyslechne důstojníky.",
+      "rok": "69 n. l.",
+      "popisek": "Otho odmítá další boj a zabíjí se.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Na východě Titus Flavius Vespasianus vede válku v Judeji.",
+      "rok": "69 n. l.",
+      "popisek": "Vespasianus vede válku v Judeji.",
+      "poznamky": [
+        "Text místo neupřesňuje. Bod ukazuje Caesareu, Vespasianovo hlavní sídlo v Judeji."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Egypt přísahá Vespasianovi jako první.",
+      "rok": "69 n. l.",
+      "popisek": "Egyptské legie přísahají Vespasianovi.",
+      "poznamky": ["Text mluví jen o Egyptě. Přísaha proběhla 1. července v Alexandrii."],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Antonius udeří v říjnu v noci",
+      "rok": "69 n. l.",
+      "popisek": "Antonius Primus poráží Vitelliovy legie v noci.",
+      "poznamky": ["Noční bitva proběhla východně od Cremony u silnice Via Postumia."],
+      "mista": [6],
+      "vyrez": 1,
+      "trasa": "Antonius Primus"
+    },
+    {
+      "kotva": "Cremona, bohaté obchodní město nedaleko Bedriaka, padne.",
+      "rok": "69 n. l.",
+      "popisek": "Vojáci drancují a pálí Cremonu.",
+      "poznamky": ["Noční bitva proběhla východně od Cremony u silnice Via Postumia."],
+      "mista": [6],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Vitelliovi příznivci se zabarikádují na Kapitolu.",
+      "rok": "69 n. l.",
+      "popisek": "Na Kapitolu se bojuje a chrám hoří.",
+      "poznamky": [
+        "V textu jsou prohozené strany. Na Kapitolu se bránili Vespasianovi lidé a útočili Vitelliovci."
+      ],
+      "mista": [7],
+      "vyrez": 1,
+      "trasa": "Antonius Primus"
+    },
+    {
+      "kotva": "Vytáhnou ho z paláce, ženou ho ulicemi",
+      "rok": "69 n. l.",
+      "popisek": "Vojáci zabíjejí Vitellia.",
+      "poznamky": [
+        "V textu jsou prohozené strany. Na Kapitolu se bránili Vespasianovi lidé a útočili Vitelliovci."
+      ],
+      "mista": [7],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Řím", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo", "vlevo"]
+    },
+    {
+      "gps": [45.87, 7.17],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 1, "nazev": "Bernardský průsmyk", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravoNad", "vpravo"]
+    },
+    {
+      "gps": [45.13, 10.25],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Bedriacum", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo", "nad"]
+    },
+    {
+      "gps": [44.9, 10.52],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Brixellum", "vysledek": null }],
+      "strany": ["vpravoPod", "vpravo"]
+    },
+    {
+      "gps": [32.5, 34.89],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Judea", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [31.2, 29.92],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 6, "nazev": "Alexandrie", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.14, 10.08],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 7, "nazev": "Cremona", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoPod", "vlevoPod"]
+    },
+    {
+      "gps": [41.89, 12.48],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Kapitol", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo", "vpravo"]
+    },
+    {
+      "gps": [46.42, 15.87],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Poetovio" }],
+      "strany": ["nad", "nad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 2,
+      "kdo": "Caecina",
+      "dolozena": true,
+      "body": [
+        [45.87, 7.17],
+        [45.74, 7.32],
+        [45.47, 7.88],
+        [45.32, 8.42],
+        [45.05, 9.7],
+        [45.13, 10.02],
+        [45.13, 10.25]
+      ]
+    },
+    {
+      "krok": 7,
+      "kdo": "Antonius Primus",
+      "dolozena": true,
+      "body": [
+        [46.42, 15.87],
+        [46.05, 14.51],
+        [45.77, 13.37],
+        [45.9, 13.2],
+        [45.78, 12.6],
+        [45.62, 12.2],
+        [45.41, 11.88],
+        [45.44, 10.99],
+        [45.13, 10.44],
+        [45.14, 10.08]
+      ]
+    },
+    {
+      "krok": 9,
+      "kdo": "Antonius Primus",
+      "dolozena": false,
+      "body": [
+        [45.14, 10.08],
+        [44.65, 10.93],
+        [44.06, 12.55],
+        [43.7, 12.75],
+        [42.8, 12.7],
+        [42.41, 12.6],
+        [41.89, 12.48]
+      ]
+    }
+  ]
+}

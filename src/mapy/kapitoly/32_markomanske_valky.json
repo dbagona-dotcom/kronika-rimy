@@ -1,0 +1,204 @@
+{
+  "nazev": "Markomanské války",
+  "vyrezy": [
+    { "zapad": 12, "jih": 45.2, "vychod": 19, "sever": 50 },
+    { "zapad": 15.9, "jih": 48.75, "vychod": 17.5, "sever": 49.75, "priblizeni": true }
+  ],
+  "kroky": [
+    {
+      "kotva": "Lucius Verus zemře na mor roku 169",
+      "rok": "169 n. l.",
+      "popisek": "Lucius Verus umírá na cestě do Říma.",
+      "poznamky": ["Text místo nejmenuje. Verus zemřel cestou u Altina."],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 168 a 169 jsou Markomani vytlačeni zpět",
+      "rok": "168 až 169 n. l.",
+      "popisek": "Římané zatlačují Germány za Dunaj.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 172 obklíčí Kvádové celou římskou armádu",
+      "rok": "172 nebo 174 n. l.",
+      "popisek": "Kvádové obkličují žíznící římské vojsko.",
+      "poznamky": ["Místo prameny neuvádějí, bojovalo se někde v zemi Kvádů."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Legionáři zvedají tváře k nebi",
+      "rok": "172 nebo 174 n. l.",
+      "popisek": "Déšť zachraňuje Římany.",
+      "poznamky": ["Místo prameny neuvádějí, bojovalo se někde v zemi Kvádů."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "O rok později sarmatští Jazygové se stahují",
+      "rok": "zima 173 na 174 n. l.",
+      "popisek": "Římané porážejí Jazygy na zamrzlém Dunaji.",
+      "poznamky": ["Prameny úsek řeky neuvádějí."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U Mušova nad soutokem Jihlavy a Svratky zastaví.",
+      "rok": "po roce 172 n. l.",
+      "popisek": "Římané stavějí u Mušova pevnou základnu.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Římané"
+    },
+    {
+      "kotva": "Přibice.",
+      "rok": null,
+      "popisek": "U Přibic stojí římský tábor.",
+      "poznamky": ["Bod ukazuje obec Přibice, tábor ležel v jejím okolí."],
+      "mista": [3],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Ivaň.",
+      "rok": null,
+      "popisek": "U Ivaně stojí římský tábor.",
+      "poznamky": ["Bod ukazuje obec Ivaň, tábor ležel v jejím okolí."],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Jevíčko, nejsevernější doložená římská přítomnost",
+      "rok": null,
+      "popisek": "U Jevíčka stojí nejsevernější římský tábor.",
+      "poznamky": ["Bod ukazuje město Jevíčko, tábor ležel v jeho okolí."],
+      "mista": [5],
+      "vyrez": 1,
+      "trasa": "Římané"
+    },
+    {
+      "kotva": "Roku 179 vytesají Marcovi vojáci do skály",
+      "rok": "179 n. l.",
+      "popisek": "Vojáci tesají do skály nápis o vítězství.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0,
+      "trasa": "Římané"
+    },
+    {
+      "kotva": "V březnu roku 180 srazí Marca Aurelia mor",
+      "rok": "180 n. l.",
+      "popisek": "Marcus Aurelius umírá.",
+      "poznamky": [
+        "Vindobonu uvádí Aurelius Victor. Podle Tertulliana zemřel u Sirmia (dnes Sremska Mitrovica, 44.97, 19.61)."
+      ],
+      "mista": [7],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [45.55, 12.4],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 0, "nazev": "Altinum", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [48.11, 16.87],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 1, "nazev": "Carnuntum", "vysledek": "vitezstvi" }],
+      "strany": ["pod"]
+    },
+    {
+      "gps": [48.9, 16.57],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Mušov", "vysledek": null }],
+      "strany": ["vlevoPod", "vpravo"]
+    },
+    {
+      "gps": [48.96, 16.57],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 6, "nazev": "Přibice", "vysledek": null }],
+      "strany": ["vlevoNad", "vpravo"]
+    },
+    {
+      "gps": [48.93, 16.57],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 7, "nazev": "Ivaň", "vysledek": null }],
+      "strany": ["vlevo", "vlevo"]
+    },
+    {
+      "gps": [49.63, 16.71],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 8, "nazev": "Jevíčko", "vysledek": null }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [48.89, 18.04],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Laugaricio", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [48.21, 16.37],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Vindobona", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [47.74, 18.17],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Brigetio" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 5,
+      "kdo": "Římané",
+      "dolozena": false,
+      "body": [
+        [48.11, 16.87],
+        [48.35, 16.9],
+        [48.62, 16.94],
+        [48.76, 16.85],
+        [48.9, 16.57]
+      ]
+    },
+    {
+      "krok": 8,
+      "kdo": "Římané",
+      "dolozena": false,
+      "body": [
+        [48.9, 16.57],
+        [49.05, 16.6],
+        [49.2, 16.6],
+        [49.45, 16.65],
+        [49.63, 16.71]
+      ]
+    },
+    {
+      "krok": 9,
+      "kdo": "Římané",
+      "dolozena": false,
+      "body": [
+        [47.74, 18.17],
+        [47.95, 18],
+        [48.3, 17.8],
+        [48.6, 17.83],
+        [48.89, 18.04]
+      ]
+    }
+  ]
+}

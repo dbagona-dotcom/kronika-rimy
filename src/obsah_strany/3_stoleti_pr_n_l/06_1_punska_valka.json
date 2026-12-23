@@ -12,6 +12,14 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "264", "misto": "Messana", "odstavecZacina": "Konzulové Marcus Valerius" },
+    { "rok": "262", "misto": "Akragant", "odstavecZacina": "Roku 262 obléhají" },
+    { "rok": "260", "misto": "Mylae", "odstavecZacina": "Roku 260 se" },
+    { "rok": "256", "misto": "Ecnomus", "odstavecZacina": "U mysu Ecnomus" },
+    { "rok": "249", "misto": "Drepanum", "odstavecZacina": "Roku 249 konzul" },
+    { "rok": "241", "misto": "Aegatské ostrovy", "odstavecZacina": "Roku 241 u" }
+  ],
   "sections": {
     "kontext": [
       

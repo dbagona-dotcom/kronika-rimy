@@ -1,0 +1,380 @@
+{
+  "nazev": "Druhá punská válka",
+  "vyrezy": [{ "zapad": -2, "jih": 34.8, "vychod": 18.2, "sever": 46.6 }],
+  "kroky": [
+    {
+      "kotva": "Pyreneje, Galie, Rhóna",
+      "rok": "218 př. n. l.",
+      "popisek": "Hannibal přechází řeku Rhônu.",
+      "poznamky": [
+        "Přechod se hledá mezi Arles a ústím řeky Ardèche. Polybios udává vzdálenost asi čtyř dnů pochodu od moře."
+      ],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "V průsmycích, kde se stezka zužuje na šířku dvou mužů",
+      "rok": "218 př. n. l.",
+      "popisek": "Hannibal přechází Alpy.",
+      "poznamky": [
+        "Průsmyk se nezná. Bod ukazuje Montgenèvre. Mezi hlavní kandidáty patří také Col de Clapier (45.16, 6.92), Mont Cenis (45.26, 6.90) a Col de la Traversette (44.71, 7.07)."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "U Ticinu konzul Publius Cornelius Scipio zaútočí s jízdou",
+      "rok": "218 př. n. l.",
+      "popisek": "Hannibal vítězí v jízdním boji u Ticinu.",
+      "poznamky": ["Bojovalo se západně od řeky Ticinus. Přesné místo se nezná."],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "U Trebbie Hannibal láká konzula Sempronia do útoku",
+      "rok": "218 př. n. l.",
+      "popisek": "Hannibal poráží Sempronia u Trebie.",
+      "poznamky": [
+        "Bojiště leží u řeky Trebbia západně od Piacenzy. Na kterém břehu a jak daleko na jih, o tom se vedou spory."
+      ],
+      "mista": [3],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "Ze zálohy v křoví na bocích udeří skrytá pěchota",
+      "rok": "218 př. n. l.",
+      "popisek": "Hannibalova záloha útočí Římanům do zad.",
+      "poznamky": [
+        "Bojiště leží u řeky Trebbia západně od Piacenzy. Na kterém břehu a jak daleko na jih, o tom se vedou spory."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Rok 217 přinese Trasimenské jezero.",
+      "rok": "217 př. n. l.",
+      "popisek": "Hannibal přepadá Flaminia u Trasimenského jezera.",
+      "poznamky": [
+        "Bod leží u Tuora na severním břehu, kam se bitva obvykle klade. O přesném úseku břehu se vedou spory."
+      ],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "Ve Varrův den se setkají u Kann v Apulii.",
+      "rok": "216 př. n. l.",
+      "popisek": "Hannibal obkličuje a ničí římskou armádu u Kann.",
+      "poznamky": [
+        "Bojiště leží u řeky Aufidus poblíž města Cannae. Na kterém břehu se bojovalo, je sporné."
+      ],
+      "mista": [5],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "Galský střed pomalu ustupuje.",
+      "rok": "216 př. n. l.",
+      "popisek": "Galský střed ustupuje a vtahuje Římany dovnitř.",
+      "poznamky": [
+        "Bojiště leží u řeky Aufidus poblíž města Cannae. Na kterém břehu se bojovalo, je sporné."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Osmdesát tisíc vojáků stojí tak semknuto",
+      "rok": "216 př. n. l.",
+      "popisek": "Římané jsou obklíčení.",
+      "poznamky": [
+        "Bojiště leží u řeky Aufidus poblíž města Cannae. Na kterém břehu se bojovalo, je sporné."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Paullus padne v první linii.",
+      "rok": "216 př. n. l.",
+      "popisek": "Paullus padá, Varro prchá.",
+      "poznamky": [
+        "Bojiště leží u řeky Aufidus poblíž města Cannae. Na kterém břehu se bojovalo, je sporné."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Po Kannách přejde na Hannibalovu stranu Kapua",
+      "rok": "216 př. n. l.",
+      "popisek": "Kapua přechází k Hannibalovi.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "Roku 211 přitáhne s armádou přímo pod hradby Říma",
+      "rok": "211 př. n. l.",
+      "popisek": "Hannibal stojí před hradbami Říma.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 0,
+      "trasa": "Hannibal"
+    },
+    {
+      "kotva": "Kapua padne.",
+      "rok": "211 př. n. l.",
+      "popisek": "Kapua se vzdává Římu.",
+      "poznamky": [],
+      "mista": [6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Konzulové Marcus Livius a Gaius Claudius Nero ho zachytí",
+      "rok": "207 př. n. l.",
+      "popisek": "Hasdrubal padá u řeky Metaurus.",
+      "poznamky": [
+        "Bojiště leželo na dolním toku řeky Metaurus mezi Fossombrone a Fanem. Navrhuje se několik míst na obou březích."
+      ],
+      "mista": [8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 209 dobyje Nové Kartágo překvapivým útokem",
+      "rok": "209 př. n. l.",
+      "popisek": "Scipio dobývá Nové Kartágo.",
+      "poznamky": [],
+      "mista": [9],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 203 je Hannibal povolán zpět z Itálie.",
+      "rok": "203 př. n. l.",
+      "popisek": "Hannibal opouští Itálii.",
+      "poznamky": [
+        "Text přístav nejmenuje. Hannibal měl poslední základnu v Bruttiu u Krotonu a tam se i nalodil."
+      ],
+      "mista": [10],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U Zamy roku 202 se setkají osobně před bitvou",
+      "rok": "202 př. n. l.",
+      "popisek": "Scipio poráží Hannibala u Zamy.",
+      "poznamky": [
+        "Bod ukazuje Zamu Regii (dnešní Jama). Polybios klade Scipionův tábor k Margaru, Livius k Naraggaře (Sakiet Sidi Youssef, 36.22, 8.35). Bojiště se hledá mezi těmito místy."
+      ],
+      "mista": [11],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Hannibal nasadí slony v první linii.",
+      "rok": "202 př. n. l.",
+      "popisek": "Scipio nechává slony projet mezi manipuly.",
+      "poznamky": [
+        "Bod ukazuje Zamu Regii (dnešní Jama). Polybios klade Scipionův tábor k Margaru, Livius k Naraggaře (Sakiet Sidi Youssef, 36.22, 8.35). Bojiště se hledá mezi těmito místy."
+      ],
+      "mista": [11],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pak přijde Masinissova jízda ze zálohy.",
+      "rok": "202 př. n. l.",
+      "popisek": "Masinissova jízda útočí Hannibalovi do zad.",
+      "poznamky": [
+        "Bod ukazuje Zamu Regii (dnešní Jama). Polybios klade Scipionův tábor k Margaru, Livius k Naraggaře (Sakiet Sidi Youssef, 36.22, 8.35). Bojiště se hledá mezi těmito místy."
+      ],
+      "mista": [11],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [44.05, 4.75],
+      "jistota": "sporna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 0, "nazev": "Rhôna", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [44.93, 6.74],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Přechod Alp", "vysledek": null }],
+      "strany": ["vlevoNad"]
+    },
+    {
+      "gps": [45.19, 8.9],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Ticinus", "vysledek": "porazka" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [45.03, 9.59],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Trebia", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [43.21, 12.07],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Trasimenské jezero", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.3, 16.13],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Kanny", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [41.09, 14.25],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 10, "nazev": "Kapua", "vysledek": null },
+        { "krok": 12, "nazev": "Kapua", "vysledek": "vitezstvi" }
+      ],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 11, "nazev": "Řím", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [43.75, 12.9],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 13, "nazev": "Metaurus", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.61, -0.99],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 14, "nazev": "Nové Kartágo", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [39.08, 17.12],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 15, "nazev": "Kroton", "vysledek": null }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [36.11, 9.29],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 16, "nazev": "Zama", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [36.85, 10.32],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Kartágo" }],
+      "strany": ["vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Hannibal",
+      "dolozena": true,
+      "body": [
+        [37.61, -0.99],
+        [39, -0.75],
+        [39.75, -0.35],
+        [41, 0.6],
+        [41.75, 2.1],
+        [42.5, 2.85],
+        [43.4, 3.2],
+        [43.85, 4.3],
+        [44.05, 4.75]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Hannibal",
+      "dolozena": false,
+      "body": [
+        [44.05, 4.75],
+        [44.95, 4.95],
+        [45.2, 5.75],
+        [44.93, 6.74]
+      ]
+    },
+    {
+      "krok": 2,
+      "kdo": "Hannibal",
+      "dolozena": false,
+      "body": [
+        [44.93, 6.74],
+        [45.07, 7.69],
+        [45.19, 8.9]
+      ]
+    },
+    {
+      "krok": 3,
+      "kdo": "Hannibal",
+      "dolozena": false,
+      "body": [
+        [45.19, 8.9],
+        [45.03, 9.59]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Hannibal",
+      "dolozena": false,
+      "body": [
+        [45.03, 9.59],
+        [44.5, 11.2],
+        [43.8, 11.2],
+        [43.21, 12.07]
+      ]
+    },
+    {
+      "krok": 6,
+      "kdo": "Hannibal",
+      "dolozena": false,
+      "body": [
+        [43.21, 12.07],
+        [43.2, 13.5],
+        [42.5, 13.95],
+        [41.6, 15.3],
+        [41.3, 16.13]
+      ]
+    },
+    {
+      "krok": 10,
+      "kdo": "Hannibal",
+      "dolozena": false,
+      "body": [
+        [41.3, 16.13],
+        [41.2, 15.1],
+        [41.09, 14.25]
+      ]
+    },
+    {
+      "krok": 11,
+      "kdo": "Hannibal",
+      "dolozena": true,
+      "body": [
+        [41.09, 14.25],
+        [41.49, 13.83],
+        [41.89, 12.49]
+      ]
+    }
+  ]
+}

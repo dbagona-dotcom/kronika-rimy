@@ -59,7 +59,7 @@
             <h3 class="karta-nazev">{{ s.nazev }}</h3>
             <p class="karta-podnadpis">{{ s.podnadpis }}</p>
           </div>
-          <router-link :to="`/areal/${s.id}`" class="qr-link">QR stránka →</router-link>
+          <router-link :to="`/areal/${s.id}/`" class="qr-link">QR stránka →</router-link>
         </div>
         <div class="karta-prepinac">
           <button
@@ -102,7 +102,7 @@
             <h3 class="karta-nazev">{{ s.nazev }}</h3>
             <p class="karta-podnadpis">{{ s.podnadpis }}</p>
           </div>
-          <router-link :to="`/areal/${s.id}`" class="qr-link">QR stránka →</router-link>
+          <router-link :to="`/areal/${s.id}/`" class="qr-link">QR stránka →</router-link>
         </div>
         <div class="karta-prepinac">
           <button

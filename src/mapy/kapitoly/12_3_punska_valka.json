@@ -1,0 +1,76 @@
+{
+  "nazev": "Třetí punská válka",
+  "vyrezy": [{ "zapad": 9.7, "jih": 36.4, "vychod": 10.9, "sever": 37.4 }],
+  "kroky": [
+    {
+      "kotva": "Obléhání se táhne dva roky.",
+      "rok": "149 až 146 př. n. l.",
+      "popisek": "Římané dva roky marně obléhají Kartágo.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Přes ústí dvojitého přístavu nechá postavit kamennou hráz",
+      "rok": "149 až 146 př. n. l.",
+      "popisek": "Scipio zavírá přístav kamennou hrází.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Na jaře roku 146 prorazí římské jednotky",
+      "rok": "149 až 146 př. n. l.",
+      "popisek": "Římané pronikají do města u přístavu.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Boj o Kartágo je bojem o každý dům.",
+      "rok": "149 až 146 př. n. l.",
+      "popisek": "Boj pokračuje dům po domě.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Velitel Hasdrubal se se zbytkem věrných",
+      "rok": "149 až 146 př. n. l.",
+      "popisek": "Hasdrubal se brání na kopci Byrsa.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Kartágo hoří sedm dní.",
+      "rok": "149 až 146 př. n. l.",
+      "popisek": "Kartágo hoří a Řím ho nechává zbořit.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [36.86, 10.32],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Kartágo", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [37.06, 10.06],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Utica" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [36.8, 10.17],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Tunis" }],
+      "strany": ["vlevo"]
+    }
+  ],
+  "trasy": []
+}

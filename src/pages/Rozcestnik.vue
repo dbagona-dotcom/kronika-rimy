@@ -46,7 +46,7 @@
           v-for="century in centuries"
           :key="century.id"
           class="century-card"
-          :to="'/kapitola/' + prvniKapitola(century.id)"
+          :to="`/kapitola/${prvniKapitola(century.id)}/`"
         >
           <div class="century-card-era">{{ century.era }}</div>
           <div class="century-card-num">{{ century.num }}</div>

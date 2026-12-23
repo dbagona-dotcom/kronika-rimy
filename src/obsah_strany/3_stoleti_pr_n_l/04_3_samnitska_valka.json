@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "297", "misto": "Tifernum", "odstavecZacina": "První roky probíhají" },
+    { "rok": "295", "misto": "Sentinum", "odstavecZacina": "Roku 295 se" },
+    { "rok": "293", "misto": "Aquilonia", "odstavecZacina": "Roku 293 konzul" }
+  ],
   "sections": {
     "kontext": [
       

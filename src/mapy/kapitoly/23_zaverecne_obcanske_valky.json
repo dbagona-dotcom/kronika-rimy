@@ -1,0 +1,339 @@
+{
+  "nazev": "Závěrečné občanské války",
+  "vyrezy": [
+    { "zapad": 10.5, "jih": 30.4, "vychod": 47.6, "sever": 46.4 },
+    { "zapad": 10.5, "jih": 30.4, "vychod": 30.4, "sever": 46.4 }
+  ],
+  "kroky": [
+    {
+      "kotva": "U Mutiny zatlačí Antonia zpět.",
+      "rok": "43 př. n. l.",
+      "popisek": "Konzulové a Octavianus porážejí Antonia u Mutiny.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Octavianus přijde do Říma se čtrnácti legiemi",
+      "rok": "43 př. n. l.",
+      "popisek": "Octavianus si s vojskem vynucuje konzulát.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 1,
+      "trasa": "Octavianus"
+    },
+    {
+      "kotva": "U Bononie se Octavianus, Antonius a Lepidus setkají",
+      "rok": "43 př. n. l.",
+      "popisek": "Octavianus, Antonius a Lepidus uzavírají spojenectví.",
+      "poznamky": ["Schůzka proběhla na ostrůvku v řece mezi Bononií a Mutinou. Místo se nezná."],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Chytí ho na pobřeží při útěku.",
+      "rok": "43 př. n. l.",
+      "popisek": "Vojáci zabíjejí Cicerona na útěku.",
+      "poznamky": ["Text místo nejmenuje. Cicero zahynul na cestě ze své vily u Formií k moři."],
+      "mista": [3],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Antonius promyslí průchod bažinou",
+      "rok": "42 př. n. l.",
+      "popisek": "Antonius staví hráz bažinou k Cassiovu táboru.",
+      "poznamky": [
+        "Text u bitvy místo nejmenuje, Filippy zmiňuje až později. Bojiště leží západně od města."
+      ],
+      "mista": [4],
+      "vyrez": 1,
+      "trasa": "Antonius a Octavianus"
+    },
+    {
+      "kotva": "Zaútočí z boku, odkud Cassius útok nečekal.",
+      "rok": "42 př. n. l.",
+      "popisek": "Antonius rozbíjí Cassiovo křídlo.",
+      "poznamky": [
+        "Text u bitvy místo nejmenuje, Filippy zmiňuje až později. Bojiště leží západně od města."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Vydá rozkaz otroku.",
+      "rok": "42 př. n. l.",
+      "popisek": "Cassius umírá v omylu, že je bitva ztracená.",
+      "poznamky": [
+        "Text u bitvy místo nejmenuje, Filippy zmiňuje až později. Bojiště leží západně od města."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Brutovo křídlo mezitím drtí Octavianův úsek.",
+      "rok": "42 př. n. l.",
+      "popisek": "Brutus dobývá Octavianův tábor.",
+      "poznamky": [
+        "Text u bitvy místo nejmenuje, Filippy zmiňuje až později. Bojiště leží západně od města."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Za tři týdny přijde druhá bitva.",
+      "rok": "42 př. n. l.",
+      "popisek": "Brutus prohrává druhou bitvu a zabíjí se.",
+      "poznamky": [
+        "Text u bitvy místo nejmenuje, Filippy zmiňuje až později. Bojiště leží západně od města."
+      ],
+      "mista": [4],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Před bitvou u Mylae nemoc.",
+      "rok": "36 př. n. l.",
+      "popisek": "Agrippa poráží Sextovo loďstvo u Mylae.",
+      "poznamky": ["Bitva se odehrála na moři u Mylae, dnešního Milazza."],
+      "mista": [5],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Před Naulochoi nemoc.",
+      "rok": "36 př. n. l.",
+      "popisek": "Agrippa ničí Sextovo loďstvo u Naulochoi.",
+      "poznamky": ["Bitva se odehrála na moři mezi Mylae a Naulochem."],
+      "mista": [6],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 36 se pokusí nárokovat Sicílii po porážce Sexta Pompeia.",
+      "rok": "36 př. n. l.",
+      "popisek": "Lepidovy legie přecházejí k Octavianovi.",
+      "poznamky": ["Text místo nejmenuje. Lepidus tehdy držel Messanu a tábořil u ní."],
+      "mista": [7],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 35 vytáhne Octavianus osobně do Illyrika.",
+      "rok": "35 př. n. l.",
+      "popisek": "Octavianus dobývá hradiště Metulum.",
+      "poznamky": [
+        "Text hradiště nejmenuje. Appiános scénu klade k Metulu, hlavnímu městu Iapodů. Bod ukazuje Viničici u Oguline, kam ho dává Barrington Atlas, uvádějí se i jiná místa v Lice."
+      ],
+      "mista": [8],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Octavianus seskočí z koně a vyjde k průlomu sám",
+      "rok": "35 př. n. l.",
+      "popisek": "Octavianus jde sám k hradbám.",
+      "poznamky": [
+        "Text hradiště nejmenuje. Appiános scénu klade k Metulu, hlavnímu městu Iapodů. Bod ukazuje Viničici u Oguline, kam ho dává Barrington Atlas, uvádějí se i jiná místa v Lice."
+      ],
+      "mista": [8],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Antonius vede roku 36 katastrofální tažení do Parthie.",
+      "rok": "36 př. n. l.",
+      "popisek": "Antonius ustupuje z Parthie s velkými ztrátami.",
+      "poznamky": [
+        "Text místo nejmenuje. Antonius marně obléhal město Fraaspa (Fraata) v Médii. Poloha je sporná, bod je návrh z Barrington Atlasu s otazníkem."
+      ],
+      "mista": [9],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 34 Antonius v Alexandrii veřejně rozdá",
+      "rok": "34 př. n. l.",
+      "popisek": "Antonius rozdává Kleopatřiným dětem země na východě.",
+      "poznamky": [],
+      "mista": [10],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Druhého září roku 31 se u mysu Aktium střetnou flotily.",
+      "rok": "31 př. n. l.",
+      "popisek": "Agrippova flotila se střetá s Antoniovou u Aktia.",
+      "poznamky": [
+        "Bitva se odehrála na moři před mysem Aktium, u vjezdu do Ambrakijského zálivu."
+      ],
+      "mista": [11],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Kleopatra s egyptskou flotilou protlačí střed blokády",
+      "rok": "31 př. n. l.",
+      "popisek": "Kleopatra uniká na jih a Antonius za ní.",
+      "poznamky": [
+        "Bitva se odehrála na moři před mysem Aktium, u vjezdu do Ambrakijského zálivu."
+      ],
+      "mista": [11],
+      "vyrez": 1
+    },
+    {
+      "kotva": "O týden později se pozemní armáda u Aktia vzdá",
+      "rok": "31 př. n. l.",
+      "popisek": "Antoniova pozemní armáda se vzdává.",
+      "poznamky": [
+        "Bitva se odehrála na moři před mysem Aktium, u vjezdu do Ambrakijského zálivu."
+      ],
+      "mista": [11],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Antonius dopluje do Alexandrie.",
+      "rok": "30 př. n. l.",
+      "popisek": "Antonius a Kleopatra umírají v Alexandrii.",
+      "poznamky": [],
+      "mista": [10],
+      "vyrez": 1,
+      "trasa": "Antonius a Kleopatra"
+    },
+    {
+      "kotva": "Kleopatra jedná s Octavianem o podmínkách.",
+      "rok": "30 př. n. l.",
+      "popisek": "Kleopatra jedná s Octavianem.",
+      "poznamky": [],
+      "mista": [10],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [44.65, 10.93],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Mutina", "vysledek": "obcanska_valka" }],
+      "strany": ["nad", "vlevo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Řím", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoNad", "vlevo"]
+    },
+    {
+      "gps": [44.52, 11.3],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Bononia", "vysledek": null }],
+      "strany": ["vpravoPod", "vlevoPod"]
+    },
+    {
+      "gps": [41.26, 13.6],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 3, "nazev": "Formiae", "vysledek": null }],
+      "strany": ["vpravoPod", "vpravoPod"]
+    },
+    {
+      "gps": [41.01, 24.27],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Filippy", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [38.3, 15.25],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Mylae", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevoNad", "nad"]
+    },
+    {
+      "gps": [38.28, 15.42],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Naulochoi", "vysledek": "obcanska_valka" }],
+      "strany": ["pod", "vlevo"]
+    },
+    {
+      "gps": [38.19, 15.55],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 11, "nazev": "Messana", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo", "pod"]
+    },
+    {
+      "gps": [45.21, 15.3],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 12, "nazev": "Metulum", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [37.32, 46.94],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 14, "nazev": "Fraaspa", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [31.2, 29.92],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 15, "nazev": "Alexandrie", "vysledek": null },
+        { "krok": 19, "nazev": "Alexandrie", "vysledek": "vitezstvi" }
+      ],
+      "strany": ["vpravo", "vlevo"]
+    },
+    {
+      "gps": [38.94, 20.7],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 16, "nazev": "Aktium", "vysledek": "obcanska_valka" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [41.32, 19.46],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Dyrrhachium" }],
+      "strany": ["vpravoNad", "nad"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 4,
+      "kdo": "Antonius a Octavianus",
+      "dolozena": false,
+      "body": [
+        [41.32, 19.46],
+        [41.1, 20.4],
+        [40.95, 21.4],
+        [40.75, 22.5],
+        [40.75, 23.1],
+        [41.01, 24.27]
+      ]
+    },
+    {
+      "krok": 1,
+      "kdo": "Octavianus",
+      "dolozena": false,
+      "body": [
+        [44.65, 10.93],
+        [44.06, 12.55],
+        [43.35, 12.6],
+        [42.4, 12.5],
+        [41.89, 12.49]
+      ]
+    },
+    {
+      "krok": 19,
+      "kdo": "Antonius a Kleopatra",
+      "dolozena": false,
+      "body": [
+        [38.94, 20.7],
+        [38.4, 20.2],
+        [37.8, 20.4],
+        [36.9, 21.2],
+        [36, 22.4],
+        [34.6, 24.6],
+        [31.9, 28.5],
+        [31.2, 29.92]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "nazev": "Caesarovy galské války",
+  "vyrezy": [{ "zapad": -4.2, "jih": 43.6, "vychod": 13, "sever": 51.9 }],
+  "kroky": [
+    {
+      "kotva": "Roku 58 porazí Caesar Helvétie u Bibracte",
+      "rok": "58 př. n. l.",
+      "popisek": "Caesar poráží Helvétie u Bibracte.",
+      "poznamky": [
+        "Bod ukazuje oppidum Bibracte (Mont Beuvray). Bojovalo se asi 18 římských mil od něj, obvykle se uvádí okolí Montmortu."
+      ],
+      "mista": [0],
+      "vyrez": 0,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Caesar ho porazí u Vesontia a zatlačí zpět za Rýn.",
+      "rok": "58 př. n. l.",
+      "popisek": "Caesar poráží Ariovista v Alsasku.",
+      "poznamky": [
+        "Bitva neproběhla u Vesontia. Caesar z něj vyrazil a po týdnu pochodu narazil na Ariovista v Alsasku mezi Vogézami a Rýnem. Přesné místo se nezná, bod leží na rovině u Mulhouse."
+      ],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Rok 57 skoro skončí katastrofou u řeky Sabis.",
+      "rok": "57 př. n. l.",
+      "popisek": "Nerviové přepadají Caesara při stavbě tábora.",
+      "poznamky": [
+        "Bod ukazuje řeku Selle u Saulzoiru, kterou prosadil P. Turquin (1955). Starší výklad a Barrington Atlas mají řeku Sambre (50.28, 4.16)."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Caesar přeběhne od legie k legii.",
+      "rok": "57 př. n. l.",
+      "popisek": "Caesar bere štít a jde do první řady.",
+      "poznamky": [
+        "Bod ukazuje řeku Selle u Saulzoiru, kterou prosadil P. Turquin (1955). Starší výklad a Barrington Atlas mají řeku Sambre (50.28, 4.16)."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Zálohy dorazí za čtyři hodiny.",
+      "rok": "57 př. n. l.",
+      "popisek": "Zálohy přicházejí a Nerviové prohrávají.",
+      "poznamky": [
+        "Bod ukazuje řeku Selle u Saulzoiru, kterou prosadil P. Turquin (1955). Starší výklad a Barrington Atlas mají řeku Sambre (50.28, 4.16)."
+      ],
+      "mista": [2],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Veneti ovládají zálivy jihozápadní Galie",
+      "rok": "56 př. n. l.",
+      "popisek": "Venetové ovládají pobřeží Atlantiku.",
+      "poznamky": [
+        "Bitva se odehrála na moři u jižního pobřeží Bretaně, nejspíš v zálivu Quiberon. Přesné místo Caesar neuvádí."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Na konce dlouhých tyčí připevní železné srpy",
+      "rok": "56 př. n. l.",
+      "popisek": "Římané sekají srpy lana venetských lodí.",
+      "poznamky": [
+        "Bitva se odehrála na moři u jižního pobřeží Bretaně, nejspíš v zálivu Quiberon. Přesné místo Caesar neuvádí."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Atlantické pobřeží se vzdá za jeden den.",
+      "rok": "56 př. n. l.",
+      "popisek": "Venetové se vzdávají.",
+      "poznamky": [
+        "Bitva se odehrála na moři u jižního pobřeží Bretaně, nejspíš v zálivu Quiberon. Přesné místo Caesar neuvádí."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Roku 55 přepluje jeho loďstvo Lamanšský průliv.",
+      "rok": "55 př. n. l.",
+      "popisek": "Caesar připlouvá k britskému pobřeží.",
+      "poznamky": [
+        "Bod leží na pláži mezi Walmerem a Dealem, kam se první vylodění obvykle klade."
+      ],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Pak se pohne jeden muž.",
+      "rok": "55 př. n. l.",
+      "popisek": "Nositel orla skáče do vody jako první.",
+      "poznamky": [
+        "Bod leží na pláži mezi Walmerem a Dealem, kam se první vylodění obvykle klade."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Caesar přesune lehké galéry na křídla",
+      "rok": "55 př. n. l.",
+      "popisek": "Galéry ostřelují obránce z boku.",
+      "poznamky": [
+        "Bod leží na pláži mezi Walmerem a Dealem, kam se první vylodění obvykle klade."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Když legionáři ucítí pevnou půdu",
+      "rok": "55 př. n. l.",
+      "popisek": "Římané obsazují břeh.",
+      "poznamky": [
+        "Bod leží na pláži mezi Walmerem a Dealem, kam se první vylodění obvykle klade."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Ambiorix, náčelník kmene Eburonů, přijde za legátem",
+      "rok": "54 př. n. l.",
+      "popisek": "Ambiorix láká Sabina z tábora.",
+      "poznamky": [
+        "Text místo nejmenuje. Caesar tábor nazývá Aduatuca. Bod ukazuje římské Tongeren, které jméno převzalo, tábor z roku 54 se ale nenašel a hledá se v okolí."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Na svazích čekají Eburones.",
+      "rok": "54 př. n. l.",
+      "popisek": "Eburonové ničí Sabinovu a Cottovu kolonu.",
+      "poznamky": [
+        "Text místo nejmenuje. Caesar tábor nazývá Aduatuca. Bod ukazuje římské Tongeren, které jméno převzalo, tábor z roku 54 se ale nenašel a hledá se v okolí."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U Gergovie zaútočí Caesar na strmé hradiště.",
+      "rok": "52 př. n. l.",
+      "popisek": "Vercingetorix odráží Caesara u Gergovie.",
+      "poznamky": [
+        "Bod ukazuje náhorní plošinu Gergovie u Clermont-Ferrandu, kde se našly Caesarovy příkopy. Barrington Atlas přesto dává k poloze otazník."
+      ],
+      "mista": [6],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Zaútočí na stahující se Caesarovu jízdu v otevřeném poli.",
+      "rok": "52 př. n. l.",
+      "popisek": "Germánská jízda odráží Vercingetorigův útok.",
+      "poznamky": [
+        "Text místo nejmenuje. Caesar tehdy táhl územím Lingonů k Sekvanům. Návrhy leží mezi Dijonem a Langres."
+      ],
+      "mista": [7],
+      "vyrez": 0
+    },
+    {
+      "kotva": "S osmdesáti tisíci muži se Vercingetorix stáhne",
+      "rok": "52 př. n. l.",
+      "popisek": "Vercingetorix se zavírá v Alesii.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0,
+      "trasa": "Caesar"
+    },
+    {
+      "kotva": "Vojenští stavitelé vytyčí trasu vnitřního valu.",
+      "rok": "52 př. n. l.",
+      "popisek": "Římané stavějí vnitřní val kolem Alesie.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vnější val měří jednadvacet kilometrů.",
+      "rok": "52 př. n. l.",
+      "popisek": "Caesar staví druhý val proti záchranné armádě.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Útok přichází z obou stran najednou.",
+      "rok": "52 př. n. l.",
+      "popisek": "Galové útočí zevnitř i zvenku.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Vezme germánskou jízdu a jde osobně do průlomu.",
+      "rok": "52 př. n. l.",
+      "popisek": "Caesar vede protiútok a Galové prchají.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Druhý den vyjede Vercingetorix z brány sám.",
+      "rok": "52 př. n. l.",
+      "popisek": "Vercingetorix se vzdává Caesarovi.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Překročí Rubikon.",
+      "rok": "49 př. n. l.",
+      "popisek": "Caesar překračuje Rubikon s jednou legií.",
+      "poznamky": [
+        "Která z říček mezi Cesenou a Rimini je antický Rubikon, se neví. Uvádějí se Rubicone, Pisciatello a Uso."
+      ],
+      "mista": [9],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [46.93, 4.04],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Bibracte", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoPod"]
+    },
+    {
+      "gps": [47.8, 7.2],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Alsasko", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [50.24, 3.44],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Sabis", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [47.48, -2.85],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Venetové", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [51.21, 1.39],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 8, "nazev": "Británie", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [50.78, 5.46],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 12, "nazev": "Aduatuca", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [45.71, 3.12],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 14, "nazev": "Gergovia", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [47.45, 5.1],
+      "jistota": "sporna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 15, "nazev": "Jízdní bitva", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [47.54, 4.5],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 16, "nazev": "Alesia", "vysledek": "vitezstvi" }],
+      "strany": ["vlevoNad"]
+    },
+    {
+      "gps": [44.1, 12.38],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 22, "nazev": "Rubikon", "vysledek": "obcanska_valka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [47.24, 6.03],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Vesontio" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [50.73, 1.62],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Gesoriacum" }],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [49.89, 2.3],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Samarobriva" }],
+      "strany": ["vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 1,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [47.24, 6.03],
+        [47.51, 6.8],
+        [47.8, 7.2]
+      ]
+    },
+    {
+      "krok": 0,
+      "kdo": "Caesar",
+      "dolozena": true,
+      "body": [
+        [46.93, 4.04],
+        [47.32, 5.04],
+        [47.24, 6.03]
+      ]
+    },
+    {
+      "krok": 8,
+      "kdo": "Caesar",
+      "dolozena": false,
+      "body": [
+        [50.73, 1.62],
+        [51, 1.6],
+        [51.21, 1.39]
+      ]
+    },
+    {
+      "krok": 16,
+      "kdo": "Caesar",
+      "dolozena": false,
+      "body": [
+        [45.71, 3.12],
+        [46.99, 3.16],
+        [48, 3.6],
+        [47.86, 5.33],
+        [47.5, 5.1],
+        [47.54, 4.5]
+      ]
+    }
+  ]
+}

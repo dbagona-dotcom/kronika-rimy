@@ -1,0 +1,260 @@
+{
+  "nazev": "Bitva v Teutoburském lese",
+  "vyrezy": [
+    { "zapad": 5.8, "jih": 41.4, "vychod": 13.4, "sever": 53.4 },
+    { "zapad": 5.8, "jih": 49.7, "vychod": 9.8, "sever": 53.4 },
+    { "zapad": 7.45, "jih": 51.93, "vychod": 9, "sever": 52.5, "priblizeni": true }
+  ],
+  "kroky": [
+    {
+      "kotva": "Kolona vstoupí do Teutoburského lesa.",
+      "rok": "9 n. l.",
+      "popisek": "Varova kolona vchází do Teutoburského lesa.",
+      "poznamky": [
+        "Bod ukazuje Kalkriese, kde se od roku 1987 nacházejí zbraně, mince a kosti z bitvy. Většina badatelů místo přijímá, část v něm vidí jen jeden úsek bojů nebo Caecinovu bitvu z roku 15. Boje se táhly několik dní na desítkách kilometrů."
+      ],
+      "mista": [0],
+      "vyrez": 2,
+      "trasa": "Varus"
+    },
+    {
+      "kotva": "Arminius zaútočí za prudkého deště",
+      "rok": "9 n. l.",
+      "popisek": "Arminius útočí v dešti ze dvou stran.",
+      "poznamky": [
+        "Bod ukazuje Kalkriese, kde se od roku 1987 nacházejí zbraně, mince a kosti z bitvy. Většina badatelů místo přijímá, část v něm vidí jen jeden úsek bojů nebo Caecinovu bitvu z roku 15. Boje se táhly několik dní na desítkách kilometrů."
+      ],
+      "mista": [0],
+      "vyrez": 2
+    },
+    {
+      "kotva": "První den Římané drží tvar",
+      "rok": "9 n. l.",
+      "popisek": "První den končí v nouzovém táboře.",
+      "poznamky": [
+        "Místo tábora se nezná. Bod leží u dnešního Engteru, kde se dá přejít hřeben Wiehengebirge."
+      ],
+      "mista": [1],
+      "vyrez": 2,
+      "trasa": "Varus"
+    },
+    {
+      "kotva": "Druhý den se kolona pokouší probít",
+      "rok": "9 n. l.",
+      "popisek": "Římany zastavuje bažina.",
+      "poznamky": ["Cesta druhého dne je odhad. Vede rovinou u dnešního Osnabrücku k Lengerichu."],
+      "mista": [2],
+      "vyrez": 2,
+      "trasa": "Varus"
+    },
+    {
+      "kotva": "Třetí den přestane fungovat velení.",
+      "rok": "9 n. l.",
+      "popisek": "Varus se zabíjí a tři legie zanikají.",
+      "poznamky": [
+        "Kde Varus zemřel, se neví. Bod leží v údolí Emže u dnešního Münsteru, kam konec bojů klade jedna z rekonstrukcí. Podle Dia šlo o čtvrtý den."
+      ],
+      "mista": [3],
+      "vyrez": 2,
+      "trasa": "Varus"
+    },
+    {
+      "kotva": "Zpráva dorazí do Říma.",
+      "rok": "9 n. l.",
+      "popisek": "Augustus žádá od Vara zpátky své legie.",
+      "poznamky": [],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "V roce 15, rok po Augustově smrti, překračuje Germanicus",
+      "rok": "15 n. l.",
+      "popisek": "Germanicus vede vojsko za Rýn.",
+      "poznamky": [
+        "Text místo neuvádí. Bod ukazuje tábor Vetera (Xanten), základnu vojska na dolním Rýně. Germanicus vyrazil roku 15 z více míst, čtyři legie vezl po moři k řece Emži."
+      ],
+      "mista": [5],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Místo masakru naleznou přesně tak",
+      "rok": "15 n. l.",
+      "popisek": "Germanicus pohřbívá Varovy vojáky.",
+      "poznamky": ["Stejné místo jako bitva z roku 9."],
+      "mista": [0],
+      "vyrez": 2
+    },
+    {
+      "kotva": "Se čtyřmi legiemi se stahuje přes Dlouhé mosty",
+      "rok": "15 n. l.",
+      "popisek": "Arminius přepadá Caecinu na Dlouhých mostech.",
+      "poznamky": [
+        "Dlouhé mosty (pontes longi) ležely někde mezi řekou Emží a Rýnem. Poloha se nezná."
+      ],
+      "mista": [],
+      "vyrez": 2
+    },
+    {
+      "kotva": "Caecina si lehne před práh.",
+      "rok": "15 n. l.",
+      "popisek": "Caecina zastavuje paniku v táboře.",
+      "poznamky": [
+        "Dlouhé mosty (pontes longi) ležely někde mezi řekou Emží a Rýnem. Poloha se nezná."
+      ],
+      "mista": [],
+      "vyrez": 2
+    },
+    {
+      "kotva": "Kohorty vyrazí ze dvou stran zároveň.",
+      "rok": "15 n. l.",
+      "popisek": "Římané vyrážejí z tábora a vítězí.",
+      "poznamky": [
+        "Dlouhé mosty (pontes longi) ležely někde mezi řekou Emží a Rýnem. Poloha se nezná."
+      ],
+      "mista": [],
+      "vyrez": 2
+    },
+    {
+      "kotva": "Roku 16 Germanicus přivede armádu na rovinu u řeky Weser.",
+      "rok": "16 n. l.",
+      "popisek": "Germanicus poráží Arminia u řeky Weser.",
+      "poznamky": [
+        "Tacitus rovinu nazývá Idistaviso. Leží na pravém břehu Weseru, nejspíš mezi Rinteln a Mindenem. Přesné místo se nezná."
+      ],
+      "mista": [6],
+      "vyrez": 2
+    },
+    {
+      "kotva": "Jízda vpadne do boků.",
+      "rok": "16 n. l.",
+      "popisek": "Římská jízda útočí z boků.",
+      "poznamky": [
+        "Tacitus rovinu nazývá Idistaviso. Leží na pravém břehu Weseru, nejspíš mezi Rinteln a Mindenem. Přesné místo se nezná."
+      ],
+      "mista": [6],
+      "vyrez": 2
+    },
+    {
+      "kotva": "Germánské linie se rozpadnou.",
+      "rok": "16 n. l.",
+      "popisek": "Arminius prchá zraněný do lesa.",
+      "poznamky": [
+        "Tacitus rovinu nazývá Idistaviso. Leží na pravém břehu Weseru, nejspíš mezi Rinteln a Mindenem. Přesné místo se nezná."
+      ],
+      "mista": [6],
+      "vyrez": 2
+    }
+  ],
+  "mista": [
+    {
+      "gps": [52.41, 8.13],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [
+        { "krok": 0, "nazev": "Teutoburský les", "vysledek": "porazka" },
+        { "krok": 7, "nazev": "Teutoburský les", "vysledek": null }
+      ],
+      "strany": ["nad", "vlevo", "nad"]
+    },
+    {
+      "gps": [52.37, 8.04],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "jenVyrez": 2,
+      "stavy": [{ "krok": 2, "nazev": "1. noc", "vysledek": "porazka" }],
+      "strany": [null, null, "vlevo"]
+    },
+    {
+      "gps": [52.2, 7.88],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "jenVyrez": 2,
+      "stavy": [{ "krok": 3, "nazev": "2. den", "vysledek": "porazka" }],
+      "strany": [null, null, "vpravo"]
+    },
+    {
+      "gps": [52, 7.78],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "jenVyrez": 2,
+      "stavy": [{ "krok": 4, "nazev": "3. den", "vysledek": "porazka" }],
+      "strany": [null, null, "vpravo"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 5, "nazev": "Řím", "vysledek": null }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [51.64, 6.47],
+      "jistota": "priblizna",
+      "vedlejsi": true,
+      "stavy": [{ "krok": 6, "nazev": "Rýn", "vysledek": null }],
+      "strany": ["vlevo", "vpravo"]
+    },
+    {
+      "gps": [52.23, 9],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 11, "nazev": "Weser", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "vpravo", "vlevoPod"]
+    },
+    {
+      "gps": [50, 8.27],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Mogontiacum" }],
+      "strany": ["vpravo", "vpravo"]
+    },
+    {
+      "gps": [52.25, 8.91],
+      "orientacni": true,
+      "jenVyrez": 2,
+      "stavy": [{ "krok": -1, "nazev": "Varův tábor" }],
+      "strany": [null, null, "vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 0,
+      "kdo": "Varus",
+      "dolozena": false,
+      "body": [
+        [52.25, 8.91],
+        [52.3, 8.65],
+        [52.36, 8.32],
+        [52.41, 8.13]
+      ]
+    },
+    {
+      "krok": 2,
+      "kdo": "Varus",
+      "dolozena": false,
+      "body": [
+        [52.41, 8.13],
+        [52.37, 8.04]
+      ]
+    },
+    {
+      "krok": 3,
+      "kdo": "Varus",
+      "dolozena": false,
+      "body": [
+        [52.37, 8.04],
+        [52.29, 7.95],
+        [52.2, 7.88]
+      ]
+    },
+    {
+      "krok": 4,
+      "kdo": "Varus",
+      "dolozena": false,
+      "body": [
+        [52.2, 7.88],
+        [52.1, 7.8],
+        [52, 7.78]
+      ]
+    }
+  ]
+}

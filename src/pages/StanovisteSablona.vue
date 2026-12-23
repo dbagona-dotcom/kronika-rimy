@@ -2,7 +2,7 @@
 <template>
   <q-page class="st-page">
     <div v-if="data" class="st-wrap">
-      <router-link to="/areal" class="zpet-link">← Všechna stanoviště</router-link>
+      <router-link to="/areal/" class="zpet-link">← Všechna stanoviště</router-link>
 
       <header class="st-header">
         <div class="st-meta">{{ data.skupinaNazev }}</div>
@@ -24,20 +24,25 @@
         </button>
       </div>
 
-      <div class="st-text" :class="{ 'text-deti': proDeti }">
-        <p v-for="(odstavec, i) in proDeti ? data.deti : data.dospeli" :key="i">{{ odstavec }}</p>
+      <div v-show="!proDeti" class="st-text">
+        <h2 class="st-verze">Text pro dospělé</h2>
+        <p v-for="(odstavec, i) in data.dospeli" :key="i">{{ odstavec }}</p>
+      </div>
+      <div v-show="proDeti" class="st-text text-deti">
+        <h2 class="st-verze">Text pro děti</h2>
+        <p v-for="(odstavec, i) in data.deti" :key="i">{{ odstavec }}</p>
       </div>
 
       <div class="st-nav">
         <button class="nav-btn" :disabled="!maPredchozi" @click="prejdiNa(-1)">← Předchozí</button>
-        <router-link to="/areal" class="nav-btn nav-btn-stred">Přehled</router-link>
+        <router-link to="/areal/" class="nav-btn nav-btn-stred">Přehled</router-link>
         <button class="nav-btn" :disabled="!maDalsi" @click="prejdiNa(1)">Další →</button>
       </div>
     </div>
 
     <div v-else class="st-error">
       <p>Stanoviště nenalezeno.</p>
-      <router-link to="/areal">← Zpět na přehled</router-link>
+      <router-link to="/areal/">← Zpět na přehled</router-link>
     </div>
   </q-page>
 </template>
@@ -67,7 +72,7 @@ const maDalsi = computed(() => aktualniIndex.value < vsechna.length - 1)
 function prejdiNa(smer) {
   const novyIdx = aktualniIndex.value + smer
   if (novyIdx >= 0 && novyIdx < vsechna.length) {
-    router.push(`/areal/${vsechna[novyIdx].id}`)
+    router.push(`/areal/${vsechna[novyIdx].id}/`)
   }
 }
 
@@ -80,7 +85,7 @@ watch(
 watch(
   data,
   (val) => {
-    if (val) document.title = `${val.nazev} | Terra Felix`
+    if (val && !process.env.SERVER) document.title = `${val.nazev} | Terra Felix`
   },
   { immediate: true },
 )
@@ -196,6 +201,14 @@ watch(
   border-left: 2px solid var(--border-red, rgba(194, 43, 43, 0.3));
   padding-left: 1.5rem;
   margin-bottom: 3rem;
+}
+/* Nadpis verze pro čtečky a vyhledávače, očima ho nahrazuje přepínač */
+.st-verze {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 .st-text p {
   margin: 0 0 1.2rem;

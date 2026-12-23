@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "80", "misto": "Baetis", "odstavecZacina": "Sertorius porazí proprétora" },
+    { "rok": "76", "misto": "Lauro", "odstavecZacina": "Pompeius přitáhne k" },
+    { "rok": "75", "misto": "Sucro", "odstavecZacina": "Rok 75 přinese" }
+  ],
   "sections": {
     "kontext": [
       

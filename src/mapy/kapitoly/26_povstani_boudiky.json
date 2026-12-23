@@ -1,0 +1,182 @@
+{
+  "nazev": "Povstání Boudiky",
+  "vyrezy": [{ "zapad": -4.9, "jih": 51.2, "vychod": 1.6, "sever": 53.7 }],
+  "kroky": [
+    {
+      "kotva": "Camulodunum nemá hradby.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Boudika dobývá a pálí Camulodunum.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Na pomoc vyráží IX. Hispana.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Boudika ničí pěchotu IX. legie.",
+      "poznamky": ["Tacitus místo neuvádí, jen to, že Cerialis šel Camulodunu na pomoc."],
+      "mista": [],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Suetonius dorazí do Londinia dříve než Boudika",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Suetonius opouští Londinium.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Boudika, Suetonius"
+    },
+    {
+      "kotva": "Londinium shoří.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Boudika pálí Londinium.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Verulamium shoří také.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Boudika pálí Verulamium.",
+      "poznamky": [],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Boudika"
+    },
+    {
+      "kotva": "Bojiště si vybere pečlivě.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Suetonius staví vojsko do úzkého průsmyku.",
+      "poznamky": [
+        "Bojiště se nenašlo. Bod ukazuje Mancetter (Manduessedum), návrh G. Webstera. Dalšími kandidáty jsou Church Stowe, Paulerspury nebo High Cross, většinou podél silnice Watling Street."
+      ],
+      "mista": [3],
+      "vyrez": 0,
+      "trasa": "Suetonius"
+    },
+    {
+      "kotva": "Tisíce pil vyletí naráz",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Legionáři zastavují útok oštěpy.",
+      "poznamky": [
+        "Bojiště se nenašlo. Bod ukazuje Mancetter (Manduessedum), návrh G. Webstera. Dalšími kandidáty jsou Church Stowe, Paulerspury nebo High Cross, většinou podél silnice Watling Street."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Legionáři zformují klíny a vyrazí pevným krokem.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Legie postupují v klínech.",
+      "poznamky": [
+        "Bojiště se nenašlo. Bod ukazuje Mancetter (Manduessedum), návrh G. Webstera. Dalšími kandidáty jsou Church Stowe, Paulerspury nebo High Cross, většinou podél silnice Watling Street."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Celá hradba vozů s rodinami",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Vozy s rodinami zavírají Britům ústup.",
+      "poznamky": [
+        "Bojiště se nenašlo. Bod ukazuje Mancetter (Manduessedum), návrh G. Webstera. Dalšími kandidáty jsou Church Stowe, Paulerspury nebo High Cross, většinou podél silnice Watling Street."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Boudika prchne z bojiště a vypije jed.",
+      "rok": "60 nebo 61 n. l.",
+      "popisek": "Boudika umírá.",
+      "poznamky": [
+        "Bojiště se nenašlo. Bod ukazuje Mancetter (Manduessedum), návrh G. Webstera. Dalšími kandidáty jsou Church Stowe, Paulerspury nebo High Cross, většinou podél silnice Watling Street."
+      ],
+      "mista": [3],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [51.89, 0.9],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Camulodunum", "vysledek": "porazka" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [51.51, -0.09],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Londinium", "vysledek": "porazka" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [51.75, -0.36],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Verulamium", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [52.57, -1.53],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Poslední bitva", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [53.27, -4.37],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Mona" }],
+      "strany": ["vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 2,
+      "kdo": "Boudika",
+      "dolozena": false,
+      "body": [
+        [51.89, 0.9],
+        [51.65, 0.4],
+        [51.51, -0.09]
+      ]
+    },
+    {
+      "krok": 4,
+      "kdo": "Boudika",
+      "dolozena": false,
+      "body": [
+        [51.51, -0.09],
+        [51.75, -0.36]
+      ]
+    },
+    {
+      "krok": 2,
+      "kdo": "Suetonius",
+      "dolozena": false,
+      "body": [
+        [53.27, -4.37],
+        [53.2, -4],
+        [53.05, -3],
+        [52.67, -2.64],
+        [52.57, -1.53],
+        [52.1, -1],
+        [51.75, -0.36],
+        [51.51, -0.09]
+      ]
+    },
+    {
+      "krok": 5,
+      "kdo": "Suetonius",
+      "dolozena": false,
+      "body": [
+        [51.51, -0.09],
+        [51.75, -0.36],
+        [52.1, -1],
+        [52.57, -1.53]
+      ]
+    }
+  ]
+}

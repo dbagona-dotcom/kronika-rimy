@@ -12,6 +12,12 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "86", "misto": "Athény", "odstavecZacina": "Sulla přistane v Řecku" },
+    { "rok": "86", "misto": "Chaironeia", "odstavecZacina": "U Chaironeie v" },
+    { "rok": "85", "misto": "Orchomenos", "odstavecZacina": "Roku 85 u" },
+    { "rok": "82", "misto": "Collinská brána", "odstavecZacina": "Rozhodující bitva přijde" }
+  ],
   "sections": {
     "kontext": [
       

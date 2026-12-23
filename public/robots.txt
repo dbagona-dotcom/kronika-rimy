@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kronika-rima.com/sitemap.xml

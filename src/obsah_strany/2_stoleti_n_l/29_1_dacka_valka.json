@@ -12,6 +12,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "101", "misto": "Viminacium", "odstavecZacina": "Na jaře roku 101" },
+    { "rok": "101", "misto": "Tapae", "odstavecZacina": "Obě armády se" },
+    { "rok": "102", "misto": "Sarmizegetusa", "odstavecZacina": "Sarmizegetusa je dácké" }
+  ],
   "sections": {
     "kontext": [
       

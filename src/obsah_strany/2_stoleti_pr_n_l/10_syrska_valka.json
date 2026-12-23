@@ -13,6 +13,11 @@
       "caption": ""
     }
   },
+  "letopocty": [
+    { "rok": "191", "misto": "Thermopyly", "odstavecZacina": "Antiochos obsadí Thermopyly" },
+    { "rok": "190", "misto": "Magnésia", "odstavecZacina": "Obě armády nastoupí" },
+    { "rok": "188", "misto": "Apameia", "odstavecZacina": "Mír podepsaný roku" }
+  ],
   "sections": {
     "kontext": [
       

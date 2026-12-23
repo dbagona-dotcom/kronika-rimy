@@ -1,0 +1,193 @@
+{
+  "nazev": "Třetí mithridatská válka",
+  "vyrezy": [{ "zapad": 26.6, "jih": 36.8, "vychod": 45.8, "sever": 46.2 }],
+  "kroky": [
+    {
+      "kotva": "Mithridates oblehne Kyzikus, opevněné město",
+      "rok": "73 př. n. l.",
+      "popisek": "Mithridates obléhá Kyzikos.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Místo toho pomalu přeřeže každou zásobovací cestu",
+      "rok": "73 př. n. l.",
+      "popisek": "Lucullus odřezává Mithridatovi zásobování.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Mithridates se pokusí evakuovat zbytky armády po moři",
+      "rok": "73 př. n. l.",
+      "popisek": "Mithridates prchá po moři.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 0
+    },
+    {
+      "kotva": "U Kabeiry Mithridatovy zásobovací oddíly",
+      "rok": "72 až 71 př. n. l.",
+      "popisek": "Mithridatův tábor u Kabeiry se rozpadá.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 0,
+      "trasa": "Lucullus"
+    },
+    {
+      "kotva": "U Tigranocerty Tigranes nasadí jízdu na pravém křídle",
+      "rok": "69 př. n. l.",
+      "popisek": "Lucullus poráží Tigrana u Tigranocerty.",
+      "poznamky": [
+        "Poloha města je sporná. Bod ukazuje Arzan, který uvádí i Pleiades. Druhým hlavním kandidátem je Silvan, antická Martyropolis (38.14, 41.00)."
+      ],
+      "mista": [2],
+      "vyrez": 0,
+      "trasa": "Lucullus"
+    },
+    {
+      "kotva": "Chce táhnout na Artaxatu, arménské hlavní město.",
+      "rok": "68 př. n. l.",
+      "popisek": "Lucullovy legie odmítají táhnout na Artaxatu.",
+      "poznamky": [],
+      "mista": [3],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Pompeius napadne Mithridatův tábor u řeky Lykos za noci.",
+      "rok": "66 př. n. l.",
+      "popisek": "Pompeius v noci přepadá Mithridatův tábor.",
+      "poznamky": [
+        "Bod ukazuje Nikopolis, město, které Pompeius založil v místech svého vítězství nad řekou Lykos."
+      ],
+      "mista": [4],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Tigranes přijede do Pompeiova tábora bos",
+      "rok": "66 př. n. l.",
+      "popisek": "Tigranes se podřizuje Pompeiovi.",
+      "poznamky": ["Text místo nejmenuje. Pompeius tábořil nedaleko Artaxaty, bod ukazuje město."],
+      "mista": [3],
+      "vyrez": 0,
+      "trasa": "Pompeius"
+    },
+    {
+      "kotva": "Mithridates je obklíčen v paláci v Pantikapaiu.",
+      "rok": "63 př. n. l.",
+      "popisek": "Mithridates umírá v Pantikapaiu.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0,
+      "trasa": "Mithridates"
+    },
+    {
+      "kotva": "Zavolá galského strážce Bitoita.",
+      "rok": "63 př. n. l.",
+      "popisek": "Mithridates žádá Bitoita o smrt.",
+      "poznamky": [],
+      "mista": [5],
+      "vyrez": 0
+    }
+  ],
+  "mista": [
+    {
+      "gps": [40.38, 27.88],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Kyzikos", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [40.59, 37.02],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 3, "nazev": "Kabeira", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [37.98, 41.38],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Tigranocerta", "vysledek": "vitezstvi" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [39.89, 44.58],
+      "jistota": "presna",
+      "vedlejsi": true,
+      "stavy": [
+        { "krok": 5, "nazev": "Artaxata", "vysledek": null },
+        { "krok": 7, "nazev": "Tigranova kapitulace", "vysledek": "vitezstvi" }
+      ],
+      "strany": ["vlevoPod"]
+    },
+    {
+      "gps": [40.15, 38.14],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Lykos", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad"]
+    },
+    {
+      "gps": [45.35, 36.46],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 8, "nazev": "Pantikapaion", "vysledek": null }],
+      "strany": ["vlevo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 3,
+      "kdo": "Lucullus",
+      "dolozena": false,
+      "body": [
+        [40.38, 27.88],
+        [40.3, 29.5],
+        [40.5, 32.5],
+        [40.7, 35.8],
+        [40.59, 37.02]
+      ]
+    },
+    {
+      "krok": 4,
+      "kdo": "Lucullus",
+      "dolozena": false,
+      "body": [
+        [40.59, 37.02],
+        [39.4, 37.6],
+        [38.4, 38.4],
+        [38.3, 40],
+        [37.98, 41.38]
+      ]
+    },
+    {
+      "krok": 7,
+      "kdo": "Pompeius",
+      "dolozena": false,
+      "body": [
+        [40.15, 38.14],
+        [39.9, 41.2],
+        [39.89, 44.58]
+      ]
+    },
+    {
+      "krok": 8,
+      "kdo": "Mithridates",
+      "dolozena": false,
+      "body": [
+        [40.15, 38.14],
+        [40.5, 41],
+        [41.8, 42],
+        [42.9, 41.5],
+        [43.9, 40.2],
+        [45, 38.3],
+        [45.15, 37.5],
+        [45.18, 36.7],
+        [45.35, 36.46]
+      ]
+    }
+  ]
+}

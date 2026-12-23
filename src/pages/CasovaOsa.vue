@@ -23,7 +23,7 @@
             :key="kapitola.id"
             class="kapitola-row"
             :class="{ precteno: isRead(kapitola.slug) }"
-            :to="'/kapitola/' + kapitola.slug"
+            :to="`/kapitola/${kapitola.slug}/`"
           >
             <div class="kapitola-num">{{ String(kapitola.id).padStart(2, '0') }}</div>
             <div class="kapitola-info">

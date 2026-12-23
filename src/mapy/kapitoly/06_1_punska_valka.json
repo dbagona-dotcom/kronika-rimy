@@ -1,0 +1,272 @@
+{
+  "nazev": "První punská válka",
+  "vyrezy": [
+    { "zapad": 9.6, "jih": 36.2, "vychod": 16.4, "sever": 42.3 },
+    { "zapad": 11.9, "jih": 36.6, "vychod": 15.9, "sever": 38.6 }
+  ],
+  "kroky": [
+    {
+      "kotva": "Konzulové Marcus Valerius Maximus a Appius Claudius Caudex překročí úžinu",
+      "rok": "264 př. n. l.",
+      "popisek": "Římané přecházejí úžinu a obsazují Messanu.",
+      "poznamky": [],
+      "mista": [0],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 262 obléhají Římané Akragant",
+      "rok": "262 př. n. l.",
+      "popisek": "Řím po sedmi měsících dobývá Akragant.",
+      "poznamky": [],
+      "mista": [1],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 260 se nová římská flotila poprvé střetne",
+      "rok": "260 př. n. l.",
+      "popisek": "Duilius vítězí u Mylae pomocí můstků corvus.",
+      "poznamky": ["Bitva se odehrála na moři u Mylae, dnešního Milazza. Přesné místo se nezná."],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Římané ale spustí corvusy.",
+      "rok": "260 př. n. l.",
+      "popisek": "Legionáři přecházejí po můstcích na cizí lodě.",
+      "poznamky": ["Bitva se odehrála na moři u Mylae, dnešního Milazza. Přesné místo se nezná."],
+      "mista": [2],
+      "vyrez": 1
+    },
+    {
+      "kotva": "U mysu Ecnomus roku 256 se obě flotily střetnou znovu.",
+      "rok": "256 př. n. l.",
+      "popisek": "Římská flotila vítězí u mysu Ecnomus.",
+      "poznamky": [
+        "Bitva se odehrála na moři u hory Eknomos, dnešní Licata. Přesné místo se nezná."
+      ],
+      "mista": [3],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Konzul Marcus Atilius Regulus přistane s armádou na africkém pobřeží.",
+      "rok": "256 př. n. l.",
+      "popisek": "Regulus se vyloďuje v Africe.",
+      "poznamky": [
+        "Text město nejmenuje. Podle Polybia Římané přistáli u města Aspis (latinsky Clupea), dnešní Kelibia."
+      ],
+      "mista": [4],
+      "vyrez": 0,
+      "trasa": "Regulus"
+    },
+    {
+      "kotva": "Postupuje na Kartágo, dobývá opevněná města, dosáhne Tunisu.",
+      "rok": "256 až 255 př. n. l.",
+      "popisek": "Regulus obsazuje Tunis.",
+      "poznamky": [
+        "Bod ukazuje Tunis, kde Regulus tábořil. Bojiště Polybios nejmenuje, píše jen o rovině, kterou vybral Xanthippos."
+      ],
+      "mista": [5],
+      "vyrez": 0,
+      "trasa": "Regulus"
+    },
+    {
+      "kotva": "Kartágo najme spartského velitele Xanthippa.",
+      "rok": "256 až 255 př. n. l.",
+      "popisek": "Xanthippos cvičí kartáginskou armádu.",
+      "poznamky": [
+        "Bod ukazuje Tunis, kde Regulus tábořil. Bojiště Polybios nejmenuje, píše jen o rovině, kterou vybral Xanthippos."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Regula drtivě porazí.",
+      "rok": "256 až 255 př. n. l.",
+      "popisek": "Xanthippos poráží Regula a bere ho do zajetí.",
+      "poznamky": [
+        "Bod ukazuje Tunis, kde Regulus tábořil. Bojiště Polybios nejmenuje, píše jen o rovině, kterou vybral Xanthippos."
+      ],
+      "mista": [5],
+      "vyrez": 0
+    },
+    {
+      "kotva": "Flotilu, která přijíždí záchrannou armádu odvézt, zasáhne bouře",
+      "rok": "255 př. n. l.",
+      "popisek": "Bouře ničí římskou flotilu u Kamariny.",
+      "poznamky": ["Text místo nejmenuje. Podle Polybia lodě ztroskotaly na pobřeží u Kamariny."],
+      "mista": [6],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 254 Římané dobudou Panormus",
+      "rok": "254 př. n. l.",
+      "popisek": "Řím dobývá Panormus.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 251 kartáginský velitel Hasdrubal podnikne pokus",
+      "rok": "254 př. n. l.",
+      "popisek": "Hasdrubal útočí na Panormus se slony.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Metellus zajme šedesát zvířat",
+      "rok": "254 př. n. l.",
+      "popisek": "Metellus vítězí a bere slony do zajetí.",
+      "poznamky": [],
+      "mista": [7],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Hamilkar obsadí horu Eryx nad Drépanon",
+      "rok": "244 př. n. l.",
+      "popisek": "Hamilkar drží pozici na hoře Eryx.",
+      "poznamky": [],
+      "mista": [8],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 249 konzul Publius Claudius Pulcher vyrazí",
+      "rok": "249 př. n. l.",
+      "popisek": "Adherbal poráží Pulchra u Drepana.",
+      "poznamky": [
+        "Bitva se odehrála u vjezdu do přístavu Drepanon, dnešní Trapani, a na moři před ním."
+      ],
+      "mista": [9],
+      "vyrez": 1
+    },
+    {
+      "kotva": "Roku 241 u Aegatských ostrovů zachytí konzul Gaius Lutatius Catulus",
+      "rok": "241 př. n. l.",
+      "popisek": "Catulus vítězí u Aegatských ostrovů.",
+      "poznamky": [
+        "Bod leží severozápadně od ostrova Levanzo, kde se na dně našly bronzové přídě lodí. Polybios mluví obecně o Aegatských ostrovech."
+      ],
+      "mista": [10],
+      "vyrez": 1
+    }
+  ],
+  "mista": [
+    {
+      "gps": [38.19, 15.55],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 0, "nazev": "Messana", "vysledek": "vitezstvi" }],
+      "strany": ["vpravo", "pod"]
+    },
+    {
+      "gps": [37.29, 13.59],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 1, "nazev": "Akragant", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad", "vpravo"]
+    },
+    {
+      "gps": [38.3, 15.25],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 2, "nazev": "Mylae", "vysledek": "vitezstvi" }],
+      "strany": ["nad", "vlevo"]
+    },
+    {
+      "gps": [36.98, 13.9],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 4, "nazev": "Ecnomus", "vysledek": "vitezstvi" }],
+      "strany": ["vlevoPod", "vpravoNad"]
+    },
+    {
+      "gps": [36.84, 11.11],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 5, "nazev": "Clupea", "vysledek": "vitezstvi" }],
+      "strany": ["vpravoNad"]
+    },
+    {
+      "gps": [36.8, 10.17],
+      "jistota": "sporna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 6, "nazev": "Tunis", "vysledek": "porazka" }],
+      "strany": ["vlevo"]
+    },
+    {
+      "gps": [36.87, 14.45],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 9, "nazev": "Kamarina", "vysledek": null }],
+      "strany": ["vpravoPod", "vpravo"]
+    },
+    {
+      "gps": [38.11, 13.35],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 10, "nazev": "Panormus", "vysledek": "vitezstvi" }],
+      "strany": ["nad", "vpravo"]
+    },
+    {
+      "gps": [38.04, 12.59],
+      "jistota": "presna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 13, "nazev": "Eryx", "vysledek": null }],
+      "strany": ["pod", "vpravoPod"]
+    },
+    {
+      "gps": [38, 12.46],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 14, "nazev": "Drepanon", "vysledek": "porazka" }],
+      "strany": ["vlevoPod", "vlevoPod"]
+    },
+    {
+      "gps": [38.06, 12.27],
+      "jistota": "priblizna",
+      "vedlejsi": false,
+      "stavy": [{ "krok": 15, "nazev": "Aegatské ostrovy", "vysledek": "vitezstvi" }],
+      "strany": ["vlevo", "nad"]
+    },
+    {
+      "gps": [41.89, 12.49],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Řím" }],
+      "strany": ["vpravo"]
+    },
+    {
+      "gps": [36.85, 10.32],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Kartágo" }],
+      "strany": ["nad"]
+    },
+    {
+      "gps": [37.07, 15.28],
+      "orientacni": true,
+      "stavy": [{ "krok": -1, "nazev": "Syrákúsy" }],
+      "strany": ["vpravo", "vpravo"]
+    }
+  ],
+  "trasy": [
+    {
+      "krok": 5,
+      "kdo": "Regulus",
+      "dolozena": true,
+      "body": [
+        [36.98, 13.9],
+        [36.9, 12.6],
+        [36.84, 11.11]
+      ]
+    },
+    {
+      "krok": 6,
+      "kdo": "Regulus",
+      "dolozena": false,
+      "body": [
+        [36.84, 11.11],
+        [36.65, 10.6],
+        [36.8, 10.17]
+      ]
+    }
+  ]
+}
