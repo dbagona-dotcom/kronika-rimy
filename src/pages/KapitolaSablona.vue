@@ -12,6 +12,8 @@
         <img
           :src="'/' + kapitola.images.hero"
           :alt="kapitola.title"
+          ref="heroRef"
+          fetchpriority="high"
           class="hero-img"
           :class="{ 'hero-img--loaded': imgLoaded }"
           @load="imgLoaded = true"
@@ -43,8 +45,8 @@
         </div>
 
         <!-- SEKCE -->
-        <div class="kap-body">
-          <div class="sekce">
+        <article class="kap-body">
+          <section class="sekce">
             <div class="sekce-header">
               <span class="sekce-num">I.</span>
               <h2 class="sekce-title">Historický kontext</h2>
@@ -54,9 +56,9 @@
                 {{ odstavec }}
               </p>
             </div>
-          </div>
+          </section>
 
-          <div class="sekce">
+          <section class="sekce">
             <div class="sekce-header">
               <span class="sekce-num">II.</span>
               <h2 class="sekce-title">Armáda a vojenství</h2>
@@ -66,9 +68,9 @@
                 {{ odstavec }}
               </p>
             </div>
-          </div>
+          </section>
 
-          <div class="sekce sekce-konflikt">
+          <section class="sekce sekce-konflikt">
             <div v-if="mapa && siroke" class="mapa-vedle">
               <MapaTazeni
                 :key="kapitola.id"
@@ -106,14 +108,15 @@
                 <img
                   :src="'/' + kapitola.images.mapa.src"
                   :alt="kapitola.images.mapa.caption"
+                  loading="lazy"
                   class="inline-img"
                 />
                 <div class="inline-img-caption">{{ kapitola.images.mapa.caption }}</div>
               </div>
             </div>
-          </div>
+          </section>
 
-          <div class="sekce sekce-pribeh">
+          <section class="sekce sekce-pribeh">
             <div class="sekce-header">
               <span class="sekce-num">IV.</span>
               <h2 class="sekce-title">Osobní příběh</h2>
@@ -127,11 +130,11 @@
                 {{ odstavec }}
               </p>
             </div>
-          </div>
-        </div>
+          </section>
+        </article>
 
         <!-- POZVÁNKA DO DALŠÍ KAPITOLY -->
-        <router-link v-if="nasledujici" :to="'/kapitola/' + dalsi" class="nasleduje">
+        <router-link v-if="nasledujici" :to="`/kapitola/${dalsi}/`" class="nasleduje">
           <img
             :src="'/' + nasledujici.obraz"
             alt=""
@@ -146,13 +149,17 @@
 
         <!-- NAVIGACE -->
         <div class="kap-nav">
-          <button class="nav-btn" :disabled="!predchozi" @click="prejdi(predchozi)">
+          <router-link v-if="predchozi" :to="`/kapitola/${predchozi}/`" class="nav-btn">
             ← Předchozí
-          </button>
+          </router-link>
+          <button v-else class="nav-btn" disabled>← Předchozí</button>
           <button class="nav-btn nav-btn-primary" @click="markRead">
             {{ precteno ? '✓ Přečteno' : 'Označit jako přečtené' }}
           </button>
-          <button class="nav-btn" :disabled="!dalsi" @click="prejdi(dalsi)">Další →</button>
+          <router-link v-if="dalsi" :to="`/kapitola/${dalsi}/`" class="nav-btn"
+            >Další →</router-link
+          >
+          <button v-else class="nav-btn" disabled>Další →</button>
         </div>
 
         <!-- NÁHODNÁ KAPITOLA -->
@@ -175,16 +182,20 @@ import { ref, computed, onMounted, onUnmounted, watch, nextTick, defineAsyncComp
 import { useRoute, useRouter } from 'vue-router'
 import { useMeta } from 'quasar'
 import { useProgress } from 'src/composables/useProgress'
+import { kapitolaZPameti, mapaZPameti } from 'src/composables/kapitolyData'
+import { vsechnyId } from 'src/composables/seznamKapitol'
 
 const MapaTazeni = defineAsyncComponent(() => import('components/MapaTazeni.vue'))
 
 const route = useRoute()
+const aktualniId = computed(() => route.params.id)
 const router = useRouter()
 const { markRead: ulozPrecteno, isRead } = useProgress()
 
-const kapitola = ref(null)
+const kapitola = ref(kapitolaZPameti(aktualniId.value))
 const scrollProgress = ref(0)
 const imgLoaded = ref(false)
+const heroRef = ref(null)
 
 useMeta(() => ({
   title: kapitola.value ? `${kapitola.value.title} | Kronika Říma` : 'Kronika Říma',
@@ -199,21 +210,22 @@ function updateScroll() {
 
 // ── MAPA TAŽENÍ ──
 // Široká obrazovka: mapa stojí vedle textu a posouvá se čtením. Jinak se listuje šipkami.
-const mapyKapitol = import.meta.glob('../mapy/kapitoly/*.json')
 const mapa = ref(null)
 const konfliktRef = ref(null)
 const krokCteni = ref(-1)
 const krokRucne = ref(-1)
-const dotazSirka = window.matchMedia('(min-width: 1500px)')
-const siroke = ref(dotazSirka.matches)
+let dotazSirka = null
+const siroke = ref(false)
 const zmenaSirky = (e) => {
   siroke.value = e.matches
   updateScroll()
 }
 
-async function nactiMapu(id) {
-  const nacti = mapyKapitol[`../mapy/kapitoly/${id}.json`]
-  return nacti ? (await nacti()).default : null
+// Kreslí se až v prohlížeči, protože její podoba záleží na šířce okna
+async function ukazMapu(id) {
+  mapa.value = mapaZPameti(id)
+  await nextTick()
+  najdiZnacky()
 }
 
 // Místa v textu, kde se mapa přepíná: začátky vět zapsaných v datech jako "kotva"
@@ -254,8 +266,12 @@ function handleKeydown(e) {
 onMounted(() => {
   window.addEventListener('scroll', updateScroll)
   window.addEventListener('keydown', handleKeydown)
+  dotazSirka = window.matchMedia('(min-width: 1500px)')
   dotazSirka.addEventListener('change', zmenaSirky)
-  nactiKapitolu(aktualniId.value)
+  siroke.value = dotazSirka.matches
+  // Obrázek z hotového HTML se mohl načíst dřív, než se spustila aplikace
+  if (heroRef.value?.complete && heroRef.value.naturalWidth) imgLoaded.value = true
+  ukazMapu(aktualniId.value)
 })
 
 onUnmounted(() => {
@@ -264,49 +280,13 @@ onUnmounted(() => {
   dotazSirka.removeEventListener('change', zmenaSirky)
 })
 
-const vsechnyId = [
-  '01_1_samnitska_valka',
-  '02_latinska_valka',
-  '03_2_samnitska_valka',
-  '04_3_samnitska_valka',
-  '05_pyrrhova_valka',
-  '06_1_punska_valka',
-  '07_2_punska_valka',
-  '08_1_makedonska_valka',
-  '09_2_makedonska_valka',
-  '10_syrska_valka',
-  '11_3_makedonska_valka',
-  '12_3_punska_valka',
-  '13_numantinska_valka',
-  '14_jugurthinska_valka',
-  '15_valky_s_kimbry_a_teutony',
-  '16_spojenecka_valka',
-  '17_sullovy_obcanske_valky',
-  '18_sertorijska_valka',
-  '19_spartakovo_povstani',
-  '20_3_mithridatska_valka',
-  '21_caesarovy_galske_valky',
-  '22_caesarova_obcanska_valka',
-  '23_zaverecne_obcanske_valky',
-  '24_bitva_v_teutoburskem_lese',
-  '25_dobyti_britanie',
-  '26_povstani_boudiky',
-  '27_rok_ctyr_cisaru',
-  '28_zidovska_valka',
-  '29_1_dacka_valka',
-  '30_2_dacka_valka',
-  '31_parthska_valka_traiana',
-  '32_markomanske_valky',
-]
-
-const aktualniId = computed(() => route.params.id)
 const aktualniIndex = computed(() => vsechnyId.indexOf(aktualniId.value))
 const predchozi = computed(() => vsechnyId[aktualniIndex.value - 1] || null)
 const dalsi = computed(() => vsechnyId[aktualniIndex.value + 1] || null)
 const precteno = computed(() => isRead(aktualniId.value))
 
 function prejdi(id) {
-  router.push('/kapitola/' + id)
+  router.push(`/kapitola/${id}/`)
 }
 
 function markRead() {
@@ -319,66 +299,33 @@ function nahodnaKapitola() {
   prejdi(nahodne)
 }
 
-function getSlozka(id) {
-  const num = parseInt(id)
-  if (num <= 3) return '4_stoleti_pr_n_l'
-  if (num <= 7) return '3_stoleti_pr_n_l'
-  if (num <= 13) return '2_stoleti_pr_n_l'
-  if (num <= 23) return '1_stoleti_pr_n_l'
-  if (num <= 28) return '1_stoleti_n_l'
-  return '2_stoleti_n_l'
-}
-
-async function nactiData(id) {
-  const data = await import(`../obsah_strany/${getSlozka(id)}/${id}.json`)
-  return data.default
-}
-
-async function nactiKapitolu(id) {
-  scrollProgress.value = 0
-  try {
-    const [data, dataMapy] = await Promise.all([nactiData(id), nactiMapu(id)])
-    if (id !== aktualniId.value) return
-    mapa.value = dataMapy
-    kapitola.value = data
-    await nextTick()
-    najdiZnacky()
-  } catch {
-    kapitola.value = null
-  }
-}
-
 // Rok a místo bitvy u odstavce, zapisuje se v JSON kapitoly do "letopocty"
 function letopocet(odstavec) {
   return kapitola.value.letopocty?.find((l) => odstavec.startsWith(l.odstavecZacina))
 }
 
 // Název a roky další kapitoly pro pozvánku na konci
-const nasledujici = ref(null)
 const pomerObrazu = ref(1.45) // šířka : výška, upřesní se po načtení
-watch(
-  dalsi,
-  async (id) => {
-    nasledujici.value = null
-    if (!id) return
-    const data = await nactiData(id).catch(() => null)
-    if (!data || id !== dalsi.value) return
-    nasledujici.value = {
+const nasledujici = computed(() => {
+  const data = kapitolaZPameti(dalsi.value)
+  return (
+    data && {
       nazev: data.title.replace(/^Kapitola \d+ — /, '').replace(/ \(.*\)$/, ''),
       roky: data.years,
       obraz: data.images.hero,
     }
-  },
-  { immediate: true },
-)
+  )
+})
 
 watch(aktualniId, (id) => {
+  if (!id) return // odchod na jinou stránku
   scrollProgress.value = 0
   imgLoaded.value = false
   krokCteni.value = -1
   krokRucne.value = -1
   window.scrollTo(0, 0)
-  nactiKapitolu(id)
+  kapitola.value = kapitolaZPameti(id)
+  ukazMapu(id)
 })
 </script>
 
@@ -866,6 +813,8 @@ watch(aktualniId, (id) => {
   cursor: pointer;
   transition: all 0.2s;
   white-space: nowrap;
+  text-align: center;
+  text-decoration: none;
 }
 
 .nav-btn:hover:not(:disabled) {

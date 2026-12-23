@@ -10,6 +10,14 @@
       }
     </script>
 
+    <!-- Světlý režim ještě před prvním vykreslením, po obnovení stránky začít nahoře jako dřív -->
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.classList.add('light')
+      } catch (e) {}
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
+    </script>
+
     <title>Kronika Říma</title>
 
     <!-- Google Analytics -->
@@ -23,10 +31,6 @@
       gtag('config', 'G-C5XVLDSNMJ')
     </script>
 
-    <meta
-      name="description"
-      content="Šest století válek, triumfů a proher. Příběhy, které formovaly antický svět – vyprávěné tak, abys cítil prach bitevního pole."
-    />
     <meta name="format-detection" content="telephone=no" />
     <meta name="msapplication-tap-highlight" content="no" />
     <meta
@@ -34,15 +38,7 @@
       content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width"
     />
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Kronika Říma" />
-    <meta
-      property="og:description"
-      content="Šest století válek, triumfů a proher. Příběhy, které formovaly antický svět."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://kronika-rima.com" />
-    <meta property="og:locale" content="cs_CZ" />
+    <!-- Popisek, canonical a Open Graph doplňuje ke každé stránce prerender.mjs -->
 
     <!-- Favicon -->
     <link

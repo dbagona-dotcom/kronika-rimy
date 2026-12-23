@@ -44,6 +44,11 @@
   --pribeh-line: rgba(158, 31, 31, 0.4);
 }
 
+/* Skutečná výška horní lišty, měří ji skript v hotovém HTML dřív než Quasar */
+.ma-listu .q-page-container {
+  padding-top: var(--vyska-listy) !important;
+}
+
 body {
   background: var(--bg-primary);
   color: var(--text-primary);

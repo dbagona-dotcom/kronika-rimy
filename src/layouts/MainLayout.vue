@@ -1,6 +1,6 @@
 <template>
   <q-layout view="hHh lpR fFf">
-    <q-header>
+    <q-header height-hint="64">
       <nav class="nav">
         <div class="nav-logo" @click="$router.push('/')" style="cursor: pointer">
           Kronika Říma
@@ -8,20 +8,20 @@
         </div>
         <div class="nav-links">
           <router-link to="/">Rozcestník</router-link>
-          <router-link to="/casova-osa">Časová osa</router-link>
-          <router-link to="/o-projektu">O projektu</router-link>
-          <router-link to="/areal">Terra Felix</router-link>
+          <router-link to="/casova-osa/">Časová osa</router-link>
+          <router-link to="/o-projektu/">O projektu</router-link>
+          <router-link to="/areal/">Terra Felix</router-link>
         </div>
         <div class="nav-right">
           <button
             class="theme-toggle"
+            data-allow-mismatch="text"
             @click="toggleTheme"
             :title="isDark ? 'Přepnout na světlý režim' : 'Přepnout na tmavý režim'"
           >
-            <span v-if="isDark">☀</span>
-            <span v-else>☾</span>
+            {{ isDark ? '☀' : '☾' }}
           </button>
-          <div class="nav-badge">Přečteno: {{ readCount }}/32</div>
+          <div class="nav-badge" data-allow-mismatch="text">Přečteno: {{ readCount }}/32</div>
         </div>
       </nav>
     </q-header>
@@ -36,7 +36,7 @@
 import { ref, onMounted } from 'vue'
 import { useProgress } from 'src/composables/useProgress'
 
-const { readCount } = useProgress()
+const { readCount, nactiProgress } = useProgress()
 
 const isDark = ref(true)
 
@@ -52,6 +52,7 @@ function toggleTheme() {
 }
 
 onMounted(() => {
+  nactiProgress()
   const saved = localStorage.getItem('theme')
   if (saved === 'light') {
     isDark.value = false

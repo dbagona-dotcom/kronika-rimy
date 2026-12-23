@@ -1,248 +1,227 @@
-import fs from 'fs'
-import path from 'path'
+// Po "quasar build -m ssr" uloží každou stránku jako hotové HTML s celým textem.
+// V prohlížeči na něj aplikace jen naváže. Při jakékoli chybě skončí nenulovým kódem,
+// takže Netlify nic nenasadí a zůstane předchozí verze.
+import fs from 'node:fs'
+import path from 'node:path'
+import { pathToFileURL } from 'node:url'
+import { renderToString } from 'vue/server-renderer'
+import { WEB, adresy, kapitoly, stanoviste, odstavceKapitoly } from './skripty/obsah-webu.mjs'
+import { kontrolaWebu, nezapsane } from './skripty/kontrola-webu.mjs'
 
-const ROOT = process.cwd()
-const DIST = path.join(ROOT, 'dist/spa')
-const SRC = path.join(ROOT, 'src')
+const SSR = path.resolve('dist/ssr')
+const VYSTUP = path.join(SSR, 'client')
+const nacti = async (soubor) => (await import(pathToFileURL(path.join(SSR, soubor)))).default
 
-console.log('📁 Kořen projektu:', ROOT)
-console.log('📁 Dist:', DIST)
+const vytvorAplikaci = await nacti('server/server-entry.js')
+const sablona = await nacti('render-template.js')
+const manifest = JSON.parse(fs.readFileSync(path.join(SSR, 'quasar.manifest.json'), 'utf-8'))
 
-if (!fs.existsSync(path.join(DIST, 'index.html'))) {
-  console.error('✗  Nenalezen dist/spa/index.html — spusť nejdřív "quasar build"')
-  process.exit(1)
+const esc = (t) =>
+  t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
+// Nahradí přesně jedno místo, jinak sestavení spadne
+function nahrad(html, vzor, novy, co) {
+  const pocet = html.split(vzor).length - 1
+  if (pocet !== 1) throw new Error(`Prerender: "${co}" nalezeno ${pocet}×, má být 1×`)
+  return html.replace(vzor, () => novy)
 }
 
-const base = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8')
-
-// ─── HELPERS ──────────────────────────────────────────────────────────────────
-
-function esc(str) {
-  return String(str ?? '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
+function zkrat(text, max = 155) {
+  if (text.length <= max) return text
+  return text.slice(0, text.lastIndexOf(' ', max - 1)).replace(/[\s,;:–-]+$/, '') + '…'
 }
 
-function write(route, title, description, paragraphs) {
-  let html = base
+// ─── METADATA ─────────────────────────────────────────────────────────────────
 
-  html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(title)}</title>`)
-
-  const desc = esc(description.substring(0, 155))
-  if (html.includes('name="description"')) {
-    html = html.replace(/(<meta\s+name="description"\s+content=")[^"]*(")/i, `$1${desc}$2`)
-  } else {
-    html = html.replace('</head>', `  <meta name="description" content="${desc}">\n</head>`)
+const stranky = {
+  '/': {
+    title: `Kronika Říma — Historie starověkého Říma ve ${kapitoly.length} kapitolách`,
+    popis:
+      'Šest století válek, triumfů a proher. Příběhy, které formovaly antický svět – vyprávěné tak, abys cítil prach bitevního pole.',
+    typ: 'WebSite',
+  },
+  '/casova-osa/': {
+    title: 'Časová osa | Kronika Říma',
+    popis: `Chronologický přehled všech ${kapitoly.length} konfliktů Kroniky Říma od republiky po císařství.`,
+  },
+  '/o-projektu/': {
+    title: 'O projektu | Kronika Říma',
+    popis:
+      'Studentský projekt mapující šest století římských vojenských dějin od první samnitské války po markomanská tažení Marka Aurelia.',
+  },
+  '/areal/': {
+    title: 'Terra Felix — Výzbroj a výstroj legionáře | Kronika Říma',
+    popis:
+      'Průvodce výstrojí a historií římských legionářů na areálu Terra Felix. Přilby, brnění, meče, štíty a více.',
+  },
+}
+for (const k of kapitoly)
+  stranky[`/kapitola/${k.adresa}/`] = {
+    title: `${k.title} | Kronika Říma`,
+    popis: k.sections.kontext[0],
+    text: odstavceKapitoly(k),
+  }
+for (const s of stanoviste)
+  stranky[`/areal/${s.id}/`] = {
+    title: `${s.nazev} — ${s.podnadpis} | Terra Felix | Kronika Říma`,
+    popis: s.dospeli[0],
+    text: [...s.dospeli, ...s.deti],
   }
 
-  const url = `https://kronika-rima.com/${route}`
-  const ogBlock = [
-    `  <meta property="og:title" content="${esc(title)}">`,
-    `  <meta property="og:description" content="${desc}">`,
-    `  <meta property="og:url" content="${esc(url)}">`,
-    `  <meta property="og:type" content="article">`,
-    `  <meta property="og:site_name" content="Kronika Říma">`,
-    `  <meta property="og:locale" content="cs_CZ">`,
-  ].join('\n')
-  html = html.replace('</head>', `${ogBlock}\n</head>`)
-
-  const jsonld = JSON.stringify({
+function hlavicka(adresa, { title, popis, text, typ }) {
+  const url = WEB + adresa
+  const kratky = zkrat(popis)
+  const data = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': typ ?? (text ? 'Article' : 'WebPage'),
     name: title,
-    headline: title,
-    description: description.substring(0, 155),
-    articleBody: paragraphs.join(' ').substring(0, 5000),
+    ...(text && { headline: title, articleBody: text.join('\n\n') }),
+    description: kratky,
     inLanguage: 'cs',
     url,
-    publisher: {
-      '@type': 'Organization',
-      name: 'Kronika Říma',
-      url: 'https://kronika-rima.com',
-    },
-  })
-  html = html.replace('</head>', `  <script type="application/ld+json">${jsonld}</script>\n</head>`)
-
-  const seoBlock = [
-    `<div id="kr-seo" style="`,
-    `position:absolute;`,
-    `width:1px;height:1px;`,
-    `margin:-1px;padding:0;`,
-    `overflow:hidden;`,
-    `clip:rect(0 0 0 0);`,
-    `white-space:nowrap;`,
-    `border:0`,
-    `" aria-hidden="true">`,
-    `<h1>${esc(title)}</h1>`,
-    paragraphs
-      .slice(0, 20)
-      .map((p) => `<p>${esc(p)}</p>`)
-      .join(''),
-    `</div>`,
-  ].join('')
-
-  html = html.replace('<div id="q-app">', `${seoBlock}\n<div id="q-app">`)
-
-  const dir = route === '' ? DIST : path.join(DIST, route)
-  fs.mkdirSync(dir, { recursive: true })
-  fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf-8')
-  console.log(`  ✓  /${route || '(hlavní stránka)'}`)
+    publisher: { '@type': 'Organization', name: 'Kronika Říma', url: WEB + '/' },
+  }
+  return `<title>${esc(title)}</title>
+<meta name="description" content="${esc(kratky)}">
+<link rel="canonical" href="${url}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(kratky)}">
+<meta property="og:url" content="${url}">
+<meta property="og:type" content="${text ? 'article' : 'website'}">
+<meta property="og:site_name" content="Kronika Říma">
+<meta property="og:locale" content="cs_CZ">
+<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
 }
 
-// ─── NAČTENÍ KAPITOL ──────────────────────────────────────────────────────────
+// ─── VYKRESLENÍ ───────────────────────────────────────────────────────────────
 
-const centuries = [
-  '4_stoleti_pr_n_l',
-  '3_stoleti_pr_n_l',
-  '2_stoleti_pr_n_l',
-  '1_stoleti_pr_n_l',
-  '1_stoleti_n_l',
-  '2_stoleti_n_l',
-]
-
-const chapters = {}
-let nacteno = 0
-
-console.log('\n📂 Načítám JSON soubory kapitol...')
-for (const century of centuries) {
-  const dir = path.join(SRC, 'obsah_strany', century)
-  if (!fs.existsSync(dir)) {
-    console.warn(`  ⚠  složka neexistuje: ${dir}`)
-    continue
-  }
-  const soubory = fs.readdirSync(dir).filter((f) => f.endsWith('.json'))
-  console.log(`  📁 ${century}: ${soubory.length} souborů`)
-  for (const file of soubory) {
-    const fullPath = path.join(dir, file)
-    try {
-      let raw = fs.readFileSync(fullPath, 'utf-8')
-      if (raw.charCodeAt(0) === 0xfeff) raw = raw.slice(1)
-      const data = JSON.parse(raw)
-      if (data.id != null) {
-        chapters[data.id] = { ...data, _slug: path.basename(file, '.json') }
-        nacteno++
-      } else {
-        console.warn(`    ⚠  ${file}: chybí pole "id"`)
-      }
-    } catch (err) {
-      console.error(`    ✗  ${file}: ${err.message}`)
+// Styly a skripty, které daná stránka potřebuje hned
+function soubory(moduly) {
+  const seznam = new Set()
+  for (const modul of moduly)
+    for (const soubor of manifest[modul] ?? []) {
+      for (const zavislost of manifest[path.basename(soubor)] ?? []) seznam.add(zavislost)
+      seznam.add(soubor)
     }
+  return [...seznam]
+}
+
+// Než se spustí aplikace, doplní výšku lišty, počet přečtených a ikonu režimu. Pak se sám odstraní.
+const skriptLista = `<script>(function (d) {
+  var lista = d.querySelector('.q-header'), html = d.documentElement
+  function vyska() { html.style.setProperty('--vyska-listy', lista.offsetHeight + 'px') }
+  html.classList.add('ma-listu')
+  vyska()
+  if (window.ResizeObserver) new ResizeObserver(vyska).observe(lista)
+  try {
+    if (html.classList.contains('light')) lista.querySelector('.theme-toggle').textContent = '☾'
+    var pocet = Object.keys(JSON.parse(localStorage.getItem('kronika_progress')) || {}).length
+    var stitek = lista.querySelector('.nav-badge')
+    stitek.textContent = stitek.textContent.replace(/\\d+/, pocet)
+  } catch (e) {}
+  d.currentScript.remove()
+})(document)</script>`
+
+async function vykresli(adresa) {
+  const ctx = {
+    req: { url: adresa, headers: { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' } },
+    _meta: {},
   }
-}
-console.log(`\n  → Načteno ${nacteno} kapitol (očekáváno 32)`)
-if (nacteno < 32) {
-  console.warn(`  ⚠  Chybí ${32 - nacteno} kapitol!`)
-}
+  const poVykresleni = []
+  ctx.onRendered = (fn) => poVykresleni.push(fn)
+  const aplikace = await vytvorAplikaci(ctx)
+  let telo = await renderToString(aplikace, ctx)
+  poVykresleni.forEach((fn) => fn())
 
-// ─── GENEROVÁNÍ KAPITOL ───────────────────────────────────────────────────────
+  const [lista] = telo.match(/<header class="q-header[\s\S]*?<\/header>/) ?? ['horní lišta chybí']
+  telo = nahrad(telo, lista, lista + skriptLista, 'horní lišta')
+  if (adresa.startsWith('/kapitola/'))
+    telo = nahrad(
+      telo,
+      'class="hero-img"',
+      `class="hero-img" onload="this.classList.add('hero-img--loaded');this.previousElementSibling.classList.add('hero-placeholder--hidden')"`,
+      'úvodní obrázek',
+    )
 
-console.log('\n📖 Generuji stránky kapitol...')
-for (let i = 1; i <= 32; i++) {
-  const data = chapters[i]
-  if (!data) {
-    console.warn(`  ⚠  chybí data pro kapitolu ${i}`)
-    continue
-  }
-
-  const paras = Object.values(data.sections ?? {})
-    .flat()
-    .filter((v) => typeof v === 'string' && v.trim().length > 0)
-
-  const desc = (paras[0] ?? data.title).substring(0, 155)
-
-  write(`kapitola/${data._slug}`, `${data.title} | Kronika Říma`, desc, paras)
-}
-
-// ─── TERRA FELIX ──────────────────────────────────────────────────────────────
-
-const { vyzboj, historie } = await import('./src/obsah_areal/areal-data.js')
-
-console.log('\n🏛  Generuji Terra Felix stanoviště...')
-for (const s of [...vyzboj, ...historie]) {
-  write(
-    `areal/${s.id}`,
-    `${s.nazev} — ${s.podnadpis} | Terra Felix | Kronika Říma`,
-    (s.dospeli[0] ?? s.nazev).substring(0, 155),
-    [`${s.nazev}. ${s.podnadpis}.`, ...s.dospeli],
+  ctx._meta.runtimePageContent = telo
+  ctx._meta.headTags = ''
+  ctx._meta.htmlAttrs = 'lang="cs"'
+  const hotove = sablona(ctx)
+  // Text kapitoly si aplikace načítá zvlášť, ať na něj nečeká
+  const data = Object.keys(manifest).filter(
+    (m) =>
+      m.startsWith('src/obsah_strany/') && adresa === `/kapitola/${path.basename(m, '.json')}/`,
+  )
+  const pripojit = soubory([...ctx.modules, ...data])
+    .filter((s) => !hotove.includes(`"${s}"`))
+    .map((s) =>
+      s.endsWith('.css')
+        ? `<link rel="stylesheet" crossorigin href="${s}">`
+        : s.endsWith('.js')
+          ? `<link rel="modulepreload" crossorigin href="${s}">`
+          : '',
+    )
+    .join('\n')
+  return nahrad(
+    nahrad(hotove, '<title>Kronika Říma</title>', hlavicka(adresa, stranky[adresa]), 'title'),
+    '</head>',
+    pripojit + '\n</head>',
+    'konec hlavičky',
   )
 }
 
-write(
-  'areal',
-  'Terra Felix — Výzbroj a výstroj legionáře | Kronika Říma',
-  'Průvodce výstrojí a historií římských legionářů na areálu Terra Felix. Přilby, brnění, meče, štíty a více.',
-  [
-    'Terra Felix — interaktivní výstava o výzbroji a výstroji římského legionáře.',
-    ...vyzboj.map((s) => `${s.nazev}: ${s.podnadpis}. ${s.dospeli[0] ?? ''}`),
-    ...historie.map((s) => `${s.nazev}: ${s.podnadpis}. ${s.dospeli[0] ?? ''}`),
-  ],
+for (const adresa of adresy) {
+  const html = await vykresli(adresa)
+  const slozka = path.join(VYSTUP, adresa)
+  fs.mkdirSync(slozka, { recursive: true })
+  fs.writeFileSync(path.join(slozka, 'index.html'), html)
+}
+
+// ─── OSTATNÍ SOUBORY ──────────────────────────────────────────────────────────
+
+// Neexistující adresy: Netlify pošle 404.html se stavem 404 a aplikace ukáže chybovou stránku
+fs.writeFileSync(
+  path.join(VYSTUP, '404.html'),
+  nahrad(
+    sablona({
+      _meta: {
+        runtimePageContent: '',
+        headTags: '',
+        htmlAttrs: 'lang="cs"',
+        bodyClasses: '',
+        bodyAttrs: '',
+        bodyTags: `<script id="qmeta-init">window.__Q_META__={title:'',meta:{},link:{},script:{},htmlAttr:{},bodyAttr:{}}</script>`,
+      },
+    }),
+    '<title>Kronika Říma</title>',
+    '<title>Stránka nenalezena | Kronika Říma</title>\n<meta name="robots" content="noindex">',
+    'title',
+  ),
 )
 
-// ─── OSTATNÍ STRÁNKY ──────────────────────────────────────────────────────────
-
-console.log('\n📄 Generuji ostatní stránky...')
-
-const sortedChapters = Object.values(chapters).sort((a, b) => a.id - b.id)
-
-write(
-  '',
-  'Kronika Říma — Historie starověkého Říma ve 32 kapitolách',
-  'Vzdělávací projekt o historii starověkého Říma od 4. stol. př. n. l. do 2. stol. n. l. ve 32 kapitolách pro děti i dospělé.',
-  [
-    'Kronika Říma je vzdělávací projekt věnovaný historii starověkého Říma.',
-    '32 kapitol od 4. století před naším letopočtem do 2. století našeho letopočtu.',
-    'Obsah psán ve dvou verzích: pro dospělé s detailní analýzou, a pro děti s přístupným výkladem.',
-    ...sortedChapters.map((c) => `${c.title} (${c.years ?? ''})`),
-  ],
-)
-
-write(
-  'o-projektu',
-  'O projektu | Kronika Říma',
-  'Kronika Říma — vzdělávací projekt o historii starověkého Říma ve 32 kapitolách pro děti i dospělé.',
-  [
-    'Kronika Říma je vzdělávací projekt věnovaný historii starověkého Říma.',
-    'Obsah zahrnuje 32 kapitol od 4. století před naším letopočtem do 2. století našeho letopočtu.',
-    'Každá kapitola je zpracována ve dvou verzích: pro dospělé a pro děti.',
-    'Projekt také zahrnuje interaktivní areál Terra Felix věnovaný výzbroji a výstroji legionáře.',
-  ],
-)
-
-write(
-  'casova-osa',
-  'Časová osa | Kronika Říma',
-  'Chronologický přehled všech 32 kapitol Kroniky Říma — od nejstarších dějin po Markomanské války.',
-  [
-    'Chronologický přehled 32 kapitol Kroniky Říma.',
-    ...sortedChapters.map((c) => `${c.title} (${c.years ?? ''})`),
-  ],
-)
-
-// ─── SITEMAP ──────────────────────────────────────────────────────────────────
-
-const sitemapUrls = [
-  'https://kronika-rima.com/',
-  'https://kronika-rima.com/casova-osa',
-  'https://kronika-rima.com/o-projektu',
-  'https://kronika-rima.com/areal',
-  ...sortedChapters.map((c) => `https://kronika-rima.com/kapitola/${c._slug}`),
-  ...vyzboj.map((s) => `https://kronika-rima.com/areal/${s.id}`),
-  ...historie.map((s) => `https://kronika-rima.com/areal/${s.id}`),
-]
-
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+fs.writeFileSync(
+  path.join(VYSTUP, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemapUrls.map((url) => `  <url><loc>${url}</loc></url>`).join('\n')}
-</urlset>`
+${adresy.map((a) => `  <url><loc>${WEB}${a}</loc></url>`).join('\n')}
+</urlset>
+`,
+)
 
-fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemap, 'utf-8')
-console.log(`\n🗺️  Sitemap: ${sitemapUrls.length} URL → sitemap.xml`)
+// Zkrácené adresy stanovišť: /areal/1 vede na /areal/01/
+fs.writeFileSync(
+  path.join(VYSTUP, '_redirects'),
+  stanoviste
+    .filter((s) => s.id.startsWith('0'))
+    .map((s) => `/areal/${Number(s.id)} /areal/${s.id}/ 301\n`)
+    .join(''),
+)
 
-// ─── HOTOVO ───────────────────────────────────────────────────────────────────
-
-console.log('\n✅  Prerendering dokončen!\n')
-console.log(`   Stránky: ${32 + vyzboj.length + historie.length + 4} HTML souborů`)
-console.log('   Sitemap: sitemap.xml')
-console.log('   Další krok: git push → Netlify deploy\n')
+const chyby = kontrolaWebu(VYSTUP)
+if (chyby.length) {
+  chyby.slice(0, 30).forEach((ch) => console.error('✗ ' + ch))
+  throw new Error(`Kontrola webu našla chyb: ${chyby.length}. Nic se nenasadí.`)
+}
+if (nezapsane.length)
+  console.warn(`! Nejsou v menu webu (seznamKapitol.js, CasovaOsa.vue): ${nezapsane.join(', ')}`)
+console.log(`Hotovo, stránek s celým textem: ${adresy.length}`)
